@@ -562,3 +562,5 @@ a.move:hover .ph{filter:brightness(1.05)}
 .hold-trad .btn.ghost{border-color:var(--navy,#141f33);color:var(--navy,#141f33)}
 .hold-btns{max-width:100%}.hold-trad .hold-btns .btn{flex:0 1 auto;max-width:100%;white-space:normal;text-align:center}
 .actcol li{text-wrap:pretty}
+
+.lic p{max-width:70ch;margin:clamp(28px,4vw,44px) 0 0;color:var(--soft);font-size:16px}
