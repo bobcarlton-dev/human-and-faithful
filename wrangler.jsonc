@@ -1,0 +1,12 @@
+{
+  // Human and Faithful: static site served by the red-mouse-096b Worker.
+  // Cloudflare deploys this automatically when main changes.
+  "name": "red-mouse-096b",
+  "compatibility_date": "2026-12-24",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  },
+  "workers_dev": true,
+  "preview_urls": false
+}

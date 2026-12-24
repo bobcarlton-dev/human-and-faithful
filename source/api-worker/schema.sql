@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS subscribers (id INTEGER PRIMARY KEY, email TEXT NOT NULL UNIQUE, name TEXT, lang TEXT, created_at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS suggestions (id INTEGER PRIMARY KEY, title TEXT NOT NULL, link TEXT, why TEXT, email TEXT, lang TEXT, created_at TEXT NOT NULL);

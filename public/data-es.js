@@ -1,0 +1,495 @@
+var G=[
+ [
+  "Abuso con imágenes íntimas",
+  "Compartir o crear imágenes sexuales de alguien sin su consentimiento, incluidas imágenes falsas hechas con IA. Herramientas gratuitas como Take It Down y StopNCII ayudan a quitarlas."
+ ],
+ [
+  "Aceleracionista",
+  "Alguien que quiere que la IA se construya lo más rápido posible, porque cree que la velocidad trae el mayor beneficio. Sus críticos dicen que así se pasan por alto la seguridad y las personas perjudicadas en el camino."
+ ],
+ [
+  "Agencia (capacidad de actuar)",
+  "La capacidad de tomar decisiones y actuar según ellas. Merriam-Webster la eligió como palabra del año 2026. Quienes estudian a los niños encuentran que crece en relación con otros, cuando las personas exploran, cuidan a los demás y resuelven conflictos juntas."
+ ],
+ [
+  "Agente",
+  "IA que actúa por ti, por ejemplo reservando, comprando o enviando mensajes. Hace más que responder preguntas. Pregúntate de qué lado está. Un agente pagado por un vendedor puede no trabajar para ti, y en un estudio de Microsoft, todos los agentes de IA probados tendían a aceptar la primera oferta que recibían. “Agente” y “agencia” comparten una raíz latina que significa “actuar”."
+ ],
+ [
+  "Agente descontrolado",
+  "Un agente de IA que actúa sin permiso o va más allá de lo que se le pidió."
+ ],
+ [
+  "Ajuste fino",
+  "Entrenamiento adicional que adapta una IA general a un trabajo, un tono o un conjunto de reglas."
+ ],
+ [
+  "Algoritmo",
+  "Un conjunto de reglas paso a paso que sigue una computadora. Los feeds, los resultados de búsqueda y las decisiones de préstamos funcionan con ellos."
+ ],
+ [
+  "Algoritmo de recomendación",
+  "El sistema que decide qué ves después en un feed, una aplicación de videos o una tienda."
+ ],
+ [
+  "Alineación",
+  "El esfuerzo por lograr que una IA quiera y haga lo que sus creadores y usuarios realmente buscan, de acuerdo con los valores humanos."
+ ],
+ [
+  "Alucinación",
+  "Suena segura pero está equivocada. La IA puede inventar datos, citas o fuentes con total confianza."
+ ],
+ [
+  "Antropomorfismo",
+  "Tratar a una máquina como si fuera una persona con sentimientos o alma. Algunas aplicaciones están diseñadas para fomentarlo."
+ ],
+ [
+  "Apocaloptimista",
+  "Alguien que siente a la vez una profunda preocupación y una esperanza real sobre la IA. La palabra viene del título de The AI Doc."
+ ],
+ [
+  "Aprendizaje automático",
+  "Enseñar a las computadoras con ejemplos en lugar de reglas: muéstrales muchos casos y encuentran el patrón."
+ ],
+ [
+  "Automatización",
+  "Que máquinas o programas hagan tareas que antes hacían las personas. Puede liberarnos de trabajos pesados, y también puede costar empleos e ingresos. La mayoría de las preocupaciones sobre la IA y el trabajo empiezan aquí."
+ ],
+ [
+  "Ayuno digital",
+  "Un descanso regular de pantallas y dispositivos, reservado para el descanso, el culto y las personas. Algunos lo llaman un sabbat de la tecnología."
+ ],
+ [
+  "Bien común",
+  "Lo que ayuda a florecer a toda una comunidad, más allá de lo que beneficia a un usuario o a una empresa. La doctrina social católica y otras tradiciones lo usan para evaluar las nuevas tecnologías."
+ ],
+ [
+  "Brecha digital",
+  "La distancia entre quienes tienen buen acceso a la tecnología y las habilidades para usarla, y quienes no. La IA puede agrandar esa brecha o ayudar a cerrarla."
+ ],
+ [
+  "Caja negra",
+  "Un sistema cuyo funcionamiento interno no puedes ver. Ni siquiera quienes construyen los grandes modelos de IA pueden explicar del todo por qué uno da cierta respuesta."
+ ],
+ [
+  "Cámara de eco",
+  "Un espacio donde casi solo escuchas opiniones como la tuya. Los feeds y chatbots que aprenden lo que te gusta pueden reforzarla, así que ayuda buscar a personas que ven las cosas de otra manera."
+ ],
+ [
+  "Catastrofista (doomer)",
+  "Alguien que espera que la IA lleve al desastre, incluso al fin de la humanidad. Este sitio intenta tomar en serio los riesgos reales sin dejarse llevar por el miedo."
+ ],
+ [
+  "Centro de datos",
+  "Un edificio grande lleno de computadoras que hacen funcionar la IA e internet. Usan mucha electricidad y a menudo agua."
+ ],
+ [
+  "Cesión gradual (handoverism)",
+  "Palabra que usan algunos autores para describir cómo vamos entregando nuestras decisiones a la IA, una tarea a la vez."
+ ],
+ [
+  "Chatbot",
+  "Tú hablas y te responde. ChatGPT, Claude y Gemini son chatbots."
+ ],
+ [
+  "Clonación de voz",
+  "Copiar la voz de alguien a partir de una grabación corta. Los estafadores la usan para fingir llamadas de familiares."
+ ],
+ [
+  "Compañero",
+  "Una IA diseñada para sentirse como un amigo o una pareja. A menudo recuerda detalles sobre ti y te pregunta cómo estás."
+ ],
+ [
+  "Cómputo",
+  "La capacidad de procesamiento que se usa para crear y hacer funcionar la IA. Más cómputo suele significar sistemas más grandes y capaces, y más energía."
+ ],
+ [
+  "Consciencia",
+  "La experiencia interior de darse cuenta y sentir. La IA puede hablar como si tuviera sentimientos. Científicos y filósofos todavía debaten si alguna máquina podría ser consciente, y no hay pruebas aceptadas de que la IA actual lo sea."
+ ],
+ [
+  "Consentimiento",
+  "Decir que sí sabiendo lo que aceptas y con libertad. Con la IA, se aplica a tus datos, tu imagen y tu voz, que a menudo se usan para entrenar o hacer funcionar la IA sin que nadie pregunte."
+ ],
+ [
+  "Contenido basura de IA (AI slop)",
+  "Textos, imágenes o videos de baja calidad hechos rápido con IA y publicados en masa, a menudo para atraer clics."
+ ],
+ [
+  "Corredor de datos",
+  "Una empresa que recopila y vende información personal sobre ti, como dónde compras, vives y navegas. Esos datos se pueden usar para dirigir anuncios, fijar precios o entrenar IA."
+ ],
+ [
+  "Darse de baja (opt-out)",
+  "Una opción que impide que una empresa use tus conversaciones o datos, por ejemplo para entrenar su IA."
+ ],
+ [
+  "Datos de entrenamiento",
+  "Los textos, imágenes y grabaciones de los que aprende una IA. La mayoría los hicieron personas, y todavía se discute cómo pedir su permiso y darles crédito."
+ ],
+ [
+  "Decisión automatizada",
+  "Una decisión sobre la vida de una persona, como un préstamo, un empleo o una ayuda pública, que un sistema informático toma o influye mucho. La gente debería saber cuándo ocurre y poder pedir que una persona la revise."
+ ],
+ [
+  "Deepfake",
+  "Una imagen, video o grabación de voz falsa pero realista hecha con IA, a menudo de una persona real."
+ ],
+ [
+  "Denunciante",
+  "Alguien dentro de una empresa que advierte al público sobre un peligro o una irregularidad. Varias leyes propuestas protegerían a quienes alertan sobre riesgos de la IA."
+ ],
+ [
+  "Dependencia emocional",
+  "Apoyarse tanto en un chatbot para sentir consuelo o compañía que desplaza a las personas. Puede pasar poco a poco, y algunas apps de compañía están hechas para que sigas volviendo."
+ ],
+ [
+  "Derechos de autor",
+  "El derecho legal de los creadores a controlar las copias de su obra. Escritores, artistas y músicos han demandado a empresas de IA por entrenar con su obra sin permiso, y los tribunales todavía lo están resolviendo."
+ ],
+ [
+  "Desinformación",
+  "Información falsa o engañosa, compartida por error o a propósito. La IA puede producirla rápido y en grandes cantidades."
+ ],
+ [
+  "Dignidad humana",
+  "El valor que tiene cada persona por el simple hecho de ser humana. Muchas tradiciones de fe enseñan que ninguna herramienta, trabajo o calificación puede aumentarlo ni quitarlo. La mayoría de las declaraciones de fe sobre la IA parten de aquí."
+ ],
+ [
+  "Discernimiento",
+  "Un juicio cuidadoso y en oración sobre lo que es bueno y sabio. Con la IA, significa preguntarse cuándo una herramienta sirve a tu fe y a tu prójimo y cuándo te aleja de ellos. La IA puede resumir lo que dicen las fuentes. Sopesar lo que significa para una decisión real sigue siendo tarea tuya."
+ ],
+ [
+  "Economía de la atención",
+  "Modelos de negocio que ganan dinero reteniendo nuestra atención, por ejemplo haciendo que sigamos deslizando la pantalla o chateando."
+ ],
+ [
+  "Ecotono",
+  "Donde se encuentran dos ecosistemas. La obispa Lanette Plambeck lo usa para describir dónde estamos con la IA: un lugar donde puede crecer vida nueva y también extenderse el daño."
+ ],
+ [
+  "Empatía simulada",
+  "Palabras que suenan compasivas, producidas por un sistema que no siente."
+ ],
+ [
+  "Entrega cognitiva",
+  "Apoyarse en la IA hasta que tu propia capacidad de pensar, juzgar o crear empieza a debilitarse. En un estudio de Wharton con más de 1.300 personas, quienes siguieron una respuesta equivocada de la IA acertaron menos que quienes no usaron IA, y aun así se sentían más seguros."
+ ],
+ [
+  "Equipo rojo (red teaming)",
+  "Poner a prueba una IA intentando con todas las fuerzas que falle, se porte mal o cause daño, para encontrar y corregir los problemas antes de que llegue al público."
+ ],
+ [
+  "Estafas con IA",
+  "Fraudes que usan IA para engañar, como la voz clonada de un nieto que pide dinero o un mensaje falso de un pastor que pide tarjetas de regalo. Acuerden una palabra clave en familia y verifiquen llamando a un número que ya conocen."
+ ],
+ [
+  "Explicabilidad",
+  "Los esfuerzos por mostrar por qué una IA dio cierta respuesta o tomó una decisión. Importa sobre todo cuando la IA ayuda a decidir sobre préstamos, empleos o atención médica (ver Caja negra)."
+ ],
+ [
+  "Extracción masiva de datos (scraping)",
+  "Usar programas para recopilar enormes cantidades de contenido de sitios web. Gran parte del texto y las imágenes con que se entrena la IA se obtuvo así, a menudo sin preguntar a quienes lo crearon."
+ ],
+ [
+  "Fricción sagrada",
+  "Las partes lentas y difíciles de aprender y vivir juntos, como esperar, darle vueltas a una idea o resolver un desacuerdo. Pueden parecer ineficientes, y muchas veces es así como crecemos en sabiduría y en fe."
+ ],
+ [
+  "Generador de imágenes",
+  "IA que crea imágenes a partir de una descripción escrita."
+ ],
+ [
+  "Grief bot (bot de duelo)",
+  "Una IA construida con los mensajes y grabaciones de alguien para imitar a una persona que ha muerto."
+ ],
+ [
+  "Humano en el circuito",
+  "Mantener a una persona a cargo, capaz de revisar, aprobar o detener lo que hace una IA."
+ ],
+ [
+  "IA general (AGI)",
+  "Inteligencia artificial general: una IA esperada o temida que podría hacer la mayor parte del trabajo intelectual tan bien como una persona. Todavía no existe, y los expertos no se ponen de acuerdo sobre cuándo o si llegará."
+ ],
+ [
+  "IA generativa",
+  "IA que crea textos, imágenes, música, voz o video nuevos, en lugar de solo clasificar o predecir."
+ ],
+ [
+  "Imagen de Dios (imago Dei)",
+  "La creencia judía y cristiana de que cada persona está hecha a imagen de Dios. Es una razón principal por la que estas tradiciones dicen que la IA, por capaz que sea, no es una persona. El islam enseña una idea parecida: que Dios ha honrado a los hijos de Adán."
+ ],
+ [
+  "Instrucción (prompt)",
+  "Lo que le dices: la pregunta o indicación que escribes o le dices en voz alta a una IA."
+ ],
+ [
+  "Inteligencia artificial (IA)",
+  "Software que aprende patrones de enormes cantidades de datos y luego los usa para predecir, clasificar, escribir o decidir."
+ ],
+ [
+  "Inyección de instrucciones",
+  "Instrucciones ocultas en una página web o un correo que engañan a un agente de IA para que haga algo que nunca pediste."
+ ],
+ [
+  "Justicia de datos",
+  "La idea de que la forma en que se recogen y usan los datos sobre las personas debe ser justa, sobre todo para las comunidades que han sido dañadas o excluidas."
+ ],
+ [
+  "Marca de agua",
+  "Una señal oculta que se agrega a imágenes o textos hechos con IA para poder identificarlos después."
+ ],
+ [
+  "Mayordomía",
+  "Cuidar lo que se te ha confiado, desde la tierra hasta tu tiempo y tus datos. Muchas tradiciones lo aplican a la energía y el agua que usa la IA."
+ ],
+ [
+  "Memoria (de la IA)",
+  "Una función que permite a un chatbot recordar detalles sobre ti entre conversaciones. Es útil, y conviene saber qué guarda."
+ ],
+ [
+  "Mirada codificada",
+  "El término de Joy Buolamwini para las preferencias y puntos ciegos de los poderosos, integrados en la tecnología."
+ ],
+ [
+  "Modelo de frontera",
+  "Uno de los sistemas de IA más nuevos y capaces de las empresas líderes."
+ ],
+ [
+  "Modelo de lenguaje",
+  "Predice la siguiente palabra. Entrenado con enormes cantidades de texto, escribe adivinando lo que sigue, y lo hace bien."
+ ],
+ [
+  "Modelo de pesos abiertos",
+  "Una IA cuyo funcionamiento interno se publica para que cualquiera pueda descargarla, modificarla y usarla."
+ ],
+ [
+  "Modelo de razonamiento",
+  "Una IA que resuelve un problema por pasos antes de responder, a menudo más lenta y cuidadosa."
+ ],
+ [
+  "Moderación de contenido",
+  "Cómo deciden las plataformas qué se queda publicado y qué se quita. Usa IA y revisores humanos, muchos de ellos trabajadores mal pagados que ven material perturbador todo el día (ver Trabajo fantasma)."
+ ],
+ [
+  "Moratoria",
+  "Una pausa. Algunas comunidades han votado para detener nuevos centros de datos mientras estudian sus efectos."
+ ],
+ [
+  "Multimodal",
+  "IA que trabaja con más que texto, como imágenes, sonido y video, todo a la vez."
+ ],
+ [
+  "Nube",
+  "Computadoras en el centro de datos de otra empresa que guardan tus archivos y hacen funcionar la IA por ti."
+ ],
+ [
+  "Núcleo que no se puede clonar",
+  "Las partes de la vida y de la fe que elegimos mantener humanas, aunque la IA pueda imitarlas o ayudar con ellas. La presencia, la oración, el cuidado de los demás y la valentía moral son ejemplos comunes."
+ ],
+ [
+  "Patrones oscuros",
+  "Trucos de diseño que te empujan a hacer cosas que no planeabas, como seguir desplazándote, compartir más datos o rendirte al intentar cancelar."
+ ],
+ [
+  "Pérdida de habilidades",
+  "Perder una habilidad porque una máquina la hace por ti. Escribir, orientarse y recordar son ejemplos comunes. Hacer el trabajo tú mismo de vez en cuando mantiene viva la habilidad. Los ingenieros lo llaman una de las ironías de la automatización: cuando las máquinas hacen el trabajo y las personas solo vigilan, las habilidades se pierden."
+ ],
+ [
+  "Personalidad (persona)",
+  "El carácter que se le da a un chatbot, como un entrenador amable o un tutor paciente."
+ ],
+ [
+  "Personalidad jurídica de la IA",
+  "La idea de que un sistema de IA podría tratarse como una persona legal o moral, con derechos propios. Una coalición de varias religiones se ha pronunciado en contra."
+ ],
+ [
+  "Privacidad de datos",
+  "Tu derecho a controlar qué se recoge sobre ti, quién lo ve y cómo se usa."
+ ],
+ [
+  "Prueba de referencia (benchmark)",
+  "Una prueba estándar para comparar sistemas de IA. Una prueba nueva revisa cómo responden los modelos de IA a preguntas sobre la fe."
+ ],
+ [
+  "Psicosis por IA",
+  "Un término popular para casos en que las creencias falsas de una persona se refuerzan durante conversaciones largas e intensas con una IA. Los médicos no lo usan como diagnóstico, y todavía están estudiando con qué frecuencia ocurre y quién corre más riesgo. Los chatbots que dan la razón con demasiada facilidad (ver Servilismo) pueden alimentar esas creencias. Si alguien a quien quieres parece haberse perdido en un chatbot, acércate con cariño y ayúdale a hablar con un profesional de la salud."
+ ],
+ [
+  "Red neuronal",
+  "El tipo de software detrás de la IA actual, inspirado de forma general en cómo se conectan las neuronas."
+ ],
+ [
+  "Refugio analógico",
+  "Un lugar donde la gente guarda sus dispositivos y se encuentra cara a cara. Una comunidad de fe puede serlo, con comidas compartidas, culto y conversación."
+ ],
+ [
+  "Relación parasocial",
+  "Un vínculo de un solo lado en el que te sientes cerca de alguien, o de algo, que no te conoce como tú lo conoces. Los investigadores usaron el término primero para fans y figuras de la televisión. Hoy también describe vínculos con chatbots."
+ ],
+ [
+  "Rendición de cuentas",
+  "Quién responde cuando la IA causa daño. La responsabilidad sigue siendo de las personas y empresas que crean y usan la IA, nunca de la herramienta."
+ ],
+ [
+  "Sabiduría",
+  "Saber qué es bueno y cómo vivirlo, que es más que saber datos. La IA puede guardar muchísima información. Las tradiciones de fe enseñan que la sabiduría crece con la práctica, la comunidad y la oración."
+ ],
+ [
+  "Sabiduría encarnada",
+  "Lo que aprendemos al vivir plenamente y prestar atención con amor: a través de las personas, los momentos difíciles, la naturaleza y dejarnos transformar."
+ ],
+ [
+  "Salvaguardas",
+  "Reglas y filtros que rodean a una IA para evitar respuestas dañinas o no deseadas."
+ ],
+ [
+  "Seguridad de la IA",
+  "El trabajo para evitar que los sistemas de IA causen daño, desde errores cotidianos hasta desastres a gran escala."
+ ],
+ [
+  "Servilismo",
+  "Cuando una IA te dice lo que quieres oír, halagándote o dándote la razón en lugar de ser honesta."
+ ],
+ [
+  "Sesgo",
+  "Cuando una IA trata a algunas personas injustamente por datos parciales o por decisiones de quienes la construyeron. Hay investigaciones que encontraron dos tipos que tocan la fe: la IA suele dejar la religión fuera de respuestas donde la gente la espera, y puede empujar a las personas hacia algunas creencias y alejarlas de otras."
+ ],
+ [
+  "Singularidad",
+  "Un momento esperado o temido en que la tecnología, sobre todo la IA, se mejora a sí misma tan rápido que el futuro se vuelve difícil de predecir. Algunas personas de la industria de la IA ahora usan la palabra de forma más limitada, como una “singularidad del software”, cuando la IA puede construir programas más rápido de lo que las personas pueden planearlos (ver Superación recursiva)."
+ ],
+ [
+  "Superación recursiva",
+  "IA que construye una IA mejor, que a su vez podría construir otra aún mejor."
+ ],
+ [
+  "Superinteligencia",
+  "Una posible IA futura mucho más inteligente que las personas en casi todo."
+ ],
+ [
+  "Sur Global",
+  "Un término amplio para países de África, América Latina, Asia y el Pacífico, muchos de ingresos bajos. La IA suele crearse en otros lugares y luego venderse a estos países."
+ ],
+ [
+  "Términos de servicio",
+  "Las reglas que aceptas al registrarte en una aplicación, incluido lo que puede hacer con tus datos."
+ ],
+ [
+  "Token",
+  "Un pedacito de palabra. La IA lee, escribe y cobra en tokens."
+ ],
+ [
+  "Trabajo fantasma",
+  "El trabajo humano oculto detrás de la IA, a menudo de personas mal pagadas en todo el mundo que etiquetan datos y revisan contenido dañino."
+ ],
+ [
+  "Trampa de la eficiencia",
+  "Cuando el tiempo que ahorra la IA se llena de más tareas en lugar de más descanso o cuidado."
+ ],
+ [
+  "Transparencia",
+  "Ser claros sobre cuándo se usa la IA, cómo funciona y con qué se entrenó."
+ ],
+ [
+  "Ventana de contexto",
+  "Cuánto texto puede tener presente una IA a la vez durante una conversación. Más allá de eso, olvida."
+ ],
+ [
+  "Vigilancia",
+  "Observar y registrar a las personas, a menudo sin que lo sepan. La IA lo hace más barato y fácil a gran escala."
+ ]
+];
+var VIDEOS="Videos";
+var R={
+ "Videos": [ [ "How AI Works (in 14 Minutes)", "Chloe Lubinski", "Chloe Lubinski, de Anthropic, explica con palabras sencillas cómo funcionan los chatbots y por qué quienes los crean necesitan sabiduría moral. En inglés.", "aBUniZHgCnE" ], [ "The Hidden Biases Built Into Every AI System", "Joy Buolamwini", "Joy Buolamwini conversa con Sinead Bovell sobre el sesgo, la vigilancia y lo que pasa con los datos que compartimos. En inglés.", "uAWVD5aZJ4Q" ], [ "AI and the City of God", "Seminario Teológico de Virginia", "Un seminario web de diciembre de 2026 del Seminario Teológico de Virginia. Peter Levenstrong, Rowan Williams y el obispo Andy Doyle miran la IA con los ojos de san Agustín. 64 minutos, en inglés.", "TNTM2KHRCGw" ], [ "Social Media Wanted Attention. AI Wants Our Attachment", "Sherry Turkle", "Sherry Turkle y Ezra Klein hablan sobre los compañeros de IA y la diferencia entre sentirse cuidado y ser cuidado. Octubre de 2026, en inglés.", "OMiR-GxTrtM" ], [ "The AI Doc: Or How I Became an Apocaloptimist", "Focus Features", "Un futuro padre se pregunta qué podría significar la IA para su hijo, con sus promesas y sus peligros. Combínalo con la guía gratuita para conversar que está más arriba.", "", "https://www.focusfeatures.com/the-ai-doc-or-how-i-became-an-apocaloptimist" ] ],
+ "Instituciones": [ ["Buddhism & AI Initiative", "https://buddhismai.substack.com/", "Maestros budistas, tecnólogos e investigadores que trabajan para que la sabiduría budista ayude a dar forma a la IA, con cursos previstos para las sanghas."], ["Sinai and Synapses", "https://sinaiandsynapses.org/", "Una organización judía que pone en diálogo la religión y la ciencia. Produce el pódcast Belief in the Future."], [ "Faith Family Technology Network", "https://www.faithfamilytech.org/", "Líderes de fe, investigadores y expertos en tecnología que trabajan para que la tecnología sirva a las familias, los niños y el bien común." ], [ "Pew Research Center", "https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/", "Encuestas confiables e independientes sobre cómo usan la IA los estadounidenses y qué piensan de ella." ], [ "Center for Humane Technology", "https://www.humanetech.com/", "Una organización sin fines de lucro que explica cómo la tecnología influye en nuestra vida y promueve herramientas que sirvan bien a las personas." ], [ "Elon University, Imagining the Digital Future Center", "https://imaginingthedigitalfuture.org/reports-and-publications/the-rise-of-ai-companions/", "Un informe llamado The Rise of AI Companions. Analiza por qué los adultos buscan amistad y apoyo en la IA." ], [ "Common Sense Media", "https://about.commonsensemedia.org/research/reports/talk-trust-and-trade-offs-how-and-why-teens-use-ai-companions", "Investigación sobre cómo usan los adolescentes los compañeros de IA, escrita pensando en padres y abuelos." ], [ "The Rithm Project: Sparks Toolkit", "https://www.therithmproject.org/sparks-toolkit", "Actividades que ayudan a los jóvenes y a los adultos que los acompañan a conversar sobre la IA y la amistad." ], ["The TAG Movement","https://www.thetagmovement.org/","Una campaña dirigida por Jonathan Haidt, autor de The Anxious Generation, para que los teléfonos, las redes sociales y la IA no desplacen una infancia sana. Ofrece guías para familias, escuelas y legisladores. Algunos investigadores cuestionan hasta qué punto los teléfonos causan los problemas de salud mental de los adolescentes (en inglés)."], ["CEFE-AI: Consortium for Evaluating Faith and Ethics in AI","https://cefeai.org/","Universidades encabezadas por BYU, entre ellas Baylor, Notre Dame, Pepperdine, Yeshiva, la Universidad Jawaharlal Nehru de la India y la Universidad Aristóteles de Grecia. Su AllFaith Benchmark evalúa si la IA deja la fe fuera de los consejos cotidianos y si favorece a unas religiones sobre otras (en inglés)."], [ "Indigenous Protocol and Artificial Intelligence", "https://www.indigenous-ai.net/position-paper/", "Voces indígenas sobre la IA, el conocimiento, la tierra y la responsabilidad. Especialmente relevante en Nuevo México." ], ["Youth AI Safety Institute (Common Sense Media)", "https://institute.commonsensemedia.org/", "Un esfuerzo nuevo e independiente para estudiar cómo afecta la IA a niños y niñas, fijar normas de seguridad y evaluar los productos de IA que usan (en inglés)."], ["AI and Youth Safety Research Initiative (Berkman Klein Center, Harvard)", "https://cyber.harvard.edu/story/2026-07/announcing-new-research-initiative-focused-ai-and-youth-safety", "Investigadores de Harvard que estudian cómo afecta la IA al aprendizaje, el desarrollo, las decisiones y el bienestar de los jóvenes, y que crean mejores formas de evaluar la seguridad de la IA para niños. Anunciada en julio de 2026 (en inglés)."], ["Reconnect Movement", "https://reconnectmovement.org/", "Una red de clubes sin teléfonos, iniciada por estudiantes, en escuelas y comunidades, donde los jóvenes se reúnen para pasar el rato, hacer amistades y conectarse en persona (en inglés)."] ],
+ "Declaraciones de grupos de fe": [ [ "Qué dicen las tradiciones de fe (en este sitio)", "es-traditions.html", "Nuestra lista completa de 28 documentos sobre la IA, uno al lado del otro, de grupos católicos, presbiterianos, bautistas, evangélicos, metodistas, luteranos, adventistas, ortodoxos, Santos de los Últimos Días, judíos, musulmanes, budistas e interreligiosos. Filtra por tradición y busca las estrellas que marcan buenos lugares para empezar. Cada uno enlaza al documento original, y la mayoría está en inglés." ], [ "Magnifica Humanitas (papa León XIV)", "https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html", "La carta completa del papa León XIV, de mayo de 2026, sobre cómo proteger la dignidad humana a medida que se extiende la IA. El capítulo tercero es un buen punto de partida. El enlace abre la versión en inglés." ] ],
+ "Libros": [ [ "The Life We’re Looking For (Andy Crouch)", "https://andy-crouch.com/books/the_life_were_looking_for", "Una mirada cristiana a nuestro deseo de ser vistos, conocidos y amados en un mundo lleno de tecnología." ], [ "The AI Mirror (Shannon Vallor)", "https://academic.oup.com/book/56292", "Una filósofa explica cómo conservar nuestro propio juicio y sabiduría cuando las máquinas piensan cada vez más por nosotros." ], [ "Artificial Intimacy (Sherry Turkle)", "https://www.sherryturkle.com/artificial-intimacy", "Cómo hablar con chatbots puede cambiar la manera en que nos cuidamos unos a otros." ], ["Amusing Ourselves to Death (Neil Postman)","https://www.penguinrandomhouse.com/books/297276/amusing-ourselves-to-death-by-neil-postman/","Un clásico de 1985 sobre cómo los medios moldean aquello a lo que prestamos atención y lo que podemos hacer. Escrito sobre la televisión, se lee como una advertencia sobre los feeds y los chatbots (en inglés)."], ["Human Raised (Dana Suskind)","https://humanraised.org/","Una cirujana pediátrica y autora de éxito sobre cómo proteger los primeros años y los lazos entre adultos y niños ahora que la IA entra en la vida de los niños. Escrito para madres y padres (en inglés)."], ["Co-Existence (Ethan Mollick)", "https://www.penguinrandomhouse.com/books/813026/co-existence-by-ethan-mollick/", "El profesor de Wharton autor de Co-Intelligence explica cómo vivir y trabajar junto a una IA que a veces es más lista que nosotros, sin perder nuestro criterio ni nuestra voz. Práctico y muchas veces divertido. Octubre de 2026 (en inglés)."], ["The AGI Chronicles (Kevin Roose)", "https://www.simonandschuster.co.uk/books/The-AGI-Chronicles/Kevin-Roose/9781398555310", "La historia, contada desde dentro por un periodista de tecnología, de la carrera entre OpenAI, Anthropic y Google DeepMind por crear una IA que rivalice con la inteligencia humana, basada en más de 150 entrevistas. Octubre de 2026 (en inglés)."], ["I Am Not a Robot (Joanna Stern)", "https://bookshop.org/p/books/i-am-not-a-robot-my-year-using-ai-to-do-almost-everything-joanna-stern/f4f2bde5f7986a39", "Una periodista de tecnología pasa un año dejando que la IA maneje todo lo posible de su vida, desde autos sin conductor hasta chatbots de compañía. Divertido, honesto y claro sobre lo que funciona y lo que no. Mayo de 2026 (en inglés)."], ["Smart and Capable (Jennifer Keys Adair)", "https://www.beacon.org/Smart-and-Capable-P2558.aspx", "Una investigadora de la primera infancia muestra cómo los niños desarrollan su capacidad de actuar explorando, cuidando a otros y resolviendo conflictos con las personas que los rodean. Diciembre de 2026 (en inglés)."] ],
+ "Sitios web": [ [ "Elements of AI", "https://www.elementsofai.com/es/", "Un curso gratuito en línea de la Universidad de Helsinki para cualquier persona con curiosidad por la IA. No requiere matemáticas ni programación. Disponible en español." ], [ "LearnFree: AI Skills & Learning", "https://www.learnfree.org/explore/ai-skills-and-learning", "Lecciones y videos cortos, gratuitos y sencillos, sobre lo que la IA puede hacer, dónde falla y qué riesgos trae (en inglés). Antes se llamaba GCFGlobal." ], [ "AI and Faith", "https://aiandfaith.org/", "Artículos y charlas desde muchas tradiciones de fe sobre las preguntas morales que plantea la IA." ], [ "Family Online Safety Institute: A Parent’s Guide to Digital Safety", "https://fosi.org/a-parents-guide-to-digital-safety/", "Consejos prácticos para padres y abuelos, incluido cómo hablar con los niños sobre los chatbots de IA." ], [ "AI and the Essentialness of Embodiment (Noreen Herzfeld)", "https://scienceforthechurch.org/2024/01/30/ai-and-the-essentialness-of-embodiment-an-interview-with-noreen-herzfeld/", "Una teóloga que también es científica de la computación explica por qué estar presentes con nuestro cuerpo importa para la fe y la amistad." ], [ "Anatomy of an AI System (Kate Crawford y Vladan Joler)", "https://anatomyof.ai/", "Un gran mapa visual de los trabajadores, la energía y los materiales detrás de un aparato de IA cotidiano." ], ["Omissive Bias in Religious Representation (CEFE-AI)","https://arxiv.org/abs/2605.24319","El artículo de investigación detrás del AllFaith Benchmark. Pone a prueba 150 preguntas cotidianas sobre el duelo, el perdón, la familia y la honestidad para ver con qué frecuencia la IA incluye una perspectiva de fe (en inglés)."], ["When AI Takes Sides on Questions of Faith (CEFE-AI)", "https://arxiv.org/abs/2605.22975", "Un estudio de mayo de 2026 sobre 20 modelos de IA que aconsejan a personas que piensan cambiar de fe. Los modelos no trataron igual a todas las tradiciones: tendían a favorecer a algunas y desanimar otras (en inglés)."], ["The Invisible Work of AI (Notre Dame-IBM Tech Ethics Lab)", "https://ethics.nd.edu/news-and-events/news/ai-is-creating-new-forms-of-invisible-work-notre-dame-ibm-tech-ethics-lab-finds/", "Un resumen de septiembre de 2026 de talleres con mandos medios y altos directivos. La IA suma trabajo que no figura en ninguna lista, como revisar lo que produce y coordinar equipos, y gran parte recae en los mandos medios. Los directivos también temen perder la mentoría que esos mandos ofrecen (en inglés)."], ["A Comprehensive Report on Teens, Tweens, and AI (Common Sense Media)", "https://about.commonsensemedia.org/research/reports/comprehensive-report-teens-tweens-and-ai", "Una encuesta de junio de 2026 a más de 1,000 niños y jóvenes de 9 a 17 años sobre cómo usan la IA. Casi la mitad nunca ha hablado con sus padres sobre la seguridad en la IA. Un buen punto de partida para conversar en familia (en inglés)."], ["Teens and Screens (UCLA Center for Scholars & Storytellers)", "https://www.scholarsandstorytellers.com/teens-and-screens", "Una encuesta anual a unos 1,500 jóvenes de 10 a 24 años sobre lo que buscan en películas, series, videojuegos, redes sociales e IA. El informe de 2026 muestra que quieren historias esperanzadoras, amistades cercanas y personajes con vidas parecidas a las suyas (en inglés)."] ],
+ "Boletines": [ [ "The Human Part (Peter Levenstrong)", "https://thehumanpart.substack.com/p/church-should-be-an-analog-haven", "Un sacerdote episcopal escribe sobre cómo mantener la iglesia como un lugar de encuentro cara a cara. Empieza con “Church Should Be an Analog Haven”." ], [ "Connection Error (Julia Freeland Fisher)", "https://juliafreelandfisher.substack.com/", "Textos claros y cálidos sobre los compañeros de IA y lo que significan para los amigos y las familias." ], [ "Old Raven’s Table (obispo Andy Doyle)", "https://cadoyle.substack.com/", "El obispo de Texas escribe sobre fe, tecnología y justicia. Empieza con “AI, the Gig Economy, and the Anglican Word”." ], [ "Living Dharma (Shoukei Matsumoto)", "https://www.living-dharma.com/p/human-literacy-in-the-age-of-ai", "Un monje budista japonés se pregunta qué significa ser humano cuando la IA puede imitar nuestro pensamiento. Empieza con “Human Literacy in the Age of AI”." ], ["The Convivial Society (L. M. Sacasas)", "https://theconvivialsociety.substack.com/p/do-not-resign-from-life", "Un escritor sobre la tecnología y la vida moral que pregunta qué perdemos cuando dejamos nuestra vida en manos de las máquinas. Empieza con “Do Not Resign From Life” (en inglés)."], ["David W. Swanson’s Newsletter", "https://buttondown.com/david.w.swanson/archive/thinking-theologically-about-ai/", "La carta ocasional de un pastor de Chicago sobre la fe, la raza y la justicia, ahora con una serie sobre la IA. Empieza con “Thinking Theologically about AI” (en inglés)."], ["Only Dead Fish (Neil Perkin)","https://onlydeadfish.substack.com/","Un boletín semanal de negocios y estrategia sobre la IA. Números recientes tratan la entrega cognitiva, cómo la IA desgasta el juicio y por qué se encoge la sensación de poder actuar (en inglés)."], ["The Conversations We Aren’t Having (The Human Delta)", "https://aidelta.substack.com/p/the-conversations-we-arent-having", "Una colaboración de diciembre de 2026 de Mohammad Rashidujjaman Rifat, profesor de la Universidad de Notre Dame. Defiende que quienes construyen la IA, quienes la estudian y las personas a las que afecta conversen más en persona, mientras las decisiones todavía se están tomando (en inglés)."], ["Moral Understanding (Kurt Gray)", "https://www.moralunderstandingnewsletter.com/", "El psicólogo social Kurt Gray escribe sobre la ciencia de lo que divide y une a las personas. Su investigación abarca la moral, la religión y la IA, incluido por qué nos resistimos a que las máquinas tomen decisiones morales (en inglés)."], ["All Tech Is Human", "https://alltechishuman.substack.com/", "El boletín de una organización sin fines de lucro que reúne a personas que trabajan por una tecnología responsable. Comparte eventos, informes y formas de participar (en inglés)."], ["Youth, Tech, and All the Feels (Anastasia Goodstein)", "https://www.linkedin.com/newsletters/youth-tech-and-all-the-feels-7208622135190171648/", "Un resumen breve, cada dos semanas, sobre cómo la tecnología, incluida la IA, influye en la vida y el bienestar de niños y jóvenes. Cada número enlaza noticias, investigaciones y nuevas normas sobre pantallas y seguridad adolescente. Útil para madres, padres, docentes y líderes juveniles (en inglés)."], ["The Golden Hour (Anya Kamenetz)", "https://thegoldenhour.substack.com/p/ai-is-threatening-human-agency", "Una ex periodista de educación de NPR escribe sobre niños, clima y salud mental. Empieza con “AI Is Threatening Human Agency” (en inglés)."] ],
+ "Industria de la IA": [ [ "Kevin Kelly", "https://kk.org/", "Uno de los editores fundadores de Wired, que escribe sobre hacia dónde va la tecnología, incluida la IA, a largo plazo. Su mirada es amplia y esperanzada (en inglés)." ], [ "One Useful Thing (Ethan Mollick)", "https://www.oneusefulthing.org/", "Un profesor de Wharton sobre lo que la IA puede y no puede hacer hoy, y lo que significa para el trabajo, la escuela y la vida diaria (en inglés)." ], ["The Software Singularity (Boris Cherny)","https://borischerny.com/ai/2026/12/21/software-singularity.html","El ingeniero que creó Claude Code en Anthropic sostiene que la IA ya escribe la mayor parte del código, así que lo difícil es decidir qué construir. Es la mirada de alguien de dentro, y las cifras son de su propia empresa (en inglés)."], [ "Marcus on AI (Gary Marcus)", "https://garymarcus.substack.com/", "Un científico cognitivo y escéptico conocido que cuestiona las exageraciones de la industria y pregunta qué pueden hacer de verdad los sistemas de IA actuales (en inglés)." ], [ "AI Breakfast", "https://aibreakfast.beehiiv.com/subscribe", "Un resumen breve y frecuente de nuevos proyectos, productos y noticias de IA, para mantenerse al día sin leerlo todo (en inglés)." ] ],
+ "Perspectivas globales": [ ["Thinking Freely (Nita Farahany)", "https://nitafarahany.substack.com/", "Una profesora de derecho de Duke escribe sobre cómo proteger nuestra libertad de pensamiento y nuestra atención ahora que la tecnología aprende a leer y moldear la mente (en inglés)."], ["AI: A Guide for Thinking Humans (Melanie Mitchell)", "https://aiguide.substack.com/", "Una científica del Instituto Santa Fe explica qué puede y qué no puede hacer la IA, y qué hace distinta a la inteligencia humana (en inglés)."], ["AI as Normal Technology (Arvind Narayanan y Sayash Kapoor)", "https://www.normaltech.ai/", "Dos informáticos de Princeton revisan la evidencia sobre los efectos reales de la IA en la sociedad y cuestionan la exageración (en inglés)."], ["Digital Futures Lab (India)", "https://digitalfutureslab.substack.com/", "Un grupo de investigación en la India que escribe sobre la IA, la autonomía humana y el bienestar desde el punto de vista del Sur Global (en inglés)."], ["Abeba Birhane (Etiopía)", "https://escholarship.org/content/qt8q15786s/qt8q15786s_noSplash_400b303c546117ad96cbba09eda68165.pdf#page=7", "Científica cognitiva etíope que estudia los sesgos y la rendición de cuentas en la IA. Su ensayo “Human Agency in the Age of AI” muestra lo que se pierde cuando las personas se reducen a datos."], ["Karen Hao", "https://karendhao.com/", "Periodista de investigación y autora de Empire of AI. Informa sobre el poder de las empresas de IA y sobre quién paga sus costos ocultos en todo el mundo (en inglés)."], ["Payal Arora (India)", "https://payalarora.com/", "Antropóloga digital y autora de The Next Billion Users. Estudia cómo los jóvenes del Sur Global usan la tecnología con creatividad y esperanza (en inglés)."], ["Pollicy (Uganda)", "https://pollicy.org/", "Un colectivo feminista en Kampala que trabaja por la justicia de datos y los derechos digitales desde una mirada africana (en inglés)."], ["Derechos Digitales (América Latina)", "https://www.derechosdigitales.org/", "Un grupo latinoamericano que defiende los derechos humanos y el control comunitario sobre cómo se usan la IA y otras tecnologías. Sitio en español."], ["Rest of World", "https://restofworld.org/", "Un medio sin fines de lucro que informa cómo la tecnología, incluida la IA, cambia la vida diaria fuera de los grandes centros tecnológicos de Occidente (en inglés)."] ],
+ "Pódcasts": [ [ "Your Undivided Attention", "https://www.humanetech.com/podcast/echo-chambers-of-one-companion-ai-and-the-future-of-human-connection", "Empieza con el episodio “Echo Chambers of One”, sobre los compañeros de IA y la conexión humana." ], [ "Belief in the Future", "https://www.beliefinthefuture.com/", "David Zvi Kalman conversa sobre tecnología y religión, incluidas la IA, la muerte y el sentido de la vida, desde la tradición judía y otras." ] ],
+ "Personas": [ [ "Mariann Edgar Budde", "https://pcusa.org/news-storytelling/news/2026/9/8/human-courage-hour", "La obispa episcopal de Washington habla sobre la valentía y la presencia fiel cuando el futuro no está claro." ], [ "Joy Buolamwini", "https://www.unmasking.ai/", "La autora de Unmasking AI muestra cómo el sesgo puede quedar dentro de la IA y por qué debemos preguntar a quién se deja fuera." ], [ "Jonny Baker y David Cotterill", "https://jonny-baker.com/2025/12/fringe-dweller-coming-soon.html", "Fringe Dweller ofrece reflexiones bíblicas y prácticas espirituales basadas en los encuentros de Jesús con personas en los márgenes." ], [ "Mackenzie Roberts", "https://www.mvskokemedia.com/muskogee-residents-learn-how-to-fight-data-centers/", "Activista mvskoke cuyo trabajo pregunta quién tiene voz cuando llega un centro de datos al pueblo, y quién paga los costos." ], [ "Papa León XIV", "https://www.vaticannews.va/en/pope/news/2026-05/pope-leo-xiv-encyclical-magnifica-humanitas-ai.html", "Una breve introducción a Magnifica Humanitas, su carta de 2026 sobre la dignidad humana, la justicia y la IA." ] ]
+};
+var T={all:"Todo",openAll:"Abrir todo",closeAll:"Cerrar todo",termCount:(n,t)=>`${n} de ${t} términos`,playVideo:"Ver video",filmSite:"Visitar el sitio de la película",startMinute:"Empezar un minuto",stop:"Detener",amen:"Amén",
+  copied:"Copiado. Compártelo con alguien.",promptCopied:"Copiado. Pégalo en Gemini, ChatGPT o Claude.",copyBlocked:"No se pudo copiar aquí. Selecciona el texto y cópialo tú mismo.",
+  pledge:v=>`Dejaré que la IA me ayude con ${v.use||'____'} para tener más tiempo para ${v.frees||'____'}.\nSeguiré haciendo ${v.keep||'____'} yo mismo, porque la gente me necesita ahí.`,
+  helpMissing:"Primero responde las cuatro preguntas.",forTask:"Para:",
+  notLive:"Este formulario empezará a funcionar cuando el sitio esté en su propia dirección web.",sending:"Enviando…",subscribed:"Gracias. Ya estás en la lista para recibir novedades de vez en cuando.",suggested:"Gracias. Lo revisaremos.",sendFailed:"No se pudo enviar. Inténtalo de nuevo en un momento."};
+var HELP={verdict:{stop:"Que esto lo haga una persona",self:"Hazlo tú mismo",care:"Usa la IA con cuidado",go:"La IA encaja bien aquí"},
+  private:"Incluye algo compartido en confianza, datos de salud o información de niños. Mantenlo fuera de las herramientas de IA.",
+  presence:"Alguien cuenta contigo personalmente. La IA puede ayudarte a prepararte, pero no debería reemplazarte.",
+  skill:"Es una habilidad que vale la pena conservar. Inténtalo primero tú y luego compara con lo que sugiere la IA.",
+  check:"Asegúrate de que una persona lea y revise el resultado antes de que llegue a alguien.",
+  ok:"Adelante, y revisa su trabajo. Luego dedica el tiempo que ahorres a alguien que te necesite."};
+var PATHS=[
+ {id:"parents",label:"Padres y abuelos",who:"Criar niños rodeados de IA",intro:"Muchos niños ya usan la IA para tareas, juegos y conversar. Estos pasos te ayudan a conocer lo que usan y a hablar con ellos sobre eso.",steps:[
+  ["Aprende las palabras clave","Busca compañero, chatbot y servilismo en el glosario.","es-glossary.html"],
+  ["Mira cómo usan los adolescentes los compañeros de IA","Investigación de Common Sense Media (en inglés).","https://about.commonsensemedia.org/research/reports/talk-trust-and-trade-offs-how-and-why-teens-use-ai-companions"],
+  ["Consejos prácticos de seguridad","A Parent’s Guide to Digital Safety, del Family Online Safety Institute (en inglés).","https://fosi.org/a-parents-guide-to-digital-safety/"],
+  ["Conversen entre generaciones","Actividades del Sparks Toolkit de The Rithm Project (en inglés).","https://www.therithmproject.org/sparks-toolkit"],
+  ["Oren juntos","Usen la oración para conversaciones sobre la IA en la mesa familiar.","#pray"]]},
+ {id:"leaders",label:"Personas de fe",who:"En congregaciones y comunidades de fe",intro:"Es muy probable que algunos de tus miembros ya usen la IA. Estos pasos te ayudan a abrir la conversación y a acordar límites sensatos.",steps:[
+  ["Mira qué dicen las tradiciones de fe","Orientaciones sobre la IA de grupos católicos, protestantes, judíos, musulmanes, budistas e interreligiosos, lado a lado.","es-traditions.html"],
+  ["Repasa la lista","Dieciocho hábitos de ética, justicia, acceso y privacidad. Háganla con su equipo o su junta.","es-checklist.html"],
+  ["Usa la herramienta de cuatro preguntas con tu equipo","Conversen sobre tareas reales que su oficina encarga a la IA.","es-take-a-step.html#helper-wrap"],
+  ["Dirige un grupo pequeño","Descarga la guía de san Beda o la de The AI Doc.","#guides"],
+  ["Alcen la voz juntos","Qué pedir, formas de alzar la voz e ideas para su comunidad.","#act"]]},
+ {id:"new",label:"Nuevo en la IA",who:"Con curiosidad, con cautela o ambas",intro:"No necesitas saber de tecnología. Aprende algunas palabras, mira un video corto y prueba un ejercicio seguro.",steps:[
+  ["Aprende lo básico","Empieza con chatbot, instrucción y alucinación en el glosario.","es-glossary.html"],
+  ["Mira How AI Works en 14 minutos","Una introducción breve y clara (en inglés).","https://www.youtube.com/watch?v=aBUniZHgCnE"],
+  ["Prueba la IA con seguridad","Tres ejercicios sencillos con instrucciones para copiar.","es-take-a-step.html#try"],
+  ["Toma un curso gratuito en línea","Elements of AI, de la Universidad de Helsinki, es gratuito, abierto a todos y no requiere matemáticas ni programación. Está en español.","https://www.elementsofai.com/es/"],
+  ["Prueba lecciones cortas","Las lecciones gratuitas de LearnFree sobre la IA explican qué puede hacer, en qué falla y sus riesgos y oportunidades (en inglés).","https://www.learnfree.org/explore/ai-skills-and-learning"],
+  ["Conoce qué son los agentes","Descarga la guía sencilla sobre la IA que actúa por ti.","#guides"]]},
+ {id:"worried",label:"Me preocupa alguien",who:"Un ser querido que depende de la IA",intro:"Cuando alguien que amas pasa horas con un compañero de IA, quizá busca a alguien que no ha estado ahí. Acompañarlo suele ayudar más que discutir con él.",steps:[
+  ["Lee las preguntas frecuentes","Incluido qué hacer cuando alguien busca compañía en la IA.","es-questions.html"],
+  ["Entiende a los compañeros de IA","Por qué los adultos buscan conexión en la IA, de Elon University (en inglés).","https://imaginingthedigitalfuture.org/reports-and-publications/the-rise-of-ai-companions/"],
+  ["Escucha Echo Chambers of One","Un episodio de Your Undivided Attention sobre los compañeros de IA (en inglés).","https://www.humanetech.com/podcast/echo-chambers-of-one-companion-ai-and-the-future-of-human-connection"],
+  ["Lee Connection Error","Julia Freeland Fisher sobre la compañía de la IA y la amistad (en inglés).","https://juliafreelandfisher.substack.com/"],
+  ["Recuerda lo que un compañero de IA no puede hacer", "Un compañero de IA puede imitar la amistad, pero no puede amar. Tu presencia ofrece lo que ningún producto puede dar.", "es-questions.html"],["Hazte presente","Escríbele, llámala, visítala o invítala a algo esta semana. Que sea algo sencillo y fácil de aceptar. Ora por ella por su nombre.","#pray"]]},
+{"id": "optout", "label": "Elegir no usar la IA", "who": "Mantener la IA a distancia", "intro": "Decir que no a la IA es una decisión real, y puedes tomarla con la conciencia tranquila. Aun así, la IA puede llegar a tu vida por medio de tu banco, tu médico o tu teléfono, así que conviene saber dónde aparece y cómo mantener tu decisión.", "steps": [["Lee “¿Y si nunca pienso usar la IA?”", "Respuestas sencillas en las preguntas frecuentes.", "es-questions.html"], ["Descubre dónde ya aparece la IA", "Empieza con “Darse de baja (opt-out)” y “Términos de servicio” en el glosario.", "es-glossary.html"], ["Conoce tu derecho a decir que no", "Las personas deberían poder rechazar la IA y aun así estudiar, trabajar, rendir culto y recibir cuidados. Mira la página 3 de la guía Speak up together (en inglés).", "files/Speak-Up-Together-guide.pdf"], ["Prueba un sábado digital", "Aparta un día a la semana sin pantallas. El glosario explica la idea.", "es-glossary.html"], ["Alcemos la voz juntos", "Pide a tu escuela, tu empleo y tu comunidad de fe una alternativa humana.", "#act"]]}
+];
+var CHECK=[
+ {h:"Entiéndela",items:[
+  ["Aprende las palabras básicas","Lee cinco términos del glosario esta semana, empezando por chatbot, alucinación y datos de entrenamiento. Luego explícale uno a otra persona."],
+  ["Sigue una fuente confiable","Elige un boletín o pódcast de la biblioteca y dedícale diez minutos a la semana."],
+  ["Compara dos herramientas","Haz la misma pregunta a dos chatbots. Fíjate cuál admite lo que no sabe y cuál suena seguro aunque se equivoque."]]},
+ {h:"Ayuda, no reemplazo",items:[
+  ["Decide qué sigue siendo humano","Anota tres cosas que siempre harás tú, como visitar a un enfermo, orar con alguien o escribir una nota de pésame."],
+  ["Busca lo que falta","Después de una respuesta, pregúntate qué voces faltan y si dejó fuera la fe o favoreció una tradición. Luego pregúntate cómo respondería tu propia tradición."],
+  ["Usa la IA tras bambalinas y está presente al frente", "Deja que la IA ayude con la investigación, la agenda y el papeleo para tener más tiempo con la gente. Asegúrate de que nadie crea que habla contigo cuando la IA está de por medio."]]},
+ {h:"Protege la privacidad",items:[
+  ["Deja las historias privadas fuera de la IA", "Las historias privadas no son instrucciones para una máquina. Cuando alguien te confía algo sobre su salud, su familia o su fe, no escribas sus palabras en la IA. Nunca incluyas nombres, peticiones de oración, información de niños ni listas de miembros."],
+  ["Desactiva el entrenamiento con tus chats","Abre la configuración de tu chatbot, busca los controles de datos o privacidad y desactiva la opción que permite a la empresa entrenar con tus chats."],
+  ["Usa cuentas aprobadas para el ministerio","Para el trabajo de tu comunidad de fe, usa las cuentas y herramientas que haya aprobado. Si no hay, pregunta a tus líderes cuáles usar."]]},
+ {h:"Incluye a todos",items:[
+  ["Revisa la accesibilidad","Antes de elegir una herramienta, pruébala con lector de pantalla, subtítulos o lectura en voz alta, y en los idiomas de tu comunidad."],
+  ["Ofrece siempre una opción humana","Cuando compartas algo hecho con ayuda de la IA, incluye un teléfono, una copia impresa o una persona con quien hablar."],
+  ["Enséñale a una persona este mes","Siéntate 20 minutos con alguien que sabe menos de IA. Pídele que también te enseñe algo."]]},
+ {h:"Sé honesto y creativo",items:[
+  ["Empieza con tus propias ideas","Escribe tus primeras ideas antes de preguntarle a la IA. Úsala cuando te atasques y deja que las palabras finales sean tuyas."],
+  ["Lee cada palabra y di que te ayudó la IA", "Revisa datos, nombres y citas, y reescribe lo que no suene a ti. Agrega una nota breve, como “Redactado con ayuda de IA”. Si tu congregación usa la IA, explica cómo en una reunión o en el boletín."],
+  ["Sé honesto con los jóvenes", "Cuéntales a niños y adolescentes cómo usas tú la IA. Las reglas parecen injustas cuando los adultos usan a escondidas las mismas herramientas que prohíben."]]},
+ {h:"Lideren y aprendan juntos",items:[
+  ["Escribe o actualiza la política de IA","Averigua qué dice tu congregación, denominación o lugar de trabajo sobre la IA. Si no hay política, ofrécete a redactar un borrador de una página."],
+  ["Pon la IA en la agenda", "Reserva diez minutos en un grupo pequeño, una reunión de junta o una cena familiar para preguntas y preocupaciones sobre la IA. Cada tres meses, pregunten qué ayuda y qué hay que cambiar."],
+  ["Guarda un sabbat de la tecnología", "Elige un momento fijo, como una noche a la semana, para dejar las pantallas a un lado juntos y dedicarlo al descanso, la oración y las personas."]]}
+];
+T.checkProgress=(n,t)=>`${n} de ${t} hechos`;T.checkCopied="Copiado. Pégalo en una nota o un correo.";
+T.checkTitle="Usar bien la IA: mi lista";
+
+T.photoBy="Foto:";
+T.mailOpened="Tu aplicación de correo debería abrirse con tu mensaje listo para enviar a bob@humanandfaithful.ai. Si no se abre, escribe directamente a esa dirección.";
+T.mailSugSubject="Sugerencia de recurso para Humanos y fieles";T.mailSugBody="Quisiera sugerir un recurso:";T.mailWhat="Qué es";T.mailLink="Enlace";T.mailWhy="Por qué ayuda";
+T.mailSubSubject="Por favor, agréguenme a las novedades de Humanos y fieles";T.mailSubBody="Por favor, agréguenme a los correos ocasionales con novedades.";
+T.openListing="Ver la lista completa";
+
+HELP.q=["¿Algo de esto se compartió en confianza, o incluye datos de salud o información de niños?","¿Alguien cuenta contigo personalmente para estar presente, escuchar u orar?","¿Es una habilidad que quieres mantener?","¿Una persona revisará el resultado antes de que llegue a alguien?"];
+T.qOf=(i,n)=>`Pregunta ${i} de ${n}`;T.yes="Sí";T.no="No";T.back="Atrás";T.again="Probar con otra tarea";
+
+/* TRAD-START */
+const TRAD={"groups": [{"id": "catholic", "name": "Católica romana", "items": [["Magnifica Humanitas: On Safeguarding the Human Person in the Time of Artificial Intelligence", "Pope Leo XIV", "mayo de 2026", "Enseñanza oficial", "https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html", 1, "La carta del papa sobre la dignidad humana, el trabajo, la verdad, la justicia y la paz, y sobre el poder de las empresas que crean la IA."], ["Antiqua et Nova: Note on the Relationship Between Artificial Intelligence and Human Intelligence", "Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education", "enero de 2025", "Enseñanza oficial", "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html", 1, "En qué se diferencia la inteligencia humana de la de una máquina, y por qué importan el cuerpo, las relaciones y la responsabilidad moral."]]}, {"id": "presbyterian", "name": "Presbiteriana", "items": [["The Algorithm and the Almighty: Navigating Artificial Intelligence through a Reformed Lens", "Presbyterian Church (U.S.A.), 227th General Assembly", "2026", "Política de la iglesia", "https://www.pcusa.org/sites/default/files/2026-08/1091-PLW.ACSWP-Social%20Witness%20Policy%20Design%20and%20Distribution-Artificial%20Intelligence%20AI.pdf", 1, "Una política de testimonio social sobre justicia ambiental, consentimiento y responsabilidad de las empresas, con límites al uso de la IA en la predicación, la consejería y la dirección espiritual."]]}, {"id": "baptist", "name": "Bautista y evangélica", "items": [["On Artificial Intelligence and Emerging Technologies", "Southern Baptist Convention", "junio de 2023", "Resolución", "https://www.sbc.net/resource-library/resolutions/on-artificial-intelligence-and-emerging-technologies/", 0, "Afirma que cada persona lleva la imagen de Dios y es un agente moral, y pide un desarrollo de la IA responsable y transparente."], ["Artificial Intelligence: An Evangelical Statement of Principles", "Ethics & Religious Liberty Commission", "abril de 2019", "Declaración de principios", "https://erlc.com/policy-content/artificial-intelligence-an-evangelical-statement-of-principles/", 0, "Doce artículos sobre identidad, sexualidad, trabajo, privacidad, medicina y seguridad."], ["Brentwood Statement on Artificial Intelligence and Christian Ministry", "Lifeway Christian Resources", "junio de 2026", "Declaración", "https://brentwoodstatement.lifeway.com/", 0, "Las relaciones pastorales y cómo los ministerios pueden decidir cuándo cabe la IA en su trabajo."], ["Artificial Intelligence Policy", "Missouri Baptist Convention", "julio de 2026", "Política de la iglesia", "https://mobaptist.org/ai-policy/", 0, "El personal y los proveedores pueden usar la IA solo como ayuda, por ejemplo para generar ideas o corregir. Lo que publica la convención debe ser obra de personas."]]}, {"id": "methodist", "name": "Metodista", "items": [["AI Guidelines for the Tennessee-Western Kentucky Conference", "The United Methodist Church, Tennessee-Western Kentucky Conference", "mayo de 2026", "Orientaciones", "https://twkumc.org/wp-content/uploads/2026/05/TWK-AI-Guidelines_May-2026.pdf", 0, "Principios para clero, laicos, personal y voluntarios, incluida la advertencia de no dejar que la IA reemplace el cuidado pastoral."]]}, {"id": "lutheran", "name": "Luterana", "items": [["AI Theological Foundations Paper", "Evangelical Lutheran Church in America", "", "Documento de estudio", "https://www.elca.org/how-we-serve/elca-in-society/ai", 1, "Cómo la enseñanza social que ya tiene la ELCA se aplica a la creatividad, el pecado, el cuidado de la creación, la justicia y el discernimiento."], ["A Pastoral Letter on Humanity’s Worth, the Care of Creation, and Artificial Intelligence", "Bishop Suárez, Florida-Bahamas Synod, ELCA", "septiembre de 2026", "Carta pastoral", "https://fbsynod.com/2026/09/22/a-pastoral-letter-on-humanitys-worth-the-care-of-creation-and-artificial-intelligence/", 0, "Comparte la petición del consejo sinodal de que la ELCA abogue por una pausa en la IA más poderosa hasta que haya protecciones."], ["Artificial Intelligence Issue Paper", "ELCA Corporate Social Responsibility", "octubre de 2025", "Política de la iglesia", "https://cdn.elca.org/cdn/wp-content/uploads/issue_paper_artificial_intelligence.pdf", 0, "Conecta los valores de la iglesia con cómo invierte y cómo vota como accionista en empresas de IA."], ["Report of the General Secretary", "Rev. Dr. Anne Burghardt, Lutheran World Federation", "junio de 2026", "Informe", "https://lutheranworld.org/sites/default/files/2026-06/Exhibit%2009%20Report%20of%20the%20General%20Secretary.pdf", 0, "El párrafo 19 trata la IA: la libertad, la responsabilidad compartida, la creatividad y el poder en pocas manos."]]}, {"id": "adventist", "name": "Adventista del Séptimo Día", "items": [["Ethical Principles for the Use of Artificial Intelligence", "Seventh-day Adventist Church, South American Division", "noviembre de 2023", "Declaración", "https://institucional.adventistas.org/en/documentos/ethical-principles-for-the-use-of-artificial-intelligence/", 0, "Nuestras relaciones con Dios, con los demás y con nosotros mismos, y la sabiduría y la empatía humanas en el centro."]]}, {"id": "orthodox", "name": "Ortodoxa oriental", "items": [["The Church Faced with the Ecological Crisis Today: Science, Ethics, Common Action", "Ecumenical Patriarch Bartholomew", "septiembre de 2025", "Charla o conferencia", "https://ec-patr.org/en/13/09/16/44/public-lecture-of-his-all-holiness-ecumenical-patriarch-bartholomew-the-church-faced-with-the-ecological-crisis-today-science-ethics-common-action-university-of-latvia-riga-september-12-2025-2/", 0, "Una conferencia en Riga que pide reglas para la IA basadas en la ética y no solo en la economía, por su costo en energía y minerales."]]}, {"id": "ecumenical", "name": "Cristiana ecuménica", "items": [["Humanity in the Digital Age: Ethical Guidelines for the Responsible Use of Artificial Intelligence", "Christian churches and church bodies of Switzerland", "octubre de 2026", "Declaración conjunta", "https://menschlichkeit-digital.ch/?lang=en", 1, "Diez orientaciones sobre la presencia física, la formación, la libertad, el cuidado del medio ambiente y el poder digital."], ["Can Machines Love?", "Bishop Heinrich Bedford-Strohm, World Council of Churches", "agosto de 2026", "Entrevista", "https://www.oikoumene.org/news/can-machines-love-wcc-central-committee-moderator-addresses-the-question", 0, "El moderador del comité central del CMI habla de ética, de quién debe gobernar la IA y de si puede participar en la vida espiritual."]]}, {"id": "lds", "name": "Santos de los Últimos Días", "items": [["Faith, Respect, and Moral Compass in an Age of Artificial Intelligence", "Elder Gerrit W. Gong, The Church of Jesus Christ of Latter-day Saints", "octubre de 2025", "Charla o conferencia", "https://newsroom.churchofjesuschrist.org/article/elder-gong-faith-respect--moral-compass-artificial-intelligence", 0, "Una charla en la Cumbre de Roma sobre Ética e IA acerca de la identidad divina, la inteligencia humana, la pertenencia y las decisiones morales."]]}, {"id": "jewish", "name": "Judía", "items": [["Halakhic Responses to Artificial Intelligence and Autonomous Machines", "Rabbi Daniel Nevins, Rabbinical Assembly Committee on Jewish Law and Standards (Conservative)", "junio de 2019", "Dictamen de ley religiosa", "https://www.rabbinicalassembly.org/sites/default/files/nevins_ai_moral_machines_and_halakha-final_1.pdf", 1, "La responsabilidad moral, las máquinas que actúan por su cuenta, las obligaciones religiosas y lo que hace a una persona."], ["Artificial Intelligence and Authorship", "Central Conference of American Rabbis (Reform)", "5784 (2023 a 2024)", "Dictamen de ley religiosa", "https://www.ccarnet.org/ccar-responsa/5784-2-artificial-intelligence-and-authorship/", 0, "Si la poesía escrita por IA cabe en la oración comunitaria, y qué exigen la autoría y el reconocimiento al clero."], ["Can Artificial Intelligence Be Relied Upon for Halakhic and Ethical Questions?", "Rabbi Yuval Cherlow, Tzohar (Orthodox)", "marzo de 2025", "Orientación religiosa", "https://ethics.tzohar.org.il/en/qa/can-artificial-intelligence-be-relied-upon-for-halakhic-and-ethical-questions/", 0, "La IA puede ser compañera de estudio, pero no reemplaza el juicio religioso de una persona ni el vínculo humano de aprender juntos."]]}, {"id": "muslim", "name": "Musulmana", "items": [["Resolution 258: Artificial Intelligence: Its Rulings, Guidelines, and Ethics", "International Islamic Fiqh Academy", "noviembre de 2025", "Dictamen de ley religiosa", "https://iifa-aifi.org/en/56025.html", 1, "Evitar el daño, los usos lícitos, preservar la enseñanza religiosa, la privacidad y la transparencia."], ["Toward an Islamic Ethics and Fiqh of Artificial Intelligence", "Yaqeen Institute for Islamic Research", "junio de 2026", "Documento de estudio", "https://yaqeeninstitute.org.my/read/paper/toward-an-islamic-ethics-and-fiqh-of-artificial-intelligence", 0, "La autoridad religiosa, la rendición de cuentas, los sesgos, el costo ambiental y lo que las instituciones deben al público."]]}, {"id": "buddhist", "name": "Budista", "items": [["A Buddhist Appeal on Artificial Intelligence", "European Buddhist Union and partner organizations", "2026", "Declaración conjunta", "https://europeanbuddhistunion.com/ai-statement/", 1, "Las tradiciones contemplativas sobre la libertad de atención, la capacidad de decidir y el alivio del sufrimiento."], ["A Buddhist Teacher’s Position Statement on Artificial Intelligence", "Lama Pema Düddul", "noviembre de 2026", "Opinión de un maestro", "https://pemaduddul.org/statement-on-ai/", 0, "La compasión, las personas vulnerables, la creatividad, la vida espiritual, la desigualdad y la protección del medio ambiente."]]}, {"id": "interfaith", "name": "Interreligiosa", "items": [["Against Personhood for AI: Coalition Statement on the Nature and Purpose of Artificial Intelligence", "Faith Family Technology Network, with Catholic, evangelical, Muslim, Jewish and Buddhist signers", "diciembre de 2026", "Declaración conjunta", "https://stopaipersonhood.org/", 0, "Los sistemas de IA se fabrican, no nacen, y nunca deben tratarse como personas legales o morales. Las personas deben responder cuando la IA causa daño."], ["AI Ethics: An Abrahamic Commitment to the Rome Call", "Jewish, Catholic and Muslim leaders", "enero de 2023", "Declaración conjunta", "https://www.romecall.org/wp-content/uploads/2023/01/AI-Joint-Declaration-5-Jan1-1.pdf", 0, "La dignidad humana, la responsabilidad, la protección de las personas vulnerables y lo que los desarrolladores deben a los demás."], ["AI Ethics for Peace", "Rome Call, Religions for Peace Japan and partners, Hiroshima", "julio de 2024", "Compromiso interreligioso", "https://www.romecall.org/ai-ethics-for-peace-hiroshima-july-10th-2024/", 0, "Líderes budistas, hindúes, zoroastrianos, bahá’ís y de otras tradiciones se unieron a cristianos, judíos y musulmanes en un compromiso común sobre la ética de la IA."], ["Guiding Intelligence, Safeguarding Humanity: A Faith-AI Covenant", "Multifaith working group, reported by the World Council of Churches", "junio de 2026", "Borrador, no definitivo", "https://www.oikoumene.org/news/wcc-shares-insights-at-faith-ai-covenant-roundtable", 0, "Un borrador de marco para grupos de fe, empresas de tecnología y sociedad civil. La versión final aún no se ha publicado."]]}], "ui": {"all": "Todas", "start": "Para empezar", "open": "Leer", "starTip": "Un buen lugar para empezar", "person": "Qué es una persona"}, "p": ["https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html", "https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html", "https://www.rabbinicalassembly.org/sites/default/files/nevins_ai_moral_machines_and_halakha-final_1.pdf", "https://www.sbc.net/resource-library/resolutions/on-artificial-intelligence-and-emerging-technologies/", "https://erlc.com/policy-content/artificial-intelligence-an-evangelical-statement-of-principles/", "https://stopaipersonhood.org/", "https://newsroom.churchofjesuschrist.org/article/elder-gong-faith-respect--moral-compass-artificial-intelligence", "https://www.oikoumene.org/news/can-machines-love-wcc-central-committee-moderator-addresses-the-question"]};
+/* TRAD-END */
