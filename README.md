@@ -7,3 +7,5 @@ The site at https://humanandfaithful.ai, in English and Spanish.
 - `wrangler.jsonc` tells Cloudflare which Worker to update (red-mouse-096b).
 
 Text and guides are shared under CC BY-NC-SA 4.0. Photos, logos and quotes belong to their owners.
+
+Updates go live automatically: push to `main` and Cloudflare deploys within a few minutes.
