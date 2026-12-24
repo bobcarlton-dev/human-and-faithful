@@ -196,10 +196,6 @@ var G=[
   "Las partes lentas y difíciles de aprender y vivir juntos, como esperar, darle vueltas a una idea o resolver un desacuerdo. Pueden parecer ineficientes, y muchas veces es así como crecemos en sabiduría y en fe."
  ],
  [
-  "Generador de imágenes",
-  "IA que crea imágenes a partir de una descripción escrita."
- ],
- [
   "Grief bot (bot de duelo)",
   "Una IA construida con los mensajes y grabaciones de alguien para imitar a una persona que ha muerto."
  ],
@@ -261,7 +257,7 @@ var G=[
  ],
  [
   "Modelo de pesos abiertos",
-  "Una IA cuyo funcionamiento interno se publica para que cualquiera pueda descargarla, modificarla y usarla."
+  "Una IA cuyos pesos, los números que guardan lo que aprendió, se publican para que cualquiera pueda descargarla, modificarla y usarla."
  ],
  [
   "Modelo de razonamiento",
@@ -302,6 +298,10 @@ var G=[
  [
   "Personalidad jurídica de la IA",
   "La idea de que un sistema de IA podría tratarse como una persona legal o moral, con derechos propios. Una coalición de varias religiones se ha pronunciado en contra."
+ ],
+ [
+  "Pesos",
+  "Los millones o miles de millones de números dentro de un modelo de IA que guardan lo que aprendió en su entrenamiento. Dan forma a cada respuesta que ofrece. Cuando una empresa mantiene sus pesos en privado, solo esa empresa puede usar o modificar el modelo. Cuando los publica, cualquiera puede hacerlo. Ver Modelo de pesos abiertos."
  ],
  [
   "Privacidad de datos",

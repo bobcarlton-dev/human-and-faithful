@@ -248,10 +248,6 @@ var G=[
   "Keeping a person in charge, able to check, approve or stop what an AI does."
  ],
  [
-  "Image generator",
-  "AI that makes pictures from a written description."
- ],
- [
   "Image of God (imago Dei)",
   "The Jewish and Christian belief that every person is made in God’s image. It is a main reason these traditions say AI, however capable, is not a person. Islam teaches a related idea, that God has honored the children of Adam."
  ],
@@ -289,7 +285,7 @@ var G=[
  ],
  [
   "Open-weight model",
-  "An AI whose inner workings are released for anyone to download, change and run."
+  "An AI whose weights, the numbers that hold what it learned, are released for anyone to download, change and run."
  ],
  [
   "Opt out",
@@ -390,6 +386,10 @@ var G=[
  [
   "Watermark",
   "A hidden marker added to AI-made images or text so they can be identified later."
+ ],
+ [
+  "Weights",
+  "The millions or billions of numbers inside an AI model that hold what it learned in training. They shape every answer it gives. When a company keeps its weights private, only that company can run or change the model. When it releases them, anyone can. See Open-weight model."
  ],
  [
   "Whistleblower",
