@@ -570,3 +570,15 @@ a.move:hover .ph{filter:brightness(1.05)}
 
 .hq-pope{margin:28px 0 0;padding-top:22px}
 .hq-pope blockquote{font-size:clamp(22px,2vw,27px);text-wrap:balance}
+
+/* Where we are with AI, native layout */
+.wwa{list-style:none;margin:0;padding:clamp(26px,4vw,48px);background:var(--navy);border-radius:var(--r);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 40px;color:#fff}
+.wwa li{border-top:1px solid #ffffff2e;padding-top:16px}
+.wwa .n{display:block;font:400 30px/1 var(--serif);color:#f2a48c;margin-bottom:10px}
+.wwa h4{font:400 clamp(22px,2vw,27px)/1.15 var(--serif);color:#fff;margin:0 0 8px}
+.wwa p{font-size:16px;line-height:1.55;color:var(--on-navy-soft);margin:0}
+@media(max-width:1000px){.wwa{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.wwa{grid-template-columns:minmax(0,1fr)}}
+/* step cards: photo credit bottom right */
+.move .ph figcaption{top:auto;bottom:10px}
+.move .over{bottom:46px}
