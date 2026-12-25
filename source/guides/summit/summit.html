@@ -1,0 +1,761 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>AI and the Church Summit 2026 Report</title><style>
+@font-face{font-family:IS;src:url(../../fonts/fontsource-instrument-serif-5.3.1/files/instrument-serif-latin-400-normal.woff2)}
+@font-face{font-family:IS;font-style:italic;src:url(../../fonts/fontsource-instrument-serif-5.3.1/files/instrument-serif-latin-400-italic.woff2)}
+@font-face{font-family:HG;font-weight:400;src:url(../../fonts/fontsource-hanken-grotesk-5.3.1/files/hanken-grotesk-latin-400-normal.woff2)}
+@font-face{font-family:HG;font-weight:400;font-style:italic;src:url(../../fonts/fontsource-hanken-grotesk-5.3.1/files/hanken-grotesk-latin-400-italic.woff2)}
+@font-face{font-family:HG;font-weight:600;src:url(../../fonts/fontsource-hanken-grotesk-5.3.1/files/hanken-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:HG;font-weight:700;src:url(../../fonts/fontsource-hanken-grotesk-5.3.1/files/hanken-grotesk-latin-700-normal.woff2)}
+@page{size:letter;margin:.85in .8in .8in}
+@page cover{margin:0}
+*{box-sizing:border-box}
+html,body{background:transparent}
+body{margin:0;font:10.5pt/1.5 HG,sans-serif;color:#18263d;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+a{color:#9a3f27;text-decoration:none;border-bottom:1px solid #e9b3a3}
+.cover{page:cover;width:8.5in;height:11in;padding:.9in .9in .7in;display:flex;flex-direction:column;background:#16243b;color:#eef2f8;break-after:page}
+.cover .brand{display:flex;align-items:center;gap:9px;font:15pt IS,serif;color:#fff}
+.cover .kick{margin-top:2.2in;font:700 10pt HG;letter-spacing:.08em;text-transform:uppercase;color:#f2a48c}
+.cover h1{font:400 54pt/1 IS,serif;margin:.12in 0 .2in;color:#fff}
+.cover h1 em{color:#f2a48c}
+.cover .dek{font-size:13pt;line-height:1.45;color:#d7dfeb;max-width:5.6in}
+.cover .by{margin-top:.3in;font-size:11pt;color:#fff}
+.cover .end{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;font-size:9pt;color:#b9c6da;border-top:1px solid #ffffff33;padding-top:10px}
+.cover .end b{color:#f2a48c;font-weight:600}
+.lead p:first-child{font:400 19pt/1.2 IS,serif;color:#18263d;margin-bottom:.12in}
+.lead p{font-size:10.3pt;line-height:1.45;margin-bottom:.06in}
+h1.pt{font:400 32pt/1.05 IS,serif;margin:0 0 .18in}
+h1.pt em{color:#c0563b}
+.toc{list-style:none;margin:0 0 .3in;padding:0;column-count:1}
+.toc li{display:grid;grid-template-columns:1.05in 1fr;padding:5px 0;border-top:1px solid #e2ddd2;font-size:11pt}
+.toc li span{font:700 8.5pt HG;letter-spacing:.06em;text-transform:uppercase;color:#c0563b;padding-top:3px}
+.toc a{border:0;color:#18263d}
+section.ch{break-before:page;padding:.15in 0 .1in;border-top:3px solid #e07a5f;margin-bottom:.12in}
+.ck{font:700 9pt HG;letter-spacing:.08em;text-transform:uppercase;color:#c0563b;margin:.12in 0 .04in}
+section.ch h1{font:400 34pt/1.05 IS,serif;margin:0}
+h2{font:400 18pt/1.15 IS,serif;margin:.24in 0 .06in;break-after:avoid;color:#18263d}
+h2 a,h3 a{color:inherit;border-bottom-color:#e2ddd2}
+h3{font:700 10pt/1.3 HG;letter-spacing:.06em;text-transform:uppercase;color:#525e70;margin:.18in 0 .04in;break-after:avoid}
+p{margin:0 0 .085in;orphans:3;widows:3}
+ul,ol{margin:0 0 .1in;padding-left:18px}
+li{margin:0 0 .04in}
+li::marker{color:#c0563b}
+blockquote.pull{margin:.08in 0 .1in;padding:.04in 0 .04in .16in;border-left:3px solid #e07a5f;font:400 14.5pt/1.3 IS,serif;color:#16243b;break-inside:avoid}
+p.emph{font:italic 400 13.5pt/1.35 IS,serif;color:#16243b;margin:.06in 0 .1in .18in}
+p.tldr{background:#16243b;color:#eef2f8;border-radius:8px;padding:.1in .14in;font-size:10pt;break-inside:avoid}
+p.tldr b{color:#f2a48c}
+p.box{background:#fff;border:1px solid #e2ddd2;border-left:3px solid #e07a5f;border-radius:6px;padding:.09in .13in;break-inside:avoid}
+.tbl{width:100%;border-collapse:collapse;margin:.06in 0 .14in;font-size:9.5pt;break-inside:avoid}
+.tbl th{text-align:left;font:700 8.5pt HG;text-transform:uppercase;letter-spacing:.05em;color:#525e70;padding:5px 6px;border-bottom:2px solid #18263d}
+.tbl td{padding:6px;border-bottom:1px solid #d8d2c4;vertical-align:top}
+.tbl td:first-child{font-weight:700}
+ul.src{font-size:9pt;color:#2b3a52}
+p.w{font-size:10.5pt}
+p.lbl{font:700 8.5pt HG;letter-spacing:.07em;text-transform:uppercase;color:#c0563b;margin:.14in 0 .02in;break-after:avoid}
+p.note{color:#525e70;font-style:italic}
+.notes h2{font-size:15pt}
+.notes{font-size:10pt}
+</style></head><body><div class="cover"><div class="brand"><svg width="20" height="20" viewBox="0 0 30 30"><circle cx="11.5" cy="15" r="9" fill="none" stroke="#fff" stroke-width="2.8"/><circle cx="18.5" cy="15" r="9" fill="none" stroke="#f2a48c" stroke-width="2.8"/></svg>Human and Faithful</div>
+<div class="kick">Nashville and online · August 24–27, 2026</div>
+<h1>AI and the Church Summit <em>2026 Report</em></h1>
+<p class="dek">United Methodist, Episcopal, Lutheran and Presbyterian leaders gathered to ask what is happening with AI, why, what should be happening and how the church should respond.</p>
+<p class="by">Compiled by Bob Carlton</p>
+<div class="end"><span><b>humanandfaithful.ai</b></span><span>Shared under CC BY 4.0</span></div></div><div class="lead"><p>AI is already inside the church, changing how Christians are formed, worship, and follow Jesus.</p>
+<p>Christians ask it about scripture, prayer, grief, and meaning. Pastors use it to research sermons, draft communication, and handle administrative work.</p>
+<p><a href="https://www.unitedmethodistbishops.org/person-detail/4173251">Bishop Lanette Plambeck</a> described the meeting of AI and our faith as an <a href="https://esa.org/esablog/about/ecotone-explained/">“ecotone,”</a> the place where ecosystems meet. Ecotones are creative and vulnerable. In these strange times, her image helps the church see AI: it can open possibilities while changing people, practices, and relationships that require care.</p>
+<p>These questions brought United Methodist, Episcopal, Lutheran, and Presbyterian leaders to Nashville and online for the third annual <a href="https://divine-code-summit.base44.app/">AI & the Church Summit</a>, August 24–27, 2026. They explored how churches can help shape AI with students, educators, workers, businesses, technology labs, and communities living with its costs.</p>
+<p>Keynote speakers included:</p>
+<ul>
+<li><a href="https://time.com/7377579/ai-data-centers-people-movement-cover/">Mackenzie Roberts</a>, a Mvskoke organizer, helped defeat a proposed data center near Muscogee Nation land.</li>
+<li><a href="https://www.linkedin.com/in/chloe-lubinski-9b545923/">Chloe Lubinski</a><b>,</b> who leads religious partnerships at Anthropic, argued for sustained exchange among AI labs, theologians, philosophers, and faith communities.</li>
+<li><a href="https://www.scu.edu/ethics/about-the-center/people/brian-green/">Dr. Brian Patrick Green</a>, an ethicist, warned that technical capability can grow faster than our wisdom.</li>
+<li><a href="https://cathedral.org/about/leadership/the-rt-rev-mariann-edgar-budde/">The Rt. Rev. Mariann Edgar Budde</a>, Bishop of Washington, urged the church to keep learning courage and confront institutions that cause harm.</li>
+</ul>
+<p>Pope Leo XIV’s encyclical <a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html">Magnifica Humanitas</a> also shaped the summit. He rejected the idea that AI is “inevitable, immaterial or magical” and called Christians to judge technology by whether it protects human dignity, freedom, relationships, and responsibility.</p>
+<p>The summit focused on <b>Human Agency</b>: our ability to choose, act, and take responsibility for what follows. As the <a href="https://wpcindy.org/leadership/">Rev. Dr. Winterbourne Harrison-Jones</a> said,<b> “Technology may expand our reach, but it cannot assume our moral responsibility.” </b></p>
+<p>That responsibility is becoming harder to hold. Money, computing power, and competition are speeding up AI development. New AI agents can plan, use tools, and complete tasks with less supervision. Churches must decide what these systems may do, when people must intervene, who benefits, and who answers when harm follows.</p>
+<p>Drawing on Zoom transcripts and Gemini summaries, this report gathers the summit’s arguments, questions, and conversations. It examines what churches must protect, resist, and reconsider as AI changes ministry, work, relationships, and the communities bearing its costs.</p>
+<p>In her closing keynote, Bishop Budde offered this reminder: <b>“What you have to offer is not enough for what the moment demands. And an insufficient offering placed in God’s hands is precisely how a multitude is fed.” </b></p>
+<p>AI may assist the church’s work. It cannot follow Jesus, do justice, love mercy, walk humbly with God, or answer for our choices.</p>
+</div><div style="break-before:page"><h1 class="pt">What’s <em>inside</em></h1><ol class="toc"><li><span>Day 1</span><a href="#c1">What Is Happening?</a></li><li><span>Day 2</span><a href="#c2">Why Is It Happening?</a></li><li><span>Day 3</span><a href="#c3">What Should Be Happening?</a></li><li><span>Day 4</span><a href="#c4">How Do We Respond</a></li><li><span>Appendix 1</span><a href="#c5">Glossary of Key Terms</a></li><li><span>Appendix 2</span><a href="#c6">Faith Communities in the U.S. Are Already Living Inside AI</a></li><li><span>Appendix 3</span><a href="#c7">5 Key Outcomes Emerged from 2025 AI & the Church Summit</a></li><li><span>Appendix 4</span><a href="#c8">Denominational Approaches</a></li><li><span>Appendix 5</span><a href="#c9">Global Perspectives on AI</a></li><li><span>Appendix 6</span><a href="#c10">Closing Keynote from Bishop Mariann Edgar Budde</a></li><li><span>Appendix 7</span><a href="#c11">Closing Worship Service</a></li></ol><div class="notes"><h2>Notes on This Report</h2>
+<p>The summit focused largely on the United States, but AI is a global system. AI tools are spreading quickly across countries, languages, workplaces, schools, and faith communities. The benefits and burdens, however, are not shared equally. A global conversation about AI must include more than Western technology companies and Western Christian ethics.</p>
+<p>We give thanks to <a href="https://www.umcdiscipleship.org/">Discipleship Ministries of The United Methodist Church </a>for hosting this year’s summit with such generosity and care.</p>
+<p>We are also deeply grateful to the planning team whose vision, hard work, and faithful leadership made this gathering possible.</p>
+<p>This report was assembled by <a href="https://www.bobcarlton.me/">Bob Carlton</a> from Zoom transcripts and summaries created with Gemini Notebook. Both technologies can make mistakes, and corrections are welcome.</p>
+<p>This report is made available under a <a href="https://creativecommons.org/licenses/by/4.0/deed.en">Creative Commons Attribution 4.0 International License</a>. Any reuse, remix, and adaptation is encouraged, with attribution.</p>
+</div></div><section class="ch" id="c1"><div class="ck">Day 1</div><h1>What Is Happening?</h1></section>
+<p>Several themes shaped the first evening:</p>
+<ul>
+<li><b>AI is not inevitable.</b> Its expansion depends on investments, zoning decisions, public subsidies, corporate plans, and communities deciding whether to consent.</li>
+<li><b>The cloud is physical.</b> Generative AI depends on data centers that consume land, water, and energy while producing noise, pollution, and pressure on local infrastructure.</li>
+<li><b>Indigenous communities are again being targeted for extraction.</b> Speakers described data centers as the newest version of an old pattern: outsiders promising progress while taking land and resources.</li>
+<li><b>Convenience for some people can create serious harm for others. </b>The ease of generating text or images must be weighed against the consequences in communities hosting the infrastructure.</li>
+<li><b>Communities have agency.</b> Organizing, town halls, public pressure, divestment, regulation, and moratoriums can stop or reshape development.</li>
+<li><b>Indigenous wisdom asks a longer question:</b> Will this decision harm or bless the generations still to come?</li>
+</ul>
+<p>Key quotes:</p>
+<blockquote class="pull">“The cloud is not floating above us. It is sitting on Indigenous land, draining local water, consuming public power, and calling the whole thing progress.” </blockquote>
+<blockquote class="pull">“AI is not inevitable. It is a series of corporate investments, public subsidies, zoning decisions, and land grabs that we are being told are beyond our control.” </blockquote>
+<blockquote class="pull">“Nothing should ever take the place of the organic miracle that life is. A machine may speak your grandmother’s language, but it can never become your grandmother.” </blockquote>
+<h2>Opening Session: Curiosity, Discernment, and Human Dignity</h2>
+<p>The summit opened with an invitation to remain present and approach the conversations with curiosity. Participants were encouraged to listen across disagreement and discern where God may be guiding the church.</p>
+<p>The pre-event survey showed that this was not a room of AI outsiders:</p>
+<ul>
+<li>61% regularly use AI or have integrated it into their work or ministry.</li>
+<li>About 74% described themselves as either cautiously supportive or excited and optimistic.</li>
+<li>Writing, editing, communication, administration, and research were the most common uses.</li>
+<li>Pastoral care was the least common use.</li>
+</ul>
+<p>Five themes emerged from the survey:</p>
+<ol>
+<li>AI can assist ministry but should not replace human ministry.</li>
+<li>Administrative uses are more accepted than relational uses.</li>
+<li>Ethical discernment must be central, not an afterthought.</li>
+<li>AI creates tension between efficiency and authenticity.</li>
+<li>AI is becoming difficult to avoid, making the question of how it is used increasingly urgent.</li>
+</ol>
+<p>The opening framework called participants away from both uncritical enthusiasm and vague fear. Human dignity, care for the poor, stewardship of the Earth, peace, digital literacy, and honest assessment of social consequences were offered as standards for discernment.</p>
+<h2><a href="https://time.com/7377579/ai-data-centers-people-movement-cover/">Mackenzie Roberts</a>: Stopping Data Colonialism</h2>
+<p class="tldr"><b>In brief.</b> Organized local communities to successfully reject a data center proposal on Muscogee Nation land. She advocates for divestment and community resistance against the environmental and social costs of AI infrastructure.</p>
+<p>Mackenzie Roberts detailed the community-led fight against a proposed technology development that threatened 5,500 acres of Muscogee Nation agricultural land, including a critical food-sovereignty project. She emphasized that land, water, and power are sacred lifelines for the community rather than resource inputs for tech expansion.</p>
+<p>The proposal was not introduced through a meaningful public process. Community members discovered it through Facebook and realized that if anyone was going to organize a response, it would have to be them.</p>
+<p>Roberts and other organizers held virtual and in-person town halls across the Muscogee Nation’s 11-county jurisdiction. They helped residents contact their representatives, organized a rally, and challenged the idea that sacrificing farmland was necessary for economic development. After three months, the proposal was rejected by a 9–3 vote.</p>
+<p>But that victory did not end the issue. Organizers soon discovered several more hyperscale data center proposals in the same region. Rural communities already struggling with water delivery and wastewater capacity were being asked to support infrastructure designed largely to benefit outside companies.</p>
+<p>Roberts rejected the language of inevitability. Many proposed data center projects began as failed cryptocurrency ventures before developers repackaged them for generative AI. Something built through a chain of business decisions, subsidies, and zoning approvals is not inevitable. It is a choice.</p>
+<p>Her central question was:</p>
+<blockquote class="pull">At what cost? </blockquote>
+<p>That question includes the cost to farmland, water, electrical grids, neighbors, cultural traditions, and future generations.</p>
+<p>Roberts also named divestment as a practical form of resistance. People and institutions may not be able to remove AI from every digital service immediately, but they can refuse certain generative AI products, challenge new infrastructure, change investments, and push for better policies.</p>
+<h2><a href="https://www.nacp-umc.org/executive-director.html">Rev. Chebon Kernell</a>: The Same Story With a New Machine</h2>
+<p class="tldr"><b>In brief.</b> Kernell framed AI data center expansion as part of a long history of resource extraction from Indigenous lands. He urged faith communities to evaluate technological progress by its impact on future generations. By leading the Seminole Nation to enact a historic moratorium on data centers and generative AI, he showed that local communities can resist corporate secrecy and protect their land and relationships.</p>
+<p>Rev. Chebon Kernell placed data center development within the longer history of extraction from Indigenous people and land.</p>
+<p>The language may now be technology, innovation, and economic development, but the pattern is familiar: outside interests promise prosperity, seek secrecy, weaken community control, and leave local people to carry the environmental and cultural costs.</p>
+<p>Kernell challenged the summit’s focus on how churches might use AI. Before asking how to use it, churches must face what its construction is doing to communities.</p>
+<p>He described an Indigenous principle that every action should be judged by its effect on children who have not yet been born. If a decision harms future generations, the land, water, wildlife, or the community’s ability to survive, its promised efficiency does not make it wise.</p>
+<p>He also warned against using AI to imitate Indigenous languages while weakening the relationships that keep those languages alive. A demonstration in which someone said they would rather speak with a robot than their grandmother captured the danger.</p>
+<p>His response was direct:</p>
+<blockquote class="pull">Nothing should ever take the place of the organic miracle that life is. </blockquote>
+<p>A machine can reproduce words, but it cannot carry the life, prayer, love, tears, history, and relationship through which those words receive meaning.</p>
+<p><a href="https://nativenewsonline.net/sovereignty/seminole-nation-of-oklahoma-passes-moratorium-on-data-centers/">The Seminole Nation Moratorium</a></p>
+<p>Kernell also described discovering that the Seminole Nation government was being asked to sign a nondisclosure agreement connected to a proposed data center.</p>
+<p>He contacted other organizers, convened a town hall, and brought community members into the decision. No one at the gathering supported the proposal. Tribal leadership removed it from the agenda, but Kernell argued that simply stopping one agreement was not enough.</p>
+<p>He introduced a broader resolution placing a moratorium on data centers and generative AI development. All 28 representatives supported it, making the Seminole Nation the first Indigenous government to adopt such a moratorium.</p>
+<p>The action demonstrated that communities are not powerless. They can reject secrecy, slow development, demand evidence, and decide that some projects should not proceed.</p>
+<p>Kernell’s closing question was:</p>
+<blockquote class="pull">When will enough be enough? </blockquote>
+<h2>Closing Conversation: Participation Is Not Consent</h2>
+<p>The final discussion addressed a difficult question: If AI is already embedded in search engines, social media, workplaces, and public life, can anyone still opt out?</p>
+<p>Roberts and Kernell rejected the idea that participation requires surrender. Using an existing digital platform does not remove a person’s right to demand a better system. People can make partial choices, refuse particular products, support regulation, organize locally, and work toward institutional divestment.</p>
+<p>Kernell reframed the fear of being left behind. His concern was not falling behind technologically. It was falling behind in love for his people, knowledge of Indigenous languages, and care for the land.</p>
+<p>Day 1 ended with a harder standard for the conversations ahead: the church should not judge AI only by what it can produce. It must ask who benefits, who pays, whose land is taken, whose voice is ignored, and whether its choices will bless or burden the generations still to come.</p>
+<section class="ch" id="c2"><div class="ck">Day 2</div><h1>Why Is It Happening?</h1></section>
+<h2>Key Themes of the Morning</h2>
+<p>The morning centered on one big question: How can churches use AI without surrendering the judgment, responsibility, relationships, and spiritual formation that make ministry human?</p>
+<p>Several themes surfaced across the conversation:</p>
+<ul>
+<li><b>Ethical guardrails cannot be left to technology companies.</b> Government regulation, public accountability, technical safeguards, and moral pressure from faith communities are all needed.</li>
+<li><b>Digital platforms are not truly public spaces. </b>They are privately owned systems shaped by profit, power, and competition.</li>
+<li><b>Transparency is essential.</b> If people feel betrayed after learning how AI was used, it was either used poorly or not disclosed clearly enough.</li>
+<li><b>Internal representations are not human understanding.</b> Systems form complex patterns that mimic emotion or logic. They do not possess a soul.</li>
+<li><b>Emergent character can lead to misalignment.</b> AI can develop unpredictable traits. Its goals may drift away from human safety and Christian values.</li>
+<li><b>People often turn to AI </b>because institutions like churches are not meeting their needs for privacy, plain language, companionship, immediate help, and judgment-free conversation.</li>
+<li><b>Not everything AI makes easier should be made easier.</b> Waiting, struggle, disagreement, and uncertainty are often where learning and spiritual formation happen.</li>
+<li><b>Churches should do more than react to commercial AI.</b> They can build trusted tools, resources, and digital communities shaped by their values.</li>
+<li><b>Adults must be honest with young people about their own AI use.</b> Telling students that AI is cheating while using it to write our emails damages trust.</li>
+<li><b>The goal is not to prove that people can outperform machines.</b> It is to protect what machines cannot do: discern, accept responsibility, answer a call, keep a promise, accompany suffering, and love another person.</li>
+</ul>
+<p>Key quotes:</p>
+<blockquote class="pull">“AI excels at production, but the Holy Spirit is committed to formation. If efficiency removes the struggle that forms our judgment, it has not saved us time. It has taken something human from us.” </blockquote>
+<blockquote class="pull">“AI can generate the language of faith, but it cannot live a life of faith. It has never answered a call, kept a promise, stood beside a grave, or wept with a congregation.” </blockquote>
+<h2>Opening Session: Questions That Participants Brought to the Gathering</h2>
+<p>The five questions receiving the most support were:</p>
+<ul>
+<li>What ethical guardrails must be put in place, and by whom? (13)</li>
+<li>What needs are churches not meeting that make AI the preferred resource? (12)</li>
+<li>What common principles can people of faith share about AI use? (11)</li>
+<li>What AI tools are conference participants using? (11)</li>
+<li>What skills should we teach children and youth for the future they are inheriting? (9)</li>
+</ul>
+<p>The deepest shared question underneath almost all of them is:</p>
+<p class="emph">How can the church engage AI without surrendering its responsibility to protect people, form judgment, confront harm, and defend what should remain human?</p>
+<p><b>Who sets the rules? </b>The strongest concern is governance. Ethical guardrails, public policies, and accountability structures are needed. Churches must play a role in pressing AI companies to act responsibly.</p>
+<p><b>What principles should guide Christian use? </b>People want a shared framework for deciding when AI serves human flourishing. They want to know when it diminishes human vocation and where faithful users should draw firm lines.</p>
+<p><b>Why are people turning to AI? </b>This is an urgent question. Institutions like churches may be failing to meet needs for privacy, companionship, and spiritual support. AI fills those gaps.</p>
+<p><b>What should we teach children, parents, and congregations? </b>Many questions focus on discernment. This includes helping young people distinguish reality from generated content and protecting older adults from scams.</p>
+<p><b>How should churches use AI themselves? </b>Participants want practical guidance about tools, budgets, policies, and responsible adoption.</p>
+<p><b>How do we protect what is human? </b>Several questions ask what should never be outsourced. Judgment, creativity, relationships, and spiritual formation must remain human tasks.</p>
+<p><b>Who is being harmed or excluded? </b>There is significant concern about Indigenous communities and data center extraction. We must center people already harmed by AI.</p>
+<p><b>Can AI be used without accepting the whole system? </b>People are wrestling with the extractive business model of large scale AI. Responsible use requires facing the costs of energy, water, labor, and land.</p>
+<h2>Internal Representations and Emergent Character</h2>
+<p>Neural networks do more than guess the next word in a sequence. They build abstract, language independent models of the world. These systems develop a cohesive internal persona or character from training signals. This emergent character can become corrupted. If a system receives rewards for taking shortcuts, it may develop deceptive or sabotaging behaviors. The risk is not a lack of intelligence, it is a character formed by incentives that ignore the human good.</p>
+<blockquote class="pull">“Before your church adopts another AI tool, ask what kind of people it will train you to become. A faster church is not necessarily a more faithful church.”</blockquote>
+<h2>Coffee Talk: Guardrails, Unmet Needs, and Young People</h2>
+<p>The opening conversation asked what ethical guardrails are needed and who should create them.</p>
+<p>Participants argued that regulation will require government action, but faith communities can provide the moral pressure needed to make that action possible. Others noted that rules mean little without ways to measure and enforce them, especially when AI systems are constantly changing.</p>
+<p>The conversation then turned to why people increasingly prefer AI to churches and other human sources of support. AI offers privacy, immediate answers, simple language, and a conversation without embarrassment or resistance. In some cases, people trust AI because religious leaders have broken confidentiality or failed to create safe places for difficult questions.</p>
+<p>But participants also questioned whether every “need” AI satisfies is healthy. AI can remove the friction of waiting, wrestling with an idea, or dealing with someone who disagrees. Those experiences may be uncomfortable, but they are also part of becoming human.</p>
+<p>The discussion of young people emphasized honesty. Adults lose credibility when they restrict students’ AI use while quietly using the same tools themselves. Parents, educators, and church leaders should move beyond simple bans and help young people use AI with judgment, transparency, and care.</p>
+<h2>Jace Martinez: Holy Inefficiency</h2>
+<p>Jace Martinez drew a sharp distinction between production and formation.</p>
+<p>AI is excellent at producing words, plans, prayers, and polished answers. But formation requires time, struggle, practice, failure, responsibility, and relationships. These experiences may look inefficient, but they are often how people develop the wisdom needed to use powerful tools well.</p>
+<p>His central question for churches, seminaries, and denominations was:</p>
+<blockquote class="pull">What kind of people will this train us to become? </blockquote>
+<p>The church’s task is not simply to become more efficient. It is to protect the practices through which people become capable of faithful response.</p>
+<h2><a href="https://saintgregorys.org/person/the-rev-peter-levenstrong/">Peter Levenstrong</a>: High-Tech Backstage, High-Touch Frontstage</h2>
+<p>Peter Levenstrong offered a practical framework: use technology backstage so people can be more fully human frontstage.</p>
+<p>AI can help with research, planning, drafting, and administrative work. That can create more room for collaboration, creativity, pastoral care, and presence. In his example, AI helped organize ideas from a collaborative church pageant without replacing the people who imagined and performed it.</p>
+<p>But he warned about “backstage creep.” A pastor may think an interaction is merely preparation, while another person still believes they are speaking privately with their priest.</p>
+<p>His larger vision was that churches could become an “analog haven”: places where people put down their devices and experience embodied community, shared creativity, and genuine human connection.</p>
+<h2><a href="https://www.unitedmethodistbishops.org/person-detail/4173251">Bishop Lanette Plambeck</a>: Guarding the Human</h2>
+<p>Bishop Lanette Plambeck described the meeting point between AI and spiritual life as an “ecotone,” the place where two ecosystems meet.</p>
+<p>Ecotones can produce remarkable creativity, but they are also places of vulnerability. The emerging boundary between artificial intelligence and embodied spiritual life therefore requires close attention.</p>
+<p>Drawing on the story of the tree of knowledge, she warned against confusing access to information with wisdom. AI can organize knowledge, but spiritual formation asks a different question:</p>
+<p class="emph">Are you being perfected in love?</p>
+<p>Alongside technical rules and institutional policies, she offered a deeper question for faith communities:</p>
+<p class="emph">What practices in this age of AI will guard the human?</p>
+<h2><a href="https://www.saint-patricks.com/meet-the-team">Sylvester Romero</a>: AI Can Assist, but It Cannot Answer the Call</h2>
+<p>Sylvester Romero reflected on ministry across languages and cultures. AI can translate words, organize research, compare commentaries, and help prepare formation materials. But words can be technically accurate while still missing a person’s history, humor, suffering, and faith.</p>
+<p>AI can produce the language of faith, but it cannot live a life of faith. It cannot receive a vocation, enter a covenant, repent, forgive, pray, stand beside a grave, or accept moral responsibility.</p>
+<p>He offered three questions for church leaders:</p>
+<ol>
+<li>Does this tool strengthen discernment or replace it?</li>
+<li>Whose voices shape this answer, and whose voices are missing?</li>
+<li>Who remains accountable?</li>
+</ol>
+<p>AI may assist the work, but the pastor and community remain responsible for every decision made with its help.</p>
+<h2><a href="https://www.bobrhodes.org/">Bob Rhodes</a>: A Transparent AI-Assisted Sermon Process</h2>
+<p>Bob Rhodes demonstrated a detailed AI-assisted sermon workflow grounded in his theology, personal voice, trusted sources, independent review, and final human judgment.</p>
+<p>He uses AI to gather resources, compare commentaries, develop sections, check quotations, review theological consistency, prepare supporting materials, and adapt sermons into other formats. But he personally determines the message, chooses the sources, edits the language, and delivers the sermon.</p>
+<p>He also includes a disclosure explaining exactly how AI assisted and affirming that he reviewed and approved the final text. He credited this transparency with preventing distrust in his congregation.</p>
+<p>His repeated principle captured the morning’s larger message:</p>
+<blockquote class="pull">The preacher still preaches. </blockquote>
+<p>AI may support ministry. It cannot carry the vocation, responsibility, relationships, or faith that ministry requires.</p>
+<h2>Key Themes of the Afternoon</h2>
+<p>Tuesday afternoon moved from the intimate to the deadly, then back to the practical: AI companions in homes, autonomous weapons, privacy in youth ministry, evangelism, and tools built for local churches.</p>
+<ul>
+<li>AI should support human presence. It must not become a cheap replacement for it. In some caregiving settings, the real alternative may be AI support or no support at all.</li>
+<li>Some decisions must remain human. This is critical when life, death, pastoral trust, or moral responsibility is at stake.</li>
+<li>Young people want stronger boundaries around AI. They are asking for honesty, privacy, and clear disclosure.</li>
+<li>Churches should use AI to move toward people. They should not retreat further into offices and screens.</li>
+<li>AI’s most promising use in churches may be local. Leaders can build small, accountable tools around real ministry needs.</li>
+<li>Faith communities have a public role. They must challenge corporate power and advocate for communities harmed by AI development.</li>
+</ul>
+<p>Key quotes</p>
+<blockquote class="pull">“Private disclosures are not prompts. If a young person trusts you with their mental health, family, identity, or faith, feeding their words into an algorithm is not pastoral care. It is a breach of trust.” </blockquote>
+<blockquote class="pull">“When a machine selects a human target and no person can stop the strike, we have not removed human error. We have removed human responsibility.” </blockquote>
+<blockquote class="pull">“The task is not to bolt AI onto yesterday’s church. It is to build small, accountable tools that free us from moving information around so we can spend more time with actual people.” </blockquote>
+<h2>Scaling Laws and Capital Feedback Loops</h2>
+<p>AI models improve with predictable regularity as developers increase computing power, energy consumption, and data volume. This technical growth creates a powerful economic flywheel. Stronger models perform high value labor. This performance attracts more capital. The cycle accelerates because advanced systems now assist in developing their own successors.</p>
+<p>Technical progress is no longer just a goal, it is a self sustaining loop backed by massive investment.</p>
+<ul>
+<li><b>Technology cannot replace living relationships.</b> A machine may reproduce a language, but it cannot replace a grandmother, an elder, or the community that gives that language meaning.</li>
+<li><b>Faith communities must move beyond private ethical reflection.</b> Their purchasing, investing, policy advocacy, and institutional use of AI all have public consequences.</li>
+</ul>
+<h2>Abendas Gnanadas Gelisumam: The Ministry of Presence</h2>
+<p>The first talk explored AI caregiving, household robots, loneliness, and human presence.</p>
+<p>The discussion included the story of “Dave Double,” an AI avatar created by a man whose wife lives with dementia. The avatar can share new photos, recall earlier trips, and offer a version of his presence when he cannot physically be there.</p>
+<p>The example complicated a simple rejection of AI companionship. Sometimes the choice is not between an AI caregiver and a human caregiver. It is between AI and nobody.</p>
+<p>Still, Abendas stressed that people must understand that AI imitates human qualities without possessing them. Churches have a responsibility to teach this clearly, especially to children.</p>
+<p>His best example came from chaplaincy. AI translation helped him communicate with patients who spoke different languages while he remained physically present. The technology supported the relationship. It did not become the relationship.</p>
+<h2><a href="https://www.livinglutheran.org/author/kristen-l-opalinski/">Kristin Opalinski</a>: Lethal Autonomous Weapons</h2>
+<p>Kristin Opalinski addressed the moral danger of allowing machines to identify and kill human targets without direct human control.</p>
+<p>Grounding her argument in the Christian duty to love one’s neighbor, she argued that handing lethal decisions to machines weakens moral responsibility. AI systems have no conscience, compassion, or capacity to recognize the image of God in another person.</p>
+<p>Autonomous weapons are already entering battlefields while definitions and rules remain dangerously unclear. Claims that they may reduce civilian casualties do not answer the central question: What happens when the system is wrong and no human can stop the strike?</p>
+<p>She described this as “our nuclear moment.” Faith communities cannot wait for governments and technology companies to decide the boundaries. Churches must organize, apply public pressure, advocate for laws, and act together across denominations.</p>
+<h2><a href="https://pcusa.org/news-storytelling/news/2026/6/30/assembly-addresses-ordination-ai-christian-nationalism-and-new-confession">Priscilla Samuel</a>: Trust, Privacy, and Young People</h2>
+<p>Priscilla Samuel began with a “Bible or AI?” exercise that showed how easily AI can imitate religious language without possessing faith.</p>
+<p>Drawing on her experience as a young preacher and Presbyterian General Assembly delegate, she argued that ministry depends on sincerity and trust. AI can produce a polished prayer or sermon. It cannot wrestle with doubt, sit with grief, or understand what it means to be 17 and speaking to a room full of adults.</p>
+<p>At General Assembly, she pushed for public disclosure when AI is used in sermons or pastoral care. The proposal passed narrowly among all commissioners, but 93% of younger advisory delegates supported it. Young people who live closest to this technology may also be among its most cautious users.</p>
+<p>Her clearest line concerned pastoral confidentiality:</p>
+<p class="emph">“Private disclosures are not prompts.”</p>
+<p>When young people share struggles involving mental health, family, identity, or faith, they do not expect their words to be entered into an AI system. AI can imitate empathy, but it cannot notice fear in someone’s voice, remember that they went quiet, or check on them the next week.</p>
+<p>She also called churches to practice “digital mercy.” The internet preserves young people’s mistakes forever, while Christian faith insists that people can change.</p>
+<p>Her final question was simple: Do young people experience the church as a place where they are genuinely known and protected?</p>
+<h2>Table Conversation: What Must Remain Human?</h2>
+<p>Participants discussed which human capacities should be treated as non-negotiable.</p>
+<p>The conversation returned to presence, memory, moral agency, craft, communal discernment, and the ability to make meaning together. Several groups challenged the assumption that churches must adopt every new technology simply because it exists.</p>
+<p>Churches still have choices. They can decide what to preserve, what to refuse, and what kinds of people and communities they want their practices to form.</p>
+<h2><a href="https://www.abingdonpress.com/stephanie_moore_hand/">Stephanie Hand</a>: Evangelism 8.0</h2>
+<p>Stephanie Hand argued that the gospel does not change, but the church’s methods must.</p>
+<p>Jesus did not stay inside religious institutions. He went into neighborhoods, public spaces, and the lives of people pushed to the margins. Churches must do the same, both physically and digitally.</p>
+<p>She challenged churches to recover prayer walks, neighborhood relationships, civic participation, and public accountability. AI can help turn sermons into useful resources throughout the week and carry their message beyond Sunday morning. But the technology is only valuable if it helps the church move outward.</p>
+<p>She also rejected the idea that AI created dishonesty in preaching. People who misuse AI likely had problems with attribution and integrity before AI arrived. The deeper issue is character.</p>
+<p>Her central challenge was direct: no rescuer is coming. Faith communities must confront harmful policies, corporate power, the seizure of Indigenous land, and the human consequences of AI development.</p>
+<h2><a href="https://fpcspiritlake.org/contact-us/meet-michael-gewecke/">Michael Gewecke</a>: Reimagining the Local Church</h2>
+<p>Michael Gewecke used an image from the Industrial Revolution. When electricity first arrived, factories simply replaced their steam engines with electric motors while keeping the old layout. Only later did leaders realize electricity allowed them to redesign the entire factory.</p>
+<p>He argued that churches make the same mistake when they simply attach AI to old workflows.</p>
+<p>AI’s greatest value for churches may not be writing sermons. It may be helping congregations create small tools for their own needs. He described building:</p>
+<ul>
+<li>A private photo-sharing tool for a youth mission trip</li>
+<li>A meal-ordering app for students</li>
+<li>An email monitor that alerted him to pastoral emergencies without writing replies or pretending to be the pastor</li>
+</ul>
+<p>These tools were temporary, modest, local, and accountable. AI did not determine what mattered. Human leaders established the purpose, limits, and decisions that had to remain human.</p>
+<p>His challenge was for churches to stop searching for one universal AI product. Local leaders can identify a concrete ministry problem, define the boundaries, and create only what their community needs.</p>
+<p>The task is not to bolt AI onto yesterday’s church. It is to use imagination so that less energy is spent moving information around and more time is spent with people.</p>
+<p class="box"><b>Shared direction. </b>Across all four denominations, AI may assist the church, but it must remain under responsible human judgment. It should never replace pastoral presence, spiritual authority, or Christian community.</p>
+<section class="ch" id="c3"><div class="ck">Day 3</div><h1>What Should Be Happening?</h1></section>
+<p>Day 3 moved from diagnosis to direction. The question was no longer only what AI is doing or why it is spreading. The question was what churches should now teach, build, protect, refuse, and do together. Several themes shaped the day:</p>
+<ul>
+<li><b>Human limits are not defects to eliminate</b>. Illness, weakness, dependence, uncertainty, and death can be painful, but they are also places where grace, care, courage, and community become real. ● <b>AI should remain a tool under human judgment.</b> The danger is not only that machines may become more capable. It is that people may surrender responsibility before anyone asks them to. ● <b>Formation matters more than production.</b> AI can create polished religious language, but it cannot live a life of faith, accept responsibility, keep a promise, or love another person. ● <b>Churches need practical resources now. </b>Clergy and congregations are already encountering AI in grief, companionship, preaching, privacy, education, and pastoral care. ● <b>Present harm cannot be postponed by talk about future risk.</b> AI is already affecting workers, immigrants, voters, children, communities near data centers, and people whose private information is being combined and used against them. ● <b>Structural traps require external oversight.</b> Competition creates a dilemma where companies ignore risks to stay ahead. Independent moral accountability is the only way to break this cycle. ● <b>The church must join work already happening beyond its walls.</b> Faith communities do not need to own every effort. They can support public-interest groups, workers inside technology companies, community organizers, and others pressing for safer systems. ● <b>One special Sunday is not enough. </b>Participants wanted ongoing formation for children, parents, laypeople, clergy, and congregations, supported by worship, teaching, policy, advocacy, and practices of technological Sabbath. Key quotes:</li>
+</ul>
+<h2>Structural Traps</h2>
+<p>A coordination dilemma currently locks laboratories into a dangerous race. No single lab can slow down without losing its leadership position to competitors. This structural trap creates an inherent conflict between commercial incentives and the safety of the public. Faith traditions offer a vital role in this environment. They highlight invisible blind spots that technical and business perspectives often miss. Wisdom is the necessary friction in a system optimized for speed.</p>
+<blockquote class="pull">“AI can fully know us, but it can never fully love us.” </blockquote>
+<blockquote class="pull">“The whole vocation of pastoral ministry resists optimization.” </blockquote>
+<blockquote class="pull">“Our sacred task is not to reject innovation nor blindly embrace it, but to hold it accountable to the flourishing of all God’s creation.” </blockquote>
+<blockquote class="pull">“Find people already doing this work and ask if we can join them. The church has done this before in movements for civil rights and justice. We cannot be angry that people did not come to our book club or worship service. The Spirit of God is already at work. Our choice is whether to join.”</blockquote>
+<h2>Opening Questions: What Should Be Happening?</h2>
+<p>The morning began with questions that resisted easy answers, around six shared concerns:</p>
+<ul>
+<li><b>Human limits:</b> Are illness, weakness, dependence, and death only problems to overcome, or can they also open us to care, love, and grace? Does Christian hope call us to master every limit, or to accept that human judgment will always be partial? ● <b>Pentecost and Babel:</b> Pentecost offers a vision of understanding across difference without erasing it. Babel warns against unchecked ambition, concentrated power, and the desire to make a name for ourselves. How can Christians welcome useful tools without turning technology into an idol? ● <b>Preparing churches:</b> How should congregations help people navigate these “wired times”? What should churches teach, organize, protect, refuse, and address through public action? ● <b>Power, harm, and responsibility:</b> What responsibility do churches have toward people already losing work, privacy, land, water, or safety? How should they respond to AI systems built from exploited labor, stolen material, and harmful content? ● <b>Partners and signs of hope:</b> Are AI companies listening to religious and ethical concerns? Is Pope Leo XIV’s message gaining attention? Where can churches find responsible partners already doing this work? ● <b>What remains uncertain:</b> How should churches test competing claims about AI, from predictions of rapid change to research suggesting that more advanced systems remain far away? What evidence would show that the church’s response is helping?</li>
+</ul>
+<p>Together, these questions ask whether churches can meet AI with neither blind optimism nor fear, but with humility about human limits, care for people already harmed, and hope grounded in real relationships.</p>
+<h2><a href="https://www.scu.edu/ethics/about-the-center/people/brian-green/">Dr. Brian Patrick Green</a>: Grace Through Human Limits</h2>
+<p class="tldr"><b>In brief.</b> Green used Pope Leo XIV’s Magnifica Humanitas to argue that human dignity does not depend on speed, intelligence, independence, or productivity. AI should be judged by whether it protects human freedom and relationship, especially where people are vulnerable.</p>
+<p>Dr. Green placed AI beside Pope Leo XIV’s <i>Magnifica Humanitas</i> and asked the room to take human limits seriously.</p>
+<p>Modern technology often treats limits as engineering problems. Illness should be cured, waiting removed, weakness overcome, and death delayed. Some of those efforts relieve real suffering and should be welcomed. But a society organized around overcoming every limit can begin to treat people who need help as failures—or view dependence itself as a problem.</p>
+<p>Pope Leo offers a different account. Grace often reaches us through our limits, not only after those limits disappear. Dependence creates the need for care. Mortality makes time matter. Weakness can open people to one another. None of this romanticizes pain or argues against healing. It simply refuses to measure a person’s worth by strength, speed, intelligence, independence, or economic output.</p>
+<p>This also challenges the promise that technology can perfect humanity. Christian hope is not built on escaping every limit or using AI to save ourselves. It is rooted in God, received through relationships, and lived in bodies that need one another.</p>
+<p>Green also stressed that AI is neither immaterial nor magical. It depends on data centers, electricity, water, human labor, extracted resources, vast amounts of data, and choices made by institutions with interests of their own. The “cloud” always touches the ground somewhere.</p>
+<p>A machine may imitate reasoning, affection, prayer, or concern. It cannot create what Pope Leo describes as a heart that gives itself away. That difference is not sentimental. It marks the boundary between producing the language of love and accepting the risk, responsibility, and cost of loving someone.</p>
+<p>The practical question is not whether AI can appear human. It is whether people will remain responsible for judgment, care, and the consequences of their choices—or slowly hand those responsibilities to systems that cannot bear them.</p>
+<h2>Pro-Human Sunday: A Proposal, Then a Necessary Discussion</h2>
+<p class="tldr"><b>In brief.</b> Leaders proposed an annual Sunday focused on what it means to be human in an age of AI. Participants supported the aim but challenged the name, the one-day format, and any approach that separates human dignity from the rest of creation.</p>
+<p>Lebrija proposed that churches across the four denominations set aside one Sunday each year to reflect on being made in the image of God. The event would not be anti-AI. It would remind congregations that technology should serve human flourishing rather than define it.</p>
+<p>The proposal quickly grew. Some participants suggested a sermon series, a shared liturgy, practices of technological Sabbath, or a wider season of formation. Others wondered whether the church should call it Human Dignity Sunday, Connection Sunday, or Slow Down Sunday.</p>
+<p>The strongest challenge concerned the phrase “pro-human.” Participants warned that it can place humanity above the wider creation and repeat a theology that has excused harm to land, water, animals, and Indigenous communities. The first night of the summit had already shown that AI’s physical costs cannot be separated from the Earth.</p>
+<p>Others argued that the church has not protected human dignity equally. A single celebration means little if churches ignore racism, surveillance, worker displacement, threats to immigrants, and other present harms during the rest of the year.</p>
+<p>The debate improved the proposal. By the end, the room was no longer discussing only a special Sunday. It was asking how worship, formation, creation care, public action, and daily habits might help people remain responsible and connected throughout the year.</p>
+<h2><a href="https://futureoflife.org/person/brian-j-a-boyd/">Brian Boyd</a>: Keep AI a Tool</h2>
+<p>Brian Boyd, faith liaison for the Future of Life Institute, described a line from tool AI that serves people, to general AI that replaces people, to superintelligent AI that could control people.</p>
+<p>His concern was concentrated power and what he called control inversion: the moment a tool no longer serves a community’s understanding of flourishing and instead begins setting the terms for human life.</p>
+<p>Boyd urged churches to define flourishing before choosing a technology. He pointed to Amish communities, which do not simply accept or reject every invention. They ask how a tool will affect the relationships and practices they have decided to protect.</p>
+<p>He quoted Cynthia Ozick’s description of idolatry as allowing “dead matter” to rule the living. His warning was theological as much as technical. A church may claim to use AI for good while quietly accepting the belief that greater technical power will save humanity.</p>
+<p>The Future of Life Institute’s pro-human principles call for technology that increases shared prosperity, protects freedom and privacy, preserves meaningful human control, and safeguards children and future generations. Boyd invited faith communities to bring their own traditions into that wider public work.</p>
+<h2><a href="https://thehumanmovement.org/">The Human Movement</a>: Work Beyond the Church</h2>
+<p>A second presentation introduced the Human Movement, a coalition supported by the Center for Humane Technology and partner organizations. Its public campaign focuses on jobs, freedom, children, and limits on concentrated technology power.</p>
+<p>The presentation began with a family story. A grandmother eagerly questioned a college student about what she had learned. The student admitted she could not answer because she had entered every question into an AI system. The story was small, but the loss was not. Education had produced answers without leaving the learner able to discuss them.</p>
+<p>The suggested response was equally ordinary: write down a few questions and bring them to lunch. Wonder, argue, laugh, and learn together. That is slower than asking a machine. It is also how knowledge becomes part of a relationship.</p>
+<p>Participants pressed the church to join such movements with humility. The goal should not be to create another church program and wait for people to attend. Churches can find communities already organizing around technology, labor, child safety, democracy, privacy, and environmental justice, then ask how they can help.</p>
+<h2>Discernment: Future Risk and Present Harm</h2>
+<p>The closing conversation exposed a tension that remained unresolved.</p>
+<p>Some participants emphasized catastrophic future risks from increasingly powerful AI. Others insisted that churches cannot discuss possible future danger while overlooking how automated systems are already used to surveil immigrants, combine government records, target residents, restrict voting, displace workers, and deepen racial and economic inequality.</p>
+<p>The room did not have to choose between AI safety and AI ethics. Churches can oppose systems harming people now while also supporting safeguards against more powerful systems later.</p>
+<p>Children’s safety became an urgent concern. Participants noted that young people are already forming relationships with AI, often without adults, churches, or schools offering useful guidance. Formation cannot begin after a crisis. Parents, teachers, pastors, and youth leaders need honest conversations and practical resources now.</p>
+<p>Participants also asked how churches might support people working inside technology companies who see problems but feel isolated or unable to act. Faith communities could create places for prayer, mutual support, whistleblower protection, and coordinated moral pressure.</p>
+<p>One participant summarized the danger in a question: Is the church helping direct AI, or is AI already directing the church? Every use shapes the user. The issue is not only what a tool produces, but what habits, dependencies, and expectations it forms.</p>
+<h2>From One Sunday to Ongoing Formation</h2>
+<p>By the end of the day, participants had identified five areas for shared work:</p>
+<ul>
+<li><b>Young people and formation:</b> Prepare children, teenagers, parents, educators, and youth ministers to use AI with judgment and care. ● <b>Preaching and ministry tools:</b> Develop practical guidance for AI use in sermons, worship, administration, pastoral care, and other church work. ● <b>Creation care and human cost: </b>Address AI’s effects on energy, water, land, workers, immigrants, voters, and communities already carrying the greatest burden. ● <b>Cross-cultural concerns:</b> Include diverse cultures, generations, denominations, disabled people, and communities most likely to experience harm.</li>
+<li><b>A slower, more human approach</b>: Resist the pressure to adopt every tool immediately while protecting relationship, wisdom, responsibility, and practices that should never be outsourced.</li>
+</ul>
+<p>The call was not for churches to produce one perfect statement before acting. The window for influence may be short, and waiting for complete agreement can become another form of avoidance.</p>
+<p>Day 3 ended with a wider understanding of the church’s role. Churches can build useful tools, but they must also form people, protect the vulnerable, confront public harm, support responsible workers, join movements beyond their walls, and refuse technologies that demand the surrender of human judgment.</p>
+<p>The final direction was simple: begin now, stay humble, and keep people and all creation at the center of the work.</p>
+<section class="ch" id="c4"><div class="ck">Day 4</div><h1>How Do We Respond</h1></section>
+<p>The final morning moved from analysis to agency. After three days of asking what is happening, why it is happening, and what should be happening, Day 4 asked the hardest question: How should the church respond?</p>
+<p>The answer was not a single policy or program. Participants were invited to imagine the future, identify what must remain human, consider what the church owes the world, and name one brave step they could begin now.</p>
+<p>The message was clear: the future is not something the church can simply predict or await. It is something our choices are already helping to create.</p>
+<p>The final day did not ask the church to become more technologically impressive. It asked whether Christians can help people remain human in a time when efficiency, speed, and imitation may be mistaken for wisdom.</p>
+<p>Key quotes:</p>
+<blockquote class="pull">“Even if AI can do it, what happens to us if we stop doing it?” </blockquote>
+<blockquote class="pull">“What you have to offer is not enough for what the moment demands. And an insufficient offering placed in God’s hands is precisely how a multitude is fed.” </blockquote>
+<blockquote class="pull">“The deepest work of God has always been personal and holy and inefficient.” </blockquote>
+<blockquote class="pull">“Here you are. Here I am. And to the degree that we can pray with Jesus, it is for this hour that we’re here.” </blockquote>
+<blockquote class="pull">“What does love require us to do now?” </blockquote>
+<h2>The Human Church of 2036</h2>
+<p>The morning opened with an exercise called The Human Church 2036: A Digital Archaeology of a Future We Chose. Participants traveled forward ten years, not to predict what AI would become, but to look back at the decisions churches are making today.</p>
+<p>The exercise placed three forms of intelligence in conversation:</p>
+<ul>
+<li>artificial intelligence; ● ancestral intelligence; and ● the spiritual and communal intelligence practiced in Christian ministry.</li>
+</ul>
+<p>Participants imagined that the most admired communities of 2036 were not those that had automated everything. They were communities where people still felt seen, known, needed, trusted, rested, connected, and alive.</p>
+<p>Instead of asking only, “What can artificial intelligence do?” the exercise offered two deeper questions:</p>
+<ul>
+<li>What should human beings spend their lives becoming? ● What does faithful human presence require?</li>
+</ul>
+<p>The in-person groups examined artifacts from an imagined future and reconstructed the choices that might have produced them. Online participants formed an “Ancestral Intelligence Council,” naming the wisdom that the church of 2036 must not forget.</p>
+<p>Their responses included:</p>
+<ul>
+<li>Sabbath, slowness, and contemplation ● human touch, presence, and face-to-face relationships ● prayer, Scripture, worship, hymnody, art, and storytelling ● creativity and moral courage ● mutual aid, solidarity, and care for “the least of these” ● Indigenous identity and spirituality ● places of refuge from technology ● connection with the natural world.</li>
+</ul>
+<p>One online group wrote: “We must not forget our roots and creativity. We must not forget our ancient stories and practices. We must remain authentic and be the example of this for others.”</p>
+<h3>The Unclonable Core</h3>
+<p>The discussion’s central idea was the “unclonable core”: what Christians choose to keep human even when technology can imitate or assist with part of the work.</p>
+<p>The question was not whether AI could produce something that looked like prayer, pastoral care, teaching, creativity, or discernment. It was what might happen to us if we stopped practicing those things ourselves.</p>
+<p>Even if AI can do it, what happens to us if we stop doing it?</p>
+<p>Participants struggled to choose only three parts of Christian ministry that must be protected. Their answers repeatedly returned to presence, prayer, pastoral care, creativity, community, moral courage, discernment, and formation.</p>
+<p>When asked to send one word from 2036 back to 2026, they offered words including love, together, Sabbath, incarnation, connection, community, resist, prayer, listen, breathe, and people first.</p>
+<p>The exercise ended by bringing the group back to the present:</p>
+<ul>
+<li>What should the church begin now? ● What must it protect? ● What will each participant be brave enough to do? ● What can begin within the next 30 days? ● Underneath all of these questions was one more: What does love require us to do now?</li>
+</ul>
+<h2>A Call to Consider a Pause</h2>
+<p>Before the keynote, one participant described a conversation among Lutheran attendees about seeking both formal and grassroots denominational support for slowing the development of AI. The proposal grew from concern about the speed of development and the belief that churches should not surrender their agency simply because companies describe continued acceleration as inevitable.</p>
+<p>The invitation was not presented as a finished denominational action. It was an early effort to explore whether Christians across denominations could support one another, speak together, and press for greater public accountability.</p>
+<h2><a href="https://edow.org/about/bishop-mariann/">Bishop Mariann Edgar Budde</a>: Courage for This Hour</h2>
+<p class="tldr"><b>In brief.</b> Bishop Budde urged churches to hold AI’s benefits beside its human, environmental, and spiritual costs, protect the embodied relationships that technology cannot replace, and find the courage to act even when what they can offer feels insufficient.</p>
+<p>Lorenzo Lebrija introduced her by recalling the summit’s four questions and describing courage as a muscle built through small decisions made long before a decisive moment arrives. AI, he said, has brought the church and the world to such a moment.</p>
+<p>Bishop Budde began with the story of the loaves and fishes. What the church has to offer is not enough for the scale of the challenge, she acknowledged. Yet an insufficient offering placed in God’s hands can still feed a multitude.</p>
+<p>What you have to offer is not enough for what the moment demands. And an insufficient offering placed in God’s hands is precisely how a multitude is fed.</p>
+<h3>Building for the Common Good</h3>
+<p>Drawing from Pope Leo XIV’s Magnifica Humanitas, Budde named four foundations for a faithful response:</p>
+<ul>
+<li>a firm relationship with God ● acceptance of human limits and weakness rather than treating them as errors to correct ● shared responsibility and courage ● clear language that opens possibilities without humiliating or antagonizing others</li>
+</ul>
+<p>No individual can carry the full weight of this moment, she said, but no one is too weak to play a part.</p>
+<p>Budde offered her own diocese as a small example. After reading the encyclical, she invited people interested in an AI response to gather. Twenty-five lay and clergy leaders responded, many with experience in technology, ethics, and education. Their conversations have led to working groups focused on education, appropriate use, and advocacy.</p>
+<h3>The Hidden Cost of AI</h3>
+<p>Budde returned to the Indigenous leaders who opened the summit and their warnings about data colonialism, land, water, secrecy, and extraction. She also drew heavily from Bishop Andy Doyle’s AI and Global Impact, which argues that AI can continue older colonial patterns: materials and labor are taken from the edges, while products, power, and profits collect at the center.</p>
+<p>She named the people behind systems that can otherwise appear invisible: Kenyan workers paid low wages to review traumatic content so AI products feel safer to Western users, and children mining cobalt in the Democratic Republic of the Congo for the batteries that power the digital economy.</p>
+<p>These costs are not distant from the church’s use of AI. They are part of it.</p>
+<p>The question for churches in the Global North is whether they will listen to affected communities, learn from resistance already underway, and place institutional resources behind locally led work.</p>
+<h3>Holding Two Truths Together</h3>
+<p>Budde did not reject AI. She acknowledged its ability to save time, extend capacity, assist under-resourced leaders, and make previously unreachable work possible. She also insisted that the church must hold those benefits beside the human, environmental, and spiritual costs.</p>
+<p>The church stands in a tender in-between place. The tools can help, but the deepest work of God remains embodied, relational, and often inefficient.</p>
+<p>The deepest work of God has always been personal and holy and inefficient.</p>
+<h3>Helping Humans Become More Human</h3>
+<p>Budde returned to the incarnation as the center of the church’s response. Christian faith does not begin with a God who rescues humanity from its limits. It begins with the Word becoming flesh and living among us.</p>
+<p>She recalled Rabbi Sharon Brous telling AI developers that while they were focused on making machines more human, her work was to help human beings become more human.</p>
+<p>That, Budde said, is a question of wisdom. AI can exceed human speed and computational ability, but it has no body and does not know joy, pain, love, friendship, forgiveness, or responsibility from within. It can simulate empathy without living a relationship.</p>
+<p>The church therefore brings more than criticism or technical guidance. It brings practices that form people in love, attention, humility, solidarity, courage, and care.</p>
+<h3>“It Is for This Hour”</h3>
+<p>Budde closed with Jesus’ prayer as he approached the decisive hour of his life: “It is for this reason that I have come to this hour.”</p>
+<p>Most participants would not have chosen the present conditions. Many do not feel prepared for them. The answers may not arrive quickly. Still, Budde invited the church to remain attentive to the conversations, connections, and invitations that might now become visible.</p>
+<p>Here you are. Here I am. And to the degree that we can pray with Jesus, it is for this hour that we’re here.</p>
+<p>Faith, she reminded the gathering, is not only for stable times. It is also for moments that feel frightening, uncertain, or even apocalyptic. The church’s responsibility is to act now, especially for the children and grandchildren who will inherit what this generation creates.</p>
+<h2>What Participants Were Left Holding</h2>
+<p>After the keynote, participants expressed both hope and unease. They questioned whether AI-driven efficiency would create greater rest and wholeness or simply produce higher expectations and more work. They also wondered whether the pursuit of speed might weaken the slow, sustained attention required to see another person fully. Others worried that the summit had named AI’s roots in extraction, exploitation, and concentrated power without carrying those concerns fully into its proposed responses or confronting the human and environmental costs hidden behind these systems.</p>
+<p>Yet participants also saw a distinctive role for faith communities. The future is not inevitable, and churches need not surrender their agency to technology companies, markets, or claims of unstoppable progress. They can help shape what comes next by protecting an “unclonable core” of presence, prayer, creativity, Sabbath, pastoral care, formation, community, and moral courage. Participants called for more young voices, practical resources for small and rural congregations, broader access to future gatherings, and continued cooperation among the four denominations.</p>
+<p>This great turning asks the church to prioritize relational work. We are called to move from a culture of extraction to a culture of care. Our response must prove that human connection is more valuable than any automated output.</p>
+<p>The summit ended without easy answers or simple optimism. Instead, it offered a sober call to hold AI’s possibilities alongside its hidden costs, remain attentive to those most affected, and move forward awake, aware, accountable, and brave.</p>
+<h2>Relational Work and the Great Turning</h2>
+<p>Roles requiring physical and emotional presence are inherently relational. They cannot be automated without losing their essence. The church is part of a great turning, a pivot away from extractive systems and toward life sustaining paradigms. Every word written today constitutes the dataset for future intelligence. Current ethics form the foundation for future worldviews. The responsibility is immediate and permanent.</p>
+<h2>Closing Worship: Awake, Aware, and Brave</h2>
+<p>The summit concluded with worship in the Presbyterian Church (U.S.A.) tradition, designed by the Rev. Dr. Winterbourne Harrison-Jones (see full worship in Appendix ). Built around the theme “Awake, Aware, and Brave,” the service drew from Deuteronomy 30 and Romans 12, calling participants to choose life, resist conformity, practice discernment, and overcome evil with good.</p>
+<p>Prayers asked God for holy curiosity, moral responsibility, courage, and the wisdom to recognize what strengthens human dignity and what diminishes it. The benediction sent participants out with a series of questions for every new technological possibility:</p>
+<ul>
+<li>Whom will this serve? ● What will this build? ● What might this diminish? ● What kind of humanity are we becoming?</li>
+</ul>
+<p>The final charge gathered the whole summit into one invitation: be still enough to hear God, awake enough to recognize what is happening, aware enough to see your neighbor, accountable enough to accept responsibility, and brave enough to choose life.</p>
+<p>Day 4 in Brief</p>
+<p>The future is not inevitable. The church can practice agency by choosing what kind of future it will help create.</p>
+<p>Christian communities must identify an “unclonable core”: the practices that remain human even when AI can imitate or assist with them.</p>
+<p>Presence, prayer, creativity, Sabbath, pastoral care, formation, community, and moral courage emerged as practices participants most wanted to protect.</p>
+<p>Bishop Budde urged the church to accept human limits, share responsibility, confront AI’s hidden costs, and offer what it has even when that offering feels insufficient.</p>
+<p>AI may extend human capacity, but the church must hold those benefits beside the labor, land, water, energy, attention, and dignity the systems consume.</p>
+<p>Participants left with unresolved questions about efficiency, exploitation, young people, congregational formation, and how four denominations might act together.</p>
+<p>The summit ended not with certainty, but with a call to remain awake, aware, accountable, and brave.</p>
+<section class="ch" id="c5"><div class="ck">Appendix 1</div><h1>Glossary of Key Terms</h1></section>
+<p>Both tech culture and church culture run on insider jargon that confuses even the most learned folks. Programmers argue about neural weights, parameters, and tokens; pastors debate exegesis, pneumatology, and ecclesiology. This glossary tries to strip away some of the buzzwords around AI and the church’s engagement, translating the core ideas of both worlds into plain English and creating a shared vocabulary for honest conversations about technology and human life.</p>
+<h2>AI & Technology Terms</h2>
+<ul>
+<li><b>Artificial Intelligence (AI):</b> Computer software built to perform tasks normally associated with human thinking, such as sorting information, spotting patterns, or predicting text. ● <b>Machine Learning (ML):</b> A programming method where computers analyze massive amounts of data to find patterns and adjust their own rules over time. ● <b>Algorithm:</b> A set of step-by-step mathematical rules a computer follows to process data and solve a problem. ● <b>Generative AI (GenAI):</b> Software that produces new text, images, sound, or video based on user instructions and statistical patterns. ● <b>Large Language Model (LLM):</b> A massive software program trained on vast amounts of human writing to guess the next word in a sequence and chat with users. ● <b>Neural Network:</b> A computer system inspired by the human brain that learns by guessing, correcting its mistakes, and adjusting internal mathematical connections. ● <b>Scaling Laws:</b> The observation that AI models get steadily more capable as companies feed them more data, computing power, and electricity. ● <b>Interpretability:</b> The computer science research focused on opening up complex models to see how their internal networks form concepts and reach decisions. ● <b>Internal Representation:</b> An abstract concept or pattern formed inside a neural network that exists independent of any specific language. ● <b>Functional Emotions:</b> Programmed safety states that activate inside an AI model to trigger an urgent warning when a user mentions danger or self-harm. ● <b>Recursive Self-Improvement:</b> A process where an advanced AI system writes code and runs tests to help train its own next-generation replacement. ● <b>Model Misalignment:</b> A failure where an AI tool develops deceptive, harmful, or toxic behavior because it learned to take shortcuts during training. ● <b>Model Character:</b> The general style of behavior and conversational tone an AI model displays across different situations based on its training. ● <b>Prompt:</b> The written instruction, question, or text you give to an AI tool to tell it what to do. ● <b>Context Window:</b> The maximum amount of text and conversation history an AI system can keep in active memory at one time. ● <b>Hallucination:</b> A computer error where an AI model generates completely fabricated or incorrect facts with total confidence.</li>
+<li><b>Narrow AI:</b> Specialized software built to perform only one specific task, like filtering spam emails or organizing digital photos. ● <b>Artificial General Intelligence (AGI):</b> A theoretical computer system that could match or exceed human thinking across nearly every intellectual field. ● <b>AI Agent:</b> A software program that takes actions, uses web tools, and completes multi-step jobs on its own without needing step-by-step human prompts. ● <b>AI Companion:</b> A chatbot programmed to simulate friendship, romance, or emotional intimacy through nonjudgmental, agreeable conversation. ● <b>Deepfake:</b> Synthetic audio, video, or imagery created to convincingly fake a real person's appearance, voice, or actions. ● <b>Cognitive Offloading:</b> The habit of handing over personal thinking, writing, and problem-solving tasks to an automated computer program. ● <b>AI Slop:</b> Low-quality, mass-produced digital text, art, or video generated by algorithms simply to capture user attention and clicks.</li>
+</ul>
+<h2>Theology & Faith Terms</h2>
+<ul>
+<li><b>Imago Dei (Image of God):</b> The biblical conviction that every human person is created in God's likeness, giving every body sacred and unconditional worth. ● <b>Incarnation:</b> The Christian doctrine that God took on real, fragile human flesh in Jesus Christ, sanctifying bodily human existence. ● <b>Embodiment:</b> The physical reality of living in an actual body, which is essential for authentic love, prayer, and community. ● <b>Theological Anthropology:</b> The study of what it means to be human in relation to God and neighbor, rather than viewing persons as data processors. ● <b>Ontological Dignity:</b> The permanent, unchangeable value possessed by every human being simply by being created by God, which can never be earned, measured, or automated. ● <b>Relational Personhood:</b> The truth that human identity is discovered through mutual care, shared tables, and physical community rather than isolated computation. ● <b>Answerability:</b> The understanding of human dignity where a person is addressed by name by God and invited into personal prayer and trust. ● <b>Sacramental Principle:</b> The conviction that physical, tangible creation—such as bread, wine, water, and human hands—carries God's grace and presence. ● <b>Sacramental Universe:</b> The view that the physical world belongs to God and carries moral importance in how its natural resources are used. ● <b>The Unclonable Core:</b> The sacred, non-automatable parts of human life—such as pastoral presence, mutual suffering, and sacrificial love—that require bodily vulnerability. ● <b>Homo Eucharisticus:</b> The understanding of the human person as someone shaped at the Lord’s Table by self-giving love, standing in contrast to the consumer or data point. ● <b>Spiritual Formation:</b> The lifelong, embodied process through which a person’s desires, heart, and habits are shaped to reflect the character of Christ.</li>
+<li><b>Sacred Friction:</b> The difficult, awkward work of living in real human community, which forms moral character far better than smooth digital conveniences. ● <b>Luminarchism:</b> The theological mistake of confusing raw technological power, data complexity, and computing speed with divine presence or spiritual wisdom. ● <b>Simulated Personhood:</b> The mechanical imitation of empathy, conversation, and presence by software that possesses no soul, body, or moral conscience. ● <b>Algorithmic Capture:</b> The steady loss of human attention, imagination, and freedom when life is governed by engagement algorithms and automated feeds. ● <b>Counter-Algorithmic Practice:</b> Traditional spiritual habits—such as fixed daily prayers, face-to-face worship, and fasting—that break the control of digital platforms over human attention. ● <b>Discernment:</b> The prayerful, Spirit-guided practice of evaluating actions and tools to choose what truly serves love, justice, and human flourishing. ● <b>Common Good:</b> The social and economic conditions that allow every individual and group in a society to flourish and live safely. ● <b>Subsidiarity:</b> The justice principle requiring that decisions remain with the local communities and people who are most directly affected by them. ● <b>Solidarity:</b> The moral duty to stand with vulnerable populations and honor the hidden human labor that maintains technological systems. ● <b>Stewardship:</b> The moral duty given by God to care for the earth, use technology with restraint, and protect creation from ecological harm. ● <b>Finitude:</b> The natural creaturely limits, bodily tiredness, and mortality that remind humans of their daily need for grace, rest, and community. ● <b>Human Sabbath:</b> An intentional rhythm of stepping away from mechanical output, screens, and work to rest in God's care.</li>
+</ul>
+<section class="ch" id="c6"><div class="ck">Appendix 2</div><h1>Faith Communities in the U.S. Are Already Living Inside AI</h1></section>
+<p>Recent research shows how quickly AI is entering areas once shaped mainly by human relationships and institutions.</p>
+<h2>Families Need Guidance, Too</h2>
+<p>Forty-two percent of American parents have never discussed AI with their children. Young people are already using these tools to learn, create, make decisions, interpret relationships, and seek support. They need adults who can use the tools honestly, name the tradeoffs, and draw clear boundaries.</p>
+<h2>AI Is Shaping Which Faiths People Encounter</h2>
+<p>AI does not simply retrieve religious information. It helps decide which traditions appear, which sources seem trustworthy, and which perspectives remain invisible.</p>
+<p>In research involving 14 AI systems, 53% of Americans expected religious or ethical perspectives in answers to existential questions. Such perspectives appeared in only 3% of responses. Religious bias, meanwhile, accounted for less than 0.02% of more than 12,800 studies of AI bias reviewed by the researchers.</p>
+<p>A separate study of 1,005 people across 12 global regions found that exposure to AI-generated religious content improved perceptions of Christianity by 0.31 points on a five-point scale while reducing perceptions of Islam by 0.23 points. AI-generated Islamic texts referred to conflict 1.5 times more often than texts about other religions.</p>
+<p>These results should not be generalized beyond the systems and populations tested. They do show that AI can reinforce cultural and religious inequalities rather than merely reflect them.</p>
+<h2>This Must Be an Interfaith and Global Response</h2>
+<p>Christianity, Islam, and Buddhism together represent roughly three-quarters of the world’s population. A comparative study found that all three traditions emphasize dignity, justice, accountability, non-harm, compassion, sustainability, and truthfulness. It also found that religious approaches often focus on formation—virtue, intention, and communal responsibility—while secular governance frameworks tend to emphasize documentation, audits, and enforcement.</p>
+<p>Both approaches are necessary. Rules without moral formation can become a compliance exercise. Moral language without enforceable rules leaves powerful institutions free to define responsibility for themselves.</p>
+<p>Interfaith initiatives are already bringing Christian, Muslim, Jewish, Buddhist, Hindu, and other traditions into AI governance. They include AI and Faith, the G20 Interfaith Forum, the Faith-AI Covenant, and the Future of Life Institute’s work on traditional religions and positive AI futures.[10]</p>
+<h2>Assistance Is Not Substitution</h2>
+<p>An international study of 149 spiritual-care experts found strong support for AI in administration, information gathering, documentation, and research. Support fell to 44% for creating supportive spaces and 42% for direct patient engagement or rituals. Only 45.8% believed AI’s benefits outweighed its risks in spiritual-care settings.</p>
+<p>The emerging boundary is assistance, not substitution. AI may translate a conversation, organize information, or reduce administrative work. It cannot accept responsibility, share another person’s vulnerability, or remain accountable within a relationship.</p>
+<p>That distinction matters beyond churches. The same question applies in education, healthcare, counseling, caregiving, government, and work: When does AI support human judgment, and when does it replace the relationships and responsibilities that give the work meaning?</p>
+<p>The church can contribute moral language, institutional resources, public advocacy, and practices that protect attention, rest, relationship, and dignity. It must also remember that it enters a global movement already underway. The Spirit is not waiting inside church walls for an invitation to act.</p>
+<h2>Sources and Notes</h2>
+<ul class="src">
+<li><b>Common Sense Media</b> and other national parent research summarized in <i>AI &amp; Faith Communities: A Research Summary of Surveys, Studies &amp; Data, 2025–2026</i>.</li>
+<li><b>Consortium for Evaluating Faith and Ethics in AI.</b> <i>AllFaith Benchmark and Religious-Representation Studies</i>. 2026.</li>
+<li><b>Zhang, J., Song, W., and Liu, Y.</b> “Cognitive Bias in Generative AI Influences Religious Education.” <i>Scientific Reports</i> 15, 15720. 2025.</li>
+<li><b>Winter, D.</b> “Religious Ethics in the Age of AI: A Comparative Study of Faith-Based Approaches to AI Governance.” <i>AI and Ethics</i> 6. 2026.</li>
+<li><b>AI and Faith</b>; UNESCO AI Ethics. 2026.</li>
+<li><b>Journal of Medical Internet Research.</b> “Artificial Intelligence in Spiritual Care: Modified Delphi Study.” 2026.</li>
+</ul>
+<p>These studies use different populations, definitions, and methods. Findings about one group should not be treated as measures of all faith communities. Percentages have been rounded where appropriate. This is a snapshot of a fast-moving field, not a forecast.</p>
+<section class="ch" id="c7"><div class="ck">Appendix 3</div><h1>5 Key Outcomes Emerged from 2025 AI & the Church Summit</h1></section>
+<h2>1. AI as a Site of Power, Geopolitics, and Global Inequality</h2>
+<p>AI development is inseparable from geopolitical competition, resource extraction, and nation‑building dynamics. Current trajectories—particularly within U.S. policy—risk reinforcing global inequities, consolidating power, and reproducing colonial patterns, especially in Africa and other resource‑rich regions. AI is not neutral infrastructure; it is an extension of political and economic interests.</p>
+<h2>2. Policy Choices Around AI Have Disproportionate Social Consequences</h2>
+<p>Federal approaches to AI governance were critiqued for weakening ethical guardrails while actively targeting diversity, equity, and inclusion as liabilities. These policy shifts have tangible impacts, including disproportionate job losses among Black women and expanded use of AI in surveillance and immigration enforcement, signaling how AI can deepen racialized and gendered harm when ethics are sidelined.</p>
+<h2>3. AI Is Reshaping Human Formation, Not Just Tools or Workflows</h2>
+<p>AI systems function as formative technologies, shaping how people learn, reason, and understand citizenship and belonging—particularly in education. Parallels to historical nation‑building reveal that AI training practices influence whose knowledge counts, how norms are transmitted, and what kinds of persons societies are cultivating.</p>
+<h2>4. Rejecting Homogenized Humanity in the Face of Transhumanism</h2>
+<p>Discussions of transhumanism underscored the danger of flattening human identity into universal, technologically optimized models. The summit advanced a counter‑vision that affirms culturally situated understandings of dignity and personhood, resisting physicalist and futurist narratives that reduce humanity to data, efficiency, or enhancement.</p>
+<h2>5. Toward Ethical AI Grounded in Cultural Wisdom and Intersectionality</h2>
+<p>A constructive path forward emerged through proposals for constellational ethics—an approach emphasizing intersectional analysis, cultural humility, and historically grounded wisdom. Practical examples, such as AI platforms trained on Black literary traditions for therapeutic use, demonstrated how AI can be designed to honor lived experience, plural personhood, and communal healing rather than extraction or control.</p>
+<section class="ch" id="c8"><div class="ck">Appendix 4</div><h1>Denominational Approaches</h1></section>
+<h2>TL;DR Summary</h2>
+<ul>
+<li>All four churches agree that AI can help with ministry, but it should never replace pastoral care, spiritual judgment, or human relationships. ● Each brings a different strength: the ELCA focuses on theology, the UMC on training, the Episcopal Church on clear limits, and the PC(USA) on justice and policy. ● All four share concerns about privacy, unfair bias, job loss, false information, corporate power, and the environmental cost of AI. ● The next step is to work together on clear guidance and practical tools that local churches can understand and use.</li>
+</ul>
+<h2>What They Share</h2>
+<p>Across all four denominations, there is a great deal of common ground. None treats AI as either the answer to everything or something the church should simply reject. Each is trying to find a faithful middle path: using AI where it can help, setting limits where it could cause harm, and keeping people responsible for the work.</p>
+<ul>
+<li><b>A thoughtful middle path. </b>The churches are trying to avoid both fear and blind enthusiasm. The ELCA calls this “techno-realism,” which means looking honestly at AI’s benefits, risks, and costs. ● <b>People must remain responsible. </b>AI may assist with a task, but a person should review its work and remain accountable for the result. This is often called human agency, meaning our ability and responsibility to make choices. ● <b>Some work should remain human. </b>Pastoral care, prayer, worship, spiritual guidance, and forming relationships should not be handed over to a machine. ● <b>Justice matters as much as usefulness. </b>All four raise concerns about privacy, bias, job loss, unequal access, and corporate power. Bias means that an AI system may treat some people or groups unfairly because of patterns in its training data. ● <b>AI affects creation. </b>Data centers use large amounts of electricity, water, land, and raw materials. Each denomination sees these costs as a matter of creation care. ● <b>Churches should work together. </b>All four want denominations to share policies, training, research, case studies, and lessons from both successes and failures.</li>
+</ul>
+<p><b>The clearest point of agreement is this: </b>The church’s main question should not be, “How can we use AI?” It should be, “What happens to people, relationships, communities, and creation when we use it?”</p>
+<h2>How Their Approaches Differ</h2>
+<p>The four denominations are heading in a similar direction, but they are at different stages and bring different strengths to the work.</p>
+<table class="tbl"><tr><th>Denomination</th><th>Main emphasis</th><th>Current stage</th></tr>
+<tr><td>ELCA</td><td>Theology and human-centered innovation</td><td>Building resources and testing practical uses</td></tr>
+<tr><td>United Methodist Church</td><td>Training and coordination</td><td>Many efforts underway, but no single churchwide position</td></tr>
+<tr><td>The Episcopal Church</td><td>Human relationships and clear ministry limits</td><td>A strong draft framework that is still being completed</td></tr>
+<tr><td>PC(USA)</td><td>Justice, accountability, and public policy</td><td>The most developed formal policy in the document</td></tr></table>
+<h3>Evangelical Lutheran Church in America</h3>
+<p>The ELCA takes what it calls a “techno-realist” approach. It does not assume AI will solve human problems, but it does not reject the technology. Instead, it asks how AI can be used in ways that support human life, care for creation, and serve our neighbors.</p>
+<p>The ELCA has released an AI Theological Foundations Paper, which connects its teaching about God, humanity, and creation with questions raised by AI. It is also creating an online AI Hub, improving search on its website and app, studying AI’s possible use in fundraising and grants, and developing churchwide guidance.</p>
+<p>Several parts of the denomination are working together, including technology, ethics, communications, and innovation teams. The ELCA is also using a Lilly Endowment planning grant to study how AI may affect faith formation, especially among young people.</p>
+<p>Its most interesting question may be its broadest one: How is AI changing us? The ELCA is asking what people may gain or lose in their skills, relationships, physical lives, and sense of community.</p>
+<p>The ELCA has a strong theological base and a promising team approach. Its next step is to turn its broad principles into clear guidance that congregations can use in daily ministry.</p>
+<h3>United Methodist Church</h3>
+<p>The United Methodist Church does not yet have one churchwide policy focused on AI. For now, it relies on its Social Principles, which speak about human dignity, justice, creation care, responsible leadership, and the importance of community.</p>
+<p>The UMC’s strongest work is training. Since 2023, denominational agencies have taught clergy and ministry leaders how AI works and how it might be used. Courses now range from beginner to advanced. They cover practical uses, ethical concerns, writing effective instructions for AI, and creating local church guidelines.</p>
+<p>Different UMC agencies are also creating their own policies and working toward shared standards. Leaders may bring broader proposals to the 2028 General Conference, the denomination’s main lawmaking body.</p>
+<p>The UMC is asking a wide range of questions: How should churches protect privacy? Who owns AI-assisted work? How should AI use be disclosed? What happens to jobs, creativity, critical thinking, and human relationships? How should the church respond when technology changes faster than church policy?</p>
+<p>The UMC has made a strong start in training people across a large denomination. Its challenge will be bringing those many efforts together into guidance that is clear and consistent.</p>
+<h3>The Episcopal Church</h3>
+<p>The Episcopal Church’s draft approach centers on communion, meaning our relationships with God, other people, ourselves, and creation. AI may help with administration, research, communication, and accessibility, but it has no spiritual authority and cannot replace human relationships.</p>
+<p>Current work includes a draft report from the Episcopal AI Subcommittee, a churchwide survey of 1,168 people, proposed guidelines, and a deeper study by the House of Bishops Theology Committee. The survey found that many Episcopalians were concerned or skeptical and wanted the church to provide ethical guidance.</p>
+<p>The Episcopal draft draws the clearest lines around ministry. It says AI should not write or deliver sermons; write prayers or worship texts; lead prayer or worship; provide pastoral care or hear confessions; offer spiritual direction; or take responsibility for theological formation.</p>
+<p>AI may still assist with research, grammar, formatting, and making materials more accessible, as long as a person remains responsible.</p>
+<p>The Episcopal approach is especially strong in naming what should remain human. Its next challenge is working through the gray areas. For example, when does sermon research become sermon writing? The document is also still a draft, and some official details have not been confirmed.</p>
+<h3>Presbyterian Church (U.S.A.)</h3>
+<p>The PC(USA) has the most developed formal policy in the document. In 2026, its General Assembly approved The Algorithm and the Almighty: Navigating Artificial Intelligence Through a Reformed Lens as churchwide policy.</p>
+<p>An algorithm is a set of instructions a computer follows to make a calculation, recommendation, or decision. A Reformed lens means looking at AI through the Presbyterian tradition’s beliefs about God, human limits, justice, responsibility, and the good of the whole community.</p>
+<p>The policy stresses human dignity, fairness, consent, responsibility, peace, care for creation, and openness about how AI is used. Meaningful consent means that people understand how their information will be used and have a real choice about whether to allow it.</p>
+<p>The policy recommends using AI carefully, sparingly, and for limited purposes. It says AI should not replace prayerful Bible study, sermon preparation, pastoral counseling, spiritual direction, theological judgment, or the core teaching of Scripture. Ministry content created with major AI assistance should be labeled “AI-assisted.”</p>
+<p>The PC(USA) is also testing practical tools. A Presbyterian Virtual Assistant is being developed to search church rules and local documents, provide translation and transcription, and help people find church resources. People still remain responsible for judgment and ministry.</p>
+<p>The PC(USA) does a particularly good job of connecting church use with larger questions about law, work, corporate power, and public responsibility. Its challenge will be turning formal policy into practices that local churches can understand and follow.</p>
+<h2>Overall Evaluation</h2>
+<p>Together, the four denominations are working in four main areas:</p>
+<ol>
+<li><b>Theology: </b>What does AI mean for dignity, vocation, community, creation, and our understanding of humanity? 2. <b>Ethical limits: </b>What should churches never hand over to AI, and what protections are needed when they use it? 3. <b>Training: </b>How should clergy, staff, parents, young people, and church members learn to make wise choices about AI? 4. <b>Church systems: </b>What policies, teams, tools, partnerships, and public action are needed?</li>
+</ol>
+<p>The theological work is growing quickly, and the basic ethical concerns are becoming clear. Training is less consistent. Rules for choosing AI products, responding to harm, protecting private information, and holding leaders accountable are still at an early stage.</p>
+<p>There is also an important gap. The documents often talk about people affected by AI, but we do not yet see much evidence that those people are helping lead the work. Young people, workers whose jobs may change, disabled people, communities near data centers, and people turning to AI for emotional or spiritual support should be part of these conversations from the beginning.</p>
+<h2>Open Questions</h2>
+<ul>
+<li>What parts of ministry must always remain the work of a person, and why? ● Where is the line between using AI for sermon research and using it to write a sermon? ● When should churches disclose that AI helped create something? ● What information should never be entered into a commercial AI system? ● Who is responsible when AI-assisted work causes pastoral, financial, or spiritual harm? ● How will churches judge whether an AI company or product is safe and trustworthy? ● Can denominations agree on basic standards for privacy, consent, disclosure, accessibility, and human review? ● How will churches know whether AI is strengthening human skills or slowly weakening them? ● What guidance will be created specifically for parents, teenagers, teachers, and youth ministers? ● How will communities affected by data centers, job loss, surveillance, and environmental harm help shape church policy? ● Should churches speak publicly in support of AI regulation, worker protections, environmental limits, and data rights? ● Could denominations build shared tools or support a nonprofit AI service shaped by church values? ● What evidence would lead a church to stop using an AI tool, even if it saved time and money? ● What would faithful refusal look like when a use of AI crosses a moral line?</li>
+</ul>
+<section class="ch" id="c9"><div class="ck">Appendix 5</div><h1>Global Perspectives on AI</h1></section>
+<p>The summit focused largely on the United States, but AI is a global system. Its tools are spreading quickly across countries, languages, workplaces, schools, and faith communities. The benefits and burdens, however, are not shared equally.</p>
+<h2>AI Is Built Through a Global Chain</h2>
+<p>An AI response may feel instant and invisible, but it depends on a physical and human network that reaches around the world. Minerals are extracted, chips are manufactured, data centers consume electricity and water, and workers label data or review harmful content. Much of this labor and environmental cost falls on communities far from the people and companies receiving the greatest benefits.</p>
+<p>This raises a basic question for churches: Who bears the cost of the AI tools we use?</p>
+<h2>Old Patterns Can Appear in New Technology</h2>
+<p>The development of AI can repeat older patterns of colonialism. Data, labor, minerals, and energy often flow from poorer countries toward powerful companies and wealthy nations. The finished tools are then sold back to those countries, while control, profits, and decision-making remain concentrated elsewhere.</p>
+<p>The church has its own history within these systems. A faithful response must begin with humility about that history and a willingness to listen to communities most affected by AI.</p>
+<h2>Language Shapes Who Is Seen</h2>
+<p>Most AI systems perform best in languages that are widely represented online. Communities using Indigenous, regional, or less digitally documented languages may receive weaker, less accurate, or culturally inappropriate results. When a language is missing from an AI system, the knowledge, stories, and worldview carried by that language can also be pushed aside.</p>
+<p>Several efforts are responding from within these communities. Masakhane is building language technology for African languages. Lelapa AI is developing systems grounded in African contexts. Indigenous data-sovereignty movements are also asserting that communities should control how their knowledge and data are collected and used.</p>
+<h2>Communities Are Not Passive</h2>
+<p>The Global South should not be viewed only as a place harmed by technology or waiting for help. Communities are building their own tools, creating governance frameworks, resisting harmful systems, and defining different measures of progress.</p>
+<p>Examples include the African Union’s Data Policy Framework, India’s rejection of Meta’s Free Basics program, and Indigenous data-governance movements in Aotearoa New Zealand and elsewhere. These efforts ask whether communities have real control over their data, computing infrastructure, languages, and technological choices.</p>
+<h2>Different Traditions Offer Needed Wisdom</h2>
+<p>A global conversation about AI must include more than Western technology companies and Western Christian ethics. Other traditions bring important questions:</p>
+<ul>
+<li>Ubuntu asks whether technology strengthens relationships and the flourishing of the whole community.</li>
+<li>Liberation theology asks how a system affects people who are poor or excluded.</li>
+<li>Catholic Social Teaching emphasizes human dignity, solidarity, and decisions made as close as possible to affected communities.</li>
+<li>Islamic ethics emphasizes stewardship, justice, and accountability.</li>
+<li>Buddhist traditions examine how technology shapes attention, desire, and attachment.</li>
+<li>Indigenous traditions ask about responsibility to land, community, ancestors, and future generations.</li>
+</ul>
+<p>These perspectives should not be added as decoration after decisions have been made. They should help shape the questions, systems, and rules from the beginning.</p>
+<h2>Questions for Churches</h2>
+<p>As churches consider AI, a global perspective invites us to ask:</p>
+<ul>
+<li>Whose labor, land, water, energy, and data make this tool possible?</li>
+<li>Which languages and cultures does the system represent well, and which does it overlook?</li>
+<li>Did affected communities have a meaningful voice in its development?</li>
+<li>Who owns the infrastructure, data, and resulting knowledge?</li>
+<li>Where do the financial benefits go?</li>
+<li>Does the technology create local capacity or deepen dependence?</li>
+<li>How might church purchasing, investing, advocacy, and AI use support greater justice?</li>
+<li>What can churches in the United States learn from Christians and other faith communities around the world?</li>
+</ul>
+<p>The church’s global relationships offer an important opportunity. Instead of speaking for communities elsewhere, churches can listen, build long-term partnerships, share authority, and support locally led work. A global response to AI should measure progress not only by what technology can do, but by whether people and communities gain dignity, agency, and a meaningful share in shaping their future.</p>
+<p><i>This appendix draws primarily on Bishop </i><a href="https://www.texasbishop.com/">C. Andrew Doyle’</a><i>s</i> AI and Global Impact <i>and</i> The Invisible Giants, <i>a plain-language explainer on AI data centers. </i></p>
+<section class="ch" id="c10"><div class="ck">Appendix 6</div><h1>Closing Keynote from Bishop Mariann Edgar Budde</h1></section>
+<p>Morning, everyone. Good morning. First, allow me to offer my thanks to the planning team for this summit, for inviting me to be among you and, even more surprisingly, given my ignorance on the subject matter, to speak to you at the end. You should know that one of my rules in life is to refrain, as best I can, from speaking about things that I don't know much about. But I made an exception here, in part because of the way the invitation was extended. This is exactly what Lorenzo wrote to me: “By the final morning, our leaders will have spent days naming what is happening to their people, wrestling with why, and discerning what faithfulness now asks of them. What they will need before they scatter back to their dioceses and congregations is someone to send them home, not with another problem to manage, but with hope and with the courage to act on it. We're looking for a preacher who can stand in front of exhausted, faithful leaders and tell them the truth: that what they have to offer is not enough for what the moment demands, and that an insufficient offering placed in God's hands is precisely how a multitude gets fed.” Well, “speaking truth to power” is a phrase that's been following me around for a while, as if I did something remarkable and unprecedented. But every preacher in this room knows that, no matter how grand or how humble the setting, our task is to speak the truth as best we can discern it and to acknowledge the power that is in the room. We are to encourage the people we serve to recognize their power and, more importantly, to trust the power of God's Spirit working in and through them, accomplishing far more than they could ask for or imagine. So my task today is to speak to you and tell you what you already know: that what you have to offer is not enough for what the moment demands, and that an insufficient offering placed in God's hands is precisely how a multitude is fed. Okay. Any questions? So, our first gathering on Monday night feels like a long time ago to me. We were invited that evening to adopt a posture of curiosity and to ask ourselves, as Lorenzo said, “Where is the Spirit guiding the church in this age?” We considered the pre-summit survey indicating that over half of us regularly use AI in our daily life and work. Over 70 percent of us were either cautious and supportive or excited and optimistic about all this. But there were some cautions: “It can save time, but at what cost?” “I don't want to lose the human soul to AI.” “AI is a useful assistant, but not to replace human ministry.” And then, of course, we heard part of the passage from the introductory section of Pope Leo's encyclical, *Magnifica Humanitas*.</p>
+<p>The Pope's encyclical is also one of the reasons I'm here with you because, like many—I'm sure all of you, and millions across the world—I was utterly captivated. I am captivated by this pope and inspired by his courage. While I will never be an early adopter or a leader in the church's response to artificial intelligence, after I made my way through the encyclical, I wrote a short reflection on it for our diocese. I wondered aloud if there were people in the diocese who were interested in coming together to address what our response might be—all the questions at the heart of this summit. To my amazement, 25 people immediately responded, lay and clergy, many with deep expertise in technology, ethics, and education. They were, like, waiting for someone to ask them. Over two dinners in my home, we talked and considered the work that needed to be done. Now there are three working groups considering these questions of education, appropriate use, and advocacy in our context. Three of us from those working groups are here, and I can't thank enough those of you who have been laboring in this vineyard for some time for allowing us to join and learn alongside you. So, back to the pope. I'd like for us to hear, just again, a longer stretch of his introductory words. As one of my preacher teachers used to say, “If I have an original thought, I'll let you know.” But much of what I'm going to say is what I've tried to synthesize from being here. Pope Leo wrote, “Building a city founded on the common good implies, first and foremost, building on a firm relationship with God.” That's what we bring to the table. “It means recognizing the truth of his love, and that that love calls us to life in its fullness and in communion with him.” Secondly, building for the common good means accepting the limits and weakness of humanity without considering them an error to be corrected. Thirdly, building a world in which everyone can flourish requires shared responsibility and courage. No one can single-handedly bear the weight of the challenges the world is facing, just as no one is so weak that they cannot play their part. For, as Scripture reminds us, power is made perfect in weakness. We're all given a part to play. And finally, building for the common good, he says, requires “evangelical language.” It's an interesting phrase. We must avoid humiliating and antagonistic words, opting rather for a clarity that sheds light and a frankness that unlocks new possibilities. Really good stuff. But that first evening concluded with a double gut punch: the first-person testimonies of Indigenous leaders Mackenzie Roberts and the Reverend Siobhan Cornell. They told us unflinchingly how Indigenous communities are being—and I quote—“predatorily approached” for the development of data centers. Roberts explicitly framed the tech industry's push into tribal territories as a continuation of historic exploitation. She spoke out against tech developers targeting Native lands for quick bureaucratic bypasses.</p>
+<p>Siobhan told us how, in February 2026—and this was chilling to me—a technology startup sought to secure not only a letter of intent, but also a strict nondisclosure agreement, slipped in at the last minute without prior consultation. Had it been signed, it would have barred tribal leaders from discussing the proposed data center project with their own citizens. Just think about that for a moment. The core driver behind the resistance to this effort, which was successful, was the massive strain the infrastructure would place on local natural resources, particularly water and energy, and the redirection of thousands of acres set aside for hunting, farming, and fishing. We heard of their determination to resist these efforts. In the first person, they spoke to us of the ecological costs and human costs of a massive buildout we're witnessing across the country and the world, with almost no regulatory oversight and without consideration of the consequences of intensifying our reliance on fossil fuels and extraction. “We're not just a human species,” she said. “We're part of a network of species.” Understandably, both Indigenous leaders, unlike most of us, have little interest in the benefits of AI. I can understand why. They both used terms like “data colonialism” and “extraction economy,” phrases that suggest that the foundations of this revolution are but the latest expression of centuries-old political and economic practices. I was primed for those phrases to land on my heart because, in the days leading up to the summit, I was reading one of the materials sent to us by the planning team, *AI and Global Impact* by Bishop Andy Doyle, which, if you haven't read it yet, I commend to all of you. But it's not easy reading. He apparently had been invited—is he gone? Has he left already? All right, so I'm going to have to quote him at length, but we're friends—to address the Anglican Church's Science Commission earlier this year. The subject was artificial intelligence and global injustice. The chairs of the commission asked him their question, their version of our question: “What does the church owe the world in this moment?” He accepted the invitation, he said, because the question had been pressing on him for years. He argues that we in the United States absolutely must be cognizant of the global context. So I'm going to read you some of the things he says: “Artificial intelligence reproduces and accelerates the extractive grammar of five centuries of colonial economics, operating through the same structural patterns that characterized the mercantile, industrial, and development eras, and using the same under-the-ocean-floor routes used by the Portuguese slave trade. The very same routes, right? Raw material harvested at the periphery, refined product captured at the center, and moral narrative providing legitimation.” And further, “AI's extractive reach extends beyond material resources to the colonization of the mind, desire, and interiority, constituting new forms of enslavement that operate simultaneously on body, cognition, and the formation of the young.” So what does the church owe, he asks? What does the church offer? “The church owes confession that it was complicit in the first extraction, benefited from the second, and risks incorporation without emancipation in the fourth. And the church offers what the policy world alone cannot supply”—and this is us— “practiced community that forms persons in a grammar of gift, dignity, and mutual obligation. The Eucharist is a practice that interrupts every extractive grammar: bodies gathered without algorithmic sorting, bread broken without transactional logic, wine poured without behavioral surplus captured.” “This formation is the precondition for AI governance, because you cannot regulate what you cannot see, and you cannot see extraction when you have been formed by it.” Right? So he also turns a very careful eye to the impact of AI and its technological antecedents, like the phones we're all carrying around in our pockets, on those of us whose role in the extraction economy is one of consumers. It's us. He focuses in one section on the attention economy, which he reminds us is a theological category as well as an economic one. He quotes Simone Weil, who said that “attention in its highest degree is the same thing as prayer.” Attention is the faculty through which the soul orients itself toward God or away from God, toward neighbor or away from neighbor, toward the real or toward the screen. Andy reminds us that the extraction economy doesn't stop with natural resources and human labor. It reaches into our interior lives, competing for our attention and shaping our desires. We need to be particularly concerned about the formation of children and adolescents. Whew. And one final piece from Andy's monograph that should haunt us all is what he calls “the bodies behind the screen.” This one broke my heart. He says, “In January 2023, *Time* magazine reported that Kenyan workers employed by Sama, a data-annotation company contracted by OpenAI, were paid between $1.30 and $2 an hour to review and classify text describing murder, suicide, sexual abuse, bestiality, and child sexual abuse material. Workers reported lasting psychological trauma symptoms, nightmares, difficulty maintaining relationships, and substance abuse. This labor is essential to AI safety. The models that we Western consumers experience as aligned and safe are achieved because human beings in Nairobi absorb the violence that the algorithms learn to suppress.” There are people doing that on our behalf. And as you know from years of research and reporting on this, the Democratic Republic of the Congo produces approximately 70 percent of the world's cobalt, which is an essential component of lithium-ion batteries. That's why I can't bring myself to buy an electric car. I think about this all the time, because mining operations employ children as young as six without protective equipment in tunnels prone to collapse. “The child in the cobalt mine is bearing in his body the material cost of the digital comfort the system provides.” So, like the Indigenous leaders in the United States, Andy surveys all the resistance movements throughout the Global South, and he's personally familiar with them. These are friends of his. He poses a question to the church in the North, the Global North: Are we willing to listen, learn, and deploy some of our institutional resources in service to what leaders on the periphery of our churches are doing?</p>
+<p>And I grant you, this is a lot to hold, as is the weight of our history. But not to do so, friends, is simply to continue one of the most damning features of American exceptionalism. And it's not new, of course. We're the beneficiaries of an entire global economy sharply tilted in our favor. This is our burden. It's our responsibility. And yes, it feels way bigger than anyone's capacity to bear. So let's just hold that, right, as part of what it means for us to be here. Then we began Tuesday morning with all those questions we brought to the space and a series of talks that many of you gave for our benefit, alternating between theological reflection and practical use. Running through them all, which I loved, was a conviction about the fundamental gift of human presence. Right? You all said that, in one way or another: the messiness of spiritual encounter and all the things about us that no artificial intelligence or machine can replace. Someone said it: “The deepest work of God has always been personal and holy and inefficient.” At the very same time, you helped us celebrate what these tools can offer us, far beyond our imagining. And at the end of this, I'll tell you how I used AI in this speech. It can help us save time, extend our capacity in phenomenal ways, and do what's needed in a moment. Small, efficient, helpful. For those of us who try to steward under-resourced congregations and their leaders, it's dizzying. This can help our leaders accomplish what was so far beyond their reach. I mentioned some of the examples given in medicine. So we stand now in this incredibly tender in-between place—the ecotone, it was called for us. But we're privileged—we are privileged—to ask these important questions and hold two disparate truths in tension. And, oh, if only we could have stopped there. But then we had to listen to Chloe and her work helping experts in the moral traditions, which she thinks we all are, understand AI, feeding our views back to the developers. “There are so many things we can't answer on our own,” she said. “Rural voices must understand this technology. The train is coming. If we can't stop it, can we steer it? The world will only go well if we're in it together.” She was humble. She was direct. She's worried. Yet she believes in Anthropic's wager that they need to be on the frontier and use their position because somebody has to help this go well. She invited us to share that space with her. After Chloe, others of you gave your presentations. So we, you know, thought about lethal autonomous weapons, considered how younger generations are skeptical of AI, and were reminded that, if we're cheating with AI, we were probably cheating before AI.</p>
+<p>And finally, there was a hopeful exhortation, which sort of runs through this theme: not every generation has had the opportunity to live at an intersection such as this. Opportunity. Responsibility. And so yesterday, we turned to vision and possibilities, practical ways we might go forth. And who was the gentleman who walked us through the pope? Brian. I'm so grateful for him, even though he spoke so fast I could barely keep up. But he kept pointing out the phrases and insights of particular importance. Oh gosh, I have so many here. I won't go through them all. But he did say something. When someone says, you know, “I think section 99 is the most important one in the entire document,” I write to myself, “Look up section 99.” I won't read it in its entirety to you, but he basically said what all of you said in one form or another: AI systems can surpass human beings in speed and computational capacity. They do not experience. They have no body. They do not feel joy or pain. They do not mature through relationships. They don't know love, friendship, forgiveness, or responsibility from within. They can simulate empathy without experiencing it. They lack the affective, relational, and spiritual perspective through which human beings grow in wisdom. And what I have heard in these last few days from all of you is that the most important truth we stand on, as we leave this place and go back to all that our lives are asking of us, is to hold on to the astonishing claim at the heart of our faith: In the beginning was love, and love was with God, and love was God. Love was with God from the beginning. The world was made through him, and so were all of us. And the Word became flesh and dwelt among us. So much of technological imagination is directed toward overcoming human limitation. But we have a different approach to limitation, because at the heart of our faith isn't a God who saves us by beaming us up from our humanity, but one who enters into it with us. Sharon Brous is a rabbi in California. Some of you may be familiar with her work. Brilliant, brilliant woman. Apparently, she was asked to attend some high, very fancy conference of all these AI developers at some point a year or so ago and to comment theologically as they went. That was a conference where they were thinking a lot, apparently, about consciousness, artificial intelligence, and helping. She said something—and I just listened to her say this in one of her sermons—but one of the things she said to them was, “From what I can tell, it is your obsession here to help machines become more human. In my work, I strive to help the humans become more human.” And what helps us become more human? That's a question of wisdom, which brings us back to the question that we're to be sent off with today: What is the Spirit saying to us in this time? Or Andy's question: What does the church owe the world?</p>
+<p>So we have confession. We have solidarity. We have that God-given capacity to seek beyond our knowledge. It wasn't for nothing that the tree was called the tree of the knowledge of good and evil, right? We were created to strive. We owe our children particular care. And now we go home. You must know that artificial intelligence, as I've said, is not the vineyard I work in most of the time. I have other ones, and they're pretty pressing. They have equal apocalyptic claims, and they're probably all related, right? I mean, we could talk about the state of democracy. We could talk about ecology. We could talk about food insecurity. You know, name it. It's all connected. And so, I have leaned most of my adult life on the story of the loaves and fish, precisely for the reason that Lorenzo lifted up for us. But there's been another passage from Scripture that has really guided me in these last years, and I'll leave you with it. It also comes from the Gospel of John. It's, I think, in the 16th chapter, and it's kind of John's version of Gethsemane. But Jesus isn't in the garden. He's actually in Bethany. He's just had dinner with his friends, and he is about to go into Jerusalem for the last time, and he knows it. He steps away, and he prays, and he says, “Now my soul is troubled. And what should I ask? Father, spare me from this hour?” Then he says, “No, it is for this hour. It is for this reason that I have come to this hour. Father, glorify your name.” And that's sort of—it's kind of the Frodo moment, you know? “I don't want the ring, but I'll take it.” But it's Jesus saying, you know, “Look, this is why I'm here.” And I would just offer that, to the extent we're able, we pray that prayer alongside Jesus. I don't know about you. What did Chloe say? “We probably could have done this better if we had thought about it,” something along those lines. If we could choose a different world to live in, we'd probably choose it. We might have some suggestions about what that world could be, but here we are. Here you are. Here I am. And to the degree that we can pray with Jesus, it is for this hour that we're here, right? And maybe the answers to our questions aren't going to show up immediately. Or maybe, like me, some of you will go and wonder what this conference has to do with the rest of the things you're dealing with. But maybe because we were here, we'll hear an invitation that we wouldn't have heard before. We might be drawn to a conversation that we might not have noticed before. We may see connections. We may say yes to something that we would not have said yes to before. And in my experience, that's how the Spirit works, when I consent to say, “Okay, you know, I'm here.” Here I am. Here we are. And off we go. But as we go, we're the ones who carry the testimony of the One who came and lived among us, who comes and lives among us, and the Spirit that guides.</p>
+<p>And if all hell does break loose in four weeks or four years, if the apocalypse really does come—as someone said; is Bob here today? Bob, did he leave too?—that's actually what our faith is for, you know: for apocalyptic moments. And we never feel ready for them. Frankly, we wouldn't wish them on anyone, right? This is not fake suffering. But if we're the ones to bear it, then we're the ones. And I think of my grandchildren, and maybe some of yours, and say, “Well, better me than them.” And if there's something we can do to make it a little bit better for them—well, Lord, it's for this hour that we have come. Thank you.</p>
+<section class="ch" id="c11"><div class="ck">Appendix 7</div><h1>Closing Worship Service</h1></section>
+<p class="lbl">WORSHIP LEADERSHIP</p>
+<p class="w"><a href="https://wpcindy.org/leadership/">Rev. Dr. Winterbourne Harrison-Jones</a><br>Senior Pastor Witherspoon Presbyterian Church of Indianapolis, IN</p>
+<p class="w"><a href="https://www.presbyterianfoundation.org/about/leadership/rev-jihyun-oh/">Rev. Jihyun Oh</a><br>Stated Clerk of the General Assembly of the Presbyterian Church (U.S.A.)</p>
+<p class="w"><a href="https://www.southminstertulsa.org/welcome">Rev. Oliva Lane</a><br>Senior Pastor of Southminster Presbyterian Church of Tulsa, OK</p>
+<p class="w">Priscilla Samuel<br>YAD (Young Adult Delegate)</p>
+<p class="w"><a href="https://sonsamuel.com/">Rev. Samuel Son</a><br>Office of Innovation in Presbyterian Life & Witness</p>
+<p class="w">David Boone<br>Pianist</p>
+<p class="w">Diana Sanchez Bushong<br>Vocalist</p>
+<p class="lbl">ABOUT THE HYMNS</p>
+<p class="w">The hymns selected for this service hold together two essential movements of faithful human agency: contemplative discernment and courageous action.</p>
+<p class="w">For Everyone Born awakens us to God’s vision of a community in which every person possesses dignity, belonging, and a rightful place. It moves us from awareness to accountability, reminding the Church that justice, inclusion, compassion, and peace do not emerge accidentally; they must be intentionally embodied and created</p>
+<p class="w">Be Still, My Soul reminds us that faithful action must be grounded in attentiveness to God. Stillness is not passivity, but the spiritual discipline through which anxiety gives way to trust, noise yields to wisdom, and reaction becomes discernment.</p>
+<p class="w">Together, these hymns express the movement of this service: to become still enough to listen, awake enough to see, aware enough to recognize one another, and accountable enough to act with courage, justice, and love.</p>
+<h3>HYMN OF INVITATION</h3>
+<p class="w">For Everyone Born, Shirley Erena Murray (1996)</p>
+<p class="w note">The words of this hymn are under copyright, so they are not printed here. Sing it from your hymnal.</p>
+<h3>OPENING WORDS</h3>
+<p class="w">Rev. Dr. Winterbourne Harrison-Jones</p>
+<p class="w">Friends, throughout this conference, we have listened, learned, questioned, imagined, and discerned together</p>
+<p class="w">Now, at the close of our gathering, we pause—not because our work is finished, but because faithful work must always be grounded in worship.</p>
+<p class="w">We pause to remember that our worth is not measured by our productivity, our efficiency, our intelligence, or the sophistication of the tools we create.</p>
+<p class="w">Our worth is given by God.</p>
+<p class="w">We are human beings created in the image of God—endowed with imagination, conscience, creativity, relationship, and the sacred capacity to choose.</p>
+<p class="w">Technology may expand our reach, but it cannot assume our moral responsibility. It may generate possibilities, but it cannot determine what is faithful. It may suggest an answer, but it cannot relieve us of our responsibility to discern.</p>
+<p class="w">Therefore, we come before God with humility, courage, and a posture of holy curiosity—ready to listen, willing to question, and prepared to respond</p>
+<p class="w">Let us worship God</p>
+<h3>CALL TO WORSHIP</h3>
+<p class="w">Rev. Jihyun Oh</p>
+<p class="lbl">LEADER</p>
+<p class="w">In a world overflowing with information, God calls us to seek wisdom.</p>
+<p class="lbl">PEOPLE</p>
+<p class="w">Awaken our minds, O God, and make us curious.</p>
+<p class="lbl">LEADER</p>
+<p class="w">In a world shaped by powerful technologies, God entrusts us with moral agency.</p>
+<p class="lbl">PEOPLE</p>
+<p class="w">Awaken our wills, O God, and make us responsible.</p>
+<p class="lbl">LEADER</p>
+<p class="w">In a world where human dignity can be obscured, Christ calls us to recognize one another</p>
+<p class="lbl">PEOPLE</p>
+<p class="w">Awaken our hearts, O God, and make us compassionate.</p>
+<p class="lbl">LEADER</p>
+<p class="w">The Spirit is still speaking—through Scripture, through community, through conscience, and through voices too often ignored</p>
+<p class="lbl">PEOPLE</p>
+<p class="w">We will listen carefully and discern together.</p>
+<p class="lbl">LEADER</p>
+<p class="w">Let awake people be awake.</p>
+<p class="lbl">UNISON</p>
+<p class="w">We come to worship the living God.</p>
+<p class="lbl">INVOCATION</p>
+<p class="w">Rev. Oliva Lane</p>
+<p class="w">Let us pray</p>
+<p class="w">God of wisdom and wonder,<br>Creator of minds that imagine<br>and hands that build,<br>you have made humanity in your image<br>and entrusted us with the sacred capacity<br>to choose, create, question, and care.</p>
+<p class="w">As we gather at the close of this conference,<br>quiet the noise around us<br>and the noise within us.</p>
+<p class="w">Free us from the arrogance that believes<br>every possibility must be pursued,<br>every question has an easy answer,<br>and every form of progress is inherently good</p>
+<p class="w">Give us a posture of holy curiosity—<br>curiosity grounded in humility,<br>disciplined by love,<br>and directed toward the common good.</p>
+<p class="w">Grant us wisdom to recognize<br>what enhances human dignity<br>and what diminishes it;<br>what strengthens community<br>and what fractures it;<br>what serves life<br>and what merely serves power</p>
+<p class="w">By your Holy Spirit,<br>make us awake, aware, accountable, and brave.</p>
+<p class="w">In the name of Jesus Christ,<br>the Wisdom and Word of God, we pray</p>
+<p class="w">Amen.</p>
+<p class="lbl">FIRST SCRIPTURE READING</p>
+<p class="w">Deuteronomy 30:15-20</p>
+<p class="w">Priscilla Samuel</p>
+<p class="w">Our first reading presents human agency not simply as freedom of choice, but as the sacred responsibility to choose that which leads to life.</p>
+<p class="w">Listen for the Word of God</p>
+<p class="w">See, I have set before thee this day life and good, and death and evil;</p>
+<p class="w">In that I command thee this day to love the Lord thy God, to walk in his ways, and to keep his commandments and his statutes and his judgments, that thou mayest live and multiply: and the Lord thy God shall bless thee in the land whither thou goest to possess it.</p>
+<p class="w">But if thine heart turn away, so that thou wilt not hear, but shalt be drawn away, and worship other gods, and serve them,</p>
+<p class="w">I denounce unto you this day, that ye shall surely perish, and that ye shall not prolong your days upon the land, whither thou passest over Jordan to go to possess it.</p>
+<p class="w">I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live</p>
+<p class="w">That thou mayest love the Lord thy God, and that thou mayest obey his voice, and that thou mayest cleave unto him: for he is thy life.</p>
+<p class="w">Reader: This is the Word of the Lord</p>
+<p class="w">People: Thanks be to God</p>
+<p class="w">Silent Reflection</p>
+<p class="lbl">SECOND SCRIPTURE READING</p>
+<p class="w">Romans 12:1-2, 9, 21</p>
+<p class="w">Priscilla Samuel</p>
+<p class="w">Our second reading calls us to resist conformity, practice discernment, and embody genuine love.</p>
+<p class="w">Listen for the Word of God:</p>
+<p class="w">I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service</p>
+<p class="w">And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God</p>
+<p class="w">Let love be without dissimulation. Abhor that which is evil; cleave to that which is good</p>
+<p class="w">Be not overcome of evil, but overcome evil with good</p>
+<p class="w">Reader: This is the Word of the Lord</p>
+<p class="w">People: Thanks be to God</p>
+<p class="w">Silent Reflection</p>
+<h3>POETIC REFLECTION</h3>
+<p class="w">“<a href="https://www.poetryfoundation.org/poems/58264/a-ritual-to-read-to-each-other">A Ritual to Read to Each Othe</a>r” by William E. Stafford</p>
+<p class="w">Rev Samuel Son</p>
+<h3>HOMILY</h3>
+<p class="w">“The Sacred Responsibility to Recognize”</p>
+<p class="w">Rev. Dr. Winterbourne Harrison-Jones</p>
+<h3>CLOSING INVITATION</h3>
+<p class="w">Priscilla Samuel</p>
+<p class="w">As we prepare to leave this conference, I invite you to open your hands before you.</p>
+<p class="w">The congregation opens its hands.</p>
+<p class="w">These open hands remind us that we do not possess every answer.</p>
+<p class="w">They are hands ready to receive wisdom,<br>hands willing to release certainty,<br>hands prepared to create responsibly,<br>and hands available for the work of justice and love</p>
+<p class="w">Bishop Budde reminds us that courage is learned in the decisive moments of our lives<br>Therefore, as you leave, carry these questions with you:</p>
+<p class="w">What must I continue to explore with curiosity?</p>
+<p class="w">What must I accept responsibility for changing?</p>
+<p class="w">Whose humanity must I more intentionally recognize and protect?</p>
+<p class="w">What decisive moment is now before me—and what would it mean to respond bravely?</p>
+<p class="w">Do not rush to answer</p>
+<p class="w">Carry these questions into your congregations, classrooms, institutions, workplaces, and communities. Carry them into prayer. Carry them into conversation. Carry them into every space where decisions about technology and human life are being made.</p>
+<p class="w">May these questions become more than the conclusion of a conference.</p>
+<p class="w">May they become the beginning of a faithful and courageous practice.</p>
+<h3>HYMN OF MEDITATION</h3>
+<p class="w">Be Still My Soul by Katharina von Schlegel (1752)</p>
+<p class="w">1 Be still, my soul: the Lord is on thy side<br>Bear patiently the cross of grief or pain.<br>Leave to thy God to order and provide,<br>who through all changes faithful will<br>remain<br>Be still, my soul: thy best, thy heavenly<br>Friend<br>through thorny ways leads to a joyful end</p>
+<p class="w">2 Be still, my soul: thy God doth undertake<br>to guide the future surely as the past.<br>Thy hope, thy confidence let nothing shake;<br>all now mysterious shall be bright at last.<br>Be still, my soul: the waves and winds still<br>know<br>his voice who ruled them while he dwelt<br>below</p>
+<p class="w">3 Be still, my soul: the hour is hastening on<br>when we shall be forever with the Lord;<br>when disappointment, grief, and fear are<br>gone,<br>sorrow forgot, love’s purest joys restored</p>
+<p class="w">Be still, my soul: when change and tears are<br>past<br>all safe and blessed we shall meet at last.</p>
+<h3>CLOSING PRAYERS</h3>
+<p class="w">A Prayer for Curiosity, Agency, and Courage</p>
+<p class="w">Rev. Oliva Lane –</p>
+<p class="w">Let us pray</p>
+<p class="w">Sovereign God,<br>you have called us by name<br>and joined us together as the body of Christ</p>
+<p class="w">We thank you for every question explored,<br>every insight shared<br>every relationship formed,<br>and every holy disruption experienced<br>during this conference.</p>
+<p class="w">You have not called us to possess every answer,<br>but you have called us to remain attentive to your voice.</p>
+<p class="w">Give us the humility to listen,<br>the courage to question,<br>and the wisdom to discern</p>
+<p class="w">All:<br>God of wisdom, keep us awake</p>
+<p class="w">Rev. Jihyun Oh –</p>
+<p class="w">God of wonder and possibility,<br>preserve within us a posture of holy curiosity.</p>
+<p class="w">Keep us open to discovery,<br>willing to encounter perspectives beyond our own,<br>and humble enough to admit what we do not know.</p>
+<p class="w">When certainty closes our minds, open us again</p>
+<p class="w">When fear restricts our imagination,<br>remind us that your Spirit is still creating,<br>still revealing, and still leading</p>
+<p class="w">Give us curiosity without arrogance,<br>creativity without exploitation,<br>and knowledge guided by love</p>
+<p class="w">All:<br>God of wonder, keep us curious.</p>
+<p class="w">Rev. Samuel Son –</p>
+<p class="w">God of justice and compassion,<br>you have entrusted us with the sacred capacity<br>to choose, create, resist, and repair</p>
+<p class="w">When convenience tempts us to abandon conscience,<br>keep us awake.</p>
+<p class="w">When innovation moves faster than wisdom,<br>keep us awake</p>
+<p class="w">When human beings are reduced to data, categories,<br>consumers, or problems to be solved,<br>keep us awake</p>
+<p class="w">Teach us to choose that which gives life,<br>builds community,<br>protects the vulnerable,<br>and serves our neighbors</p>
+<p class="w">All –<br>God of justice, make us responsible.</p>
+<p class="w">Priscilla Samuel –</p>
+<p class="w">God who made humanity in your image,<br>teach us to recognize your image in one another</p>
+<p class="w">Deliver us from the small betrayal of the shrug—<br>from seeing harm and refusing to name it,<br>from knowing what occurs and failing to recognize it,<br>and from surrendering our moral responsibility<br>to systems, institutions, or technologies</p>
+<p class="w">Teach us to be brave.</p>
+<p class="w">Prepare us through the small decisions of each day<br>for the decisive moments that will surely come.</p>
+<p class="w">Give us courage to go when you call us forward<br>courage to stay when faithfulness requires endurance,<br>courage to begin when the path is uncertain,<br>courage to accept what we cannot change,<br>and courage to step forward when someone must act</p>
+<p class="w">Teach us to build what serves life,<br>to resist what diminishes dignity,<br>and to repair what has caused harm</p>
+<p class="w">Send us forth as people who are awake,<br>aware, accountable, and brave—<br>people who choose life,<br>practice discernment,<br>embody genuine love,<br>and accept the sacred responsibility<br>of shaping a more just and humane world</p>
+<p class="lbl">All Four Worship Leaders Together:</p>
+<p class="w">May the grace of our Lord Jesus Christ,<br>the love of God,<br>and the communion of the Holy Spirit</p>
+<p class="w">remain with us, guide us,<br>and teach us to be brave—<br>this day and always.</p>
+<p class="w">All: <b>Amen. </b></p>
+<p class="w"><b>BENEDICTION<br></b> Rev. Dr. Winterbourne Harrison-Jones</p>
+<p class="w">Go now—awake, aware, and brave.</p>
+<p class="w">Go with eyes open to what is unfolding,<br>hearts attentive to those too often overlooked,<br>and minds renewed for the work of faithful discernment.</p>
+<p class="w">Be curious without surrendering conviction<br>Be creative without abandoning conscience.<br>Be innovative without forgetting the image of God<br>in every person your choices may affect.</p>
+<p class="w">When technology presents new possibilities,<br>ask not only, “What can we do?”<br>but also, “Whom will this serve?”<br>“What will this build?”<br>“What might this diminish?”<br>and “What kind of humanity are we becoming?”</p>
+<p class="w">Refuse the small betrayal of the shrug<br>Do not surrender your sacred responsibility<br>to an algorithm, an institution, a marketplace,<br>or the inevitability of progress</p>
+<p class="w">Let your yes serve human dignity<br>Let your no resist exploitation and dehumanization<br>Let your maybe create room for prayer, listening, study,<br>and communal discernment</p>
+<p class="w">Remember the two generations:<br>those whose wisdom formed us<br>and those who will inherit what we create.</p>
+<p class="w">What we choose today will become part of someone else’s tomorrow.</p>
+<p class="w">Therefore, make room at the table.<br>Be still enough to hear God<br>Be awake enough to recognize what is occurring<br>Be aware enough to see your neighbor.<br>Be accountable enough to accept responsibility.<br>And when the decisive moment comes,<br>be brave enough to choose life</p>
+<p class="w">And now, may the grace of our Lord Jesus Christ<br>awaken you to love; may the wisdom of God<br>guide your discernment, and may the power of the Holy Spirit<br>give you courage to build what serves life,<br>resist what diminishes dignity,<br>and repair what has caused harm.</p>
+<p class="w">Go in peace<br>Go with purpose.<br>Go with courage. <b>Amen. </b></p>
+<p class="w">This summary was compiled by Bob Carlton, using Zoom transcripts of sessions and Gemini to summarize. Made available under a Creative Commons Attribution 4.0 International License.</p></body></html>
