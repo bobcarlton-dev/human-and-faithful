@@ -10,7 +10,7 @@ MOVED = [  # page, section id
 ]
 L = {
  'en': dict(src=D+'index.src.html', pre='', home='index.html', other_pre='es-', other_home='es.html', other_lang_href='es.html',
-   names={'checklist':'Checklist','questions':'Common questions','traditions':'Faith traditions','glossary':'Glossary','library':'Library','take-a-step':'Start here'},
+   names={'checklist':'Checklist','questions':'Common questions','traditions':'Faith traditions','glossary':'Glossary','library':'Resources','take-a-step':'Start here'},
    desc={'checklist':'Eighteen everyday habits for staying human and faithful with AI. Tick them off as you go.',
          'take-a-step':'Three small steps to begin, plus safe ways to try AI for yourself.',
          'questions':'Straight answers to the questions people ask most about AI and faith.',
@@ -22,7 +22,7 @@ L = {
    keep=('Keep exploring','Where to next'), open='Open',
    prev=('Checklist','Eighteen everyday habits that put this site’s convictions into practice. Here are the six groups. Open the full checklist to tick them off and keep track as you go.','Open the full checklist','habits')),
  'es': dict(src='/home/claude/es.full.html', pre='es-', home='es.html', other_pre='', other_home='index.html', other_lang_href='index.html',
-   names={'checklist':'Lista','questions':'Preguntas frecuentes','traditions':'Tradiciones de fe','glossary':'Glosario','library':'Biblioteca','take-a-step':'Empieza aquí'},
+   names={'checklist':'Lista','questions':'Preguntas frecuentes','traditions':'Tradiciones de fe','glossary':'Glosario','library':'Recursos','take-a-step':'Empieza aquí'},
    desc={'checklist':'Dieciocho hábitos cotidianos para seguir siendo humanos y fieles con la IA. Márcalos a medida que avanzas.',
          'take-a-step':'Tres pasos pequeños para empezar, y formas seguras de probar la IA por tu cuenta.',
          'questions':'Respuestas directas a lo que más pregunta la gente sobre la IA y la fe.',
