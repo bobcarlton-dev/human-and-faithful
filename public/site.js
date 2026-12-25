@@ -14,7 +14,7 @@
   if(pt){
     pt.innerHTML=PATHS.map((p,i)=>`<button type="button" role="tab" id="pt-${p.id}" aria-selected="${i===0}" aria-controls="ppanel" data-i="${i}" title="${esc(p.who)}">${esc(p.label)}</button>`).join('');
     const show=i=>{const p=PATHS[i];pt.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-selected',j===i));
-      pp.innerHTML=`<p class="pintro">${esc(p.intro)}</p><ol>${p.steps.map(([t,d,h])=>`<li><a href="${esc(h)}"${h.startsWith('http')?' target="_blank" rel="noopener"':''}><b>${esc(t)}</b><span>${esc(d)}</span></a></li>`).join('')}</ol>`};
+      pp.innerHTML=`<p class="pintro">${esc(p.intro)}</p>${p.next?`<p class="pnext"><a class="btn coral" href="${esc(p.next[1])}">${esc(p.next[0])} →</a></p>`:''}<ol>${p.steps.map(([t,d,h])=>`<li><a href="${esc(h)}"${h.startsWith('http')?' target="_blank" rel="noopener"':''}><b>${esc(t)}</b><span>${esc(d)}</span></a></li>`).join('')}</ol>`};
     pt.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
     pt.addEventListener('keydown',e=>{if(!/Arrow(Left|Right)/.test(e.key))return;const bs=[...pt.querySelectorAll('button')],i=bs.indexOf(document.activeElement);if(i<0)return;const n=(i+(e.key==='ArrowRight'?1:-1)+bs.length)%bs.length;bs[n].focus();show(n)});
     show(0);

@@ -223,7 +223,7 @@ def section(lang):
     head = (f'<div class="sec-head"><div><span class="kicker">{"Across traditions" if en else "Entre tradiciones"}</span>'
             f'<h2 id="tr-h">{"What faith traditions say about AI" if en else "Qué dicen las tradiciones de fe sobre la IA"}</h2></div>'
             f'<p>{("Christian, Jewish, Muslim, Buddhist and interfaith groups have all published guidance on AI. Each card says what kind of document it is, so you can tell a faith body’s official teaching from one leader’s reflection." if en else "Grupos cristianos, judíos, musulmanes, budistas e interreligiosos han publicado orientaciones sobre la IA. Cada tarjeta dice qué tipo de documento es, para distinguir la enseñanza oficial de una comunidad de fe de la reflexión de un líder.")}</p></div>')
-    agree_block = (f'<div class="agree"><h3>{"Where traditions agree" if en else "En qué coinciden"}</h3>'
+    agree_block = (f'<div class="agree"><h3>{"Questions many traditions are asking" if en else "Preguntas que muchas tradiciones se hacen"}</h3>'
                    f'<p>{("Read side by side, these documents keep returning to the same ten questions. They make good starting points for a small group." if en else "Leídos juntos, estos documentos vuelven una y otra vez a las mismas diez preguntas. Sirven bien para empezar una conversación en grupo.")}</p>'
                    f'<ol class="agree-list">{agree}</ol></div>')
     tools = (f'<div class="ttools"><h3>{(f"{n} statements, by tradition" if en else f"{n} documentos, por tradición")}</h3>'

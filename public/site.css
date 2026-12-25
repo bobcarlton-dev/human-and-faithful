@@ -564,3 +564,6 @@ a.move:hover .ph{filter:brightness(1.05)}
 .actcol li{text-wrap:pretty}
 
 .lic p{max-width:70ch;margin:clamp(28px,4vw,44px) 0 0;color:var(--soft);font-size:16px}
+
+.ppanel .pnext{margin:4px 0 16px}
+.ppanel .pnext .btn{white-space:normal;text-align:left}

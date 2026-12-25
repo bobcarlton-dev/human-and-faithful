@@ -425,46 +425,46 @@ var HELP={verdict:{stop:"Keep this one human",self:"Do this yourself",care:"Use 
   check:"Make sure a person reads and checks the result before it reaches anyone.",
   ok:"Go ahead, and check its work. Then spend the time you save on someone who needs you."};
 var PATHS=[
- {id:"parents",label:"Parents and grandparents",who:"Raising kids around AI",intro:"Many kids already use AI for homework, games and chat. These steps help you learn what they’re using and talk with them about it.",steps:[
+ {id:"parents",next:["Start one conversation at home this week", "take-a-step.html#talk"],label:"Parents and grandparents",who:"Raising kids around AI",intro:"Many kids already use AI for homework, games and chat. These steps help you learn what they’re using and talk with them about it.",steps:[
   ["Learn the key words","Look up companion, chatbot and sycophancy in the glossary.","glossary.html"],
   ["See how teens use AI companions","Research from Common Sense Media.","https://about.commonsensemedia.org/research/reports/talk-trust-and-trade-offs-how-and-why-teens-use-ai-companions"],
   ["Get practical safety tips","A Parent’s Guide to Digital Safety from the Family Online Safety Institute.","https://fosi.org/a-parents-guide-to-digital-safety/"],
   ["Talk across generations","Activities from The Rithm Project’s Sparks Toolkit.","https://www.therithmproject.org/sparks-toolkit"],
   ["Pray together","Use the prayer for conversations about AI at the dinner table.","#pray"]]},
- {id:"leaders",label:"People of faith",who:"In congregations and faith communities",intro:"Chances are some of your members already use AI. These steps help you start the conversation and agree on sensible limits.",steps:[
+ {id:"leaders",next:["Plan a conversation with your community", "#guides"],label:"People of faith",who:"In congregations and faith communities",intro:"Chances are some of your members already use AI. These steps help you start the conversation and agree on sensible limits.",steps:[
   ["See what faith traditions say","Guidance on AI from Catholic, Protestant, Jewish, Muslim, Buddhist and interfaith groups, side by side.","traditions.html"],
   ["Work through the checklist","Eighteen habits for ethics, fairness, access and privacy. Do it with your staff or board.","checklist.html"],
   ["Use the four-question helper with staff","Talk through real tasks your office hands to AI.","take-a-step.html#helper-wrap"],
   ["Run a small group","Download the St. Bede guide or the AI Doc guide.","#guides"],
   ["Speak up together","What to ask for, ways to raise your voice and ideas for your community.","#act"]]},
 
- {id:"new",label:"New to AI",who:"Curious, cautious or both",intro:"You don’t need to be technical. Learn a few words, watch one short video and try one safe exercise.",steps:[
+ {id:"new",next:["Learn the basics, with or without trying a tool", "glossary.html"],label:"New to AI",who:"Curious, cautious or both",intro:"You don’t need to be technical. Learn a few words, watch one short video and try one safe exercise.",steps:[
   ["Learn the basics","Start with chatbot, prompt and hallucination in the glossary.","glossary.html"],
   ["Watch How AI Works in 14 minutes","A short, clear introduction.","https://www.youtube.com/watch?v=aBUniZHgCnE"],
-  ["Try AI safely","Three low-stakes exercises with prompts to copy.","take-a-step.html#try"],
+  ["Try AI safely","Four low-stakes exercises with prompts to copy. Each one also works without AI.","take-a-step.html#try"],
   ["Take a free online course","Elements of AI, from the University of Helsinki, is free, open to anyone and needs no math or coding.","https://www.elementsofai.com/"],
   ["Try short lessons","LearnFree’s free lessons on AI explain what it can do, what it struggles with, and its risks and opportunities.","https://www.learnfree.org/explore/ai-skills-and-learning"],
   ["Know what agents are","Download the plain guide to AI that acts for you.","#guides"]]},
- {id:"worried",label:"Worried about someone",who:"A loved one leaning on AI",intro:"When someone you love spends hours with an AI companion, they may be looking for someone who hasn’t been there. Showing up for them usually helps more than arguing about it.",steps:[
+ {id:"worried",next:["Find practical ways to show up", "questions.html"],label:"Worried about someone",who:"A loved one leaning on AI",intro:"When someone you love spends hours with an AI companion, they may be looking for someone who hasn’t been there. Showing up for them usually helps more than arguing about it.",steps:[
   ["Read the common questions","Including what to do when someone leans on AI for company.","questions.html"],
   ["Understand AI companions","Why adults turn to AI for connection, from Elon University.","https://imaginingthedigitalfuture.org/reports-and-publications/the-rise-of-ai-companions/"],
   ["Listen to Echo Chambers of One","An episode of Your Undivided Attention on AI companions.","https://www.humanetech.com/podcast/echo-chambers-of-one-companion-ai-and-the-future-of-human-connection"],
   ["Read Connection Error","Julia Freeland Fisher on AI companionship and friendship.","https://juliafreelandfisher.substack.com/"],
   ["Remember what a companion can’t do", "An AI companion can imitate friendship, but it can’t love. Your presence offers what no product can.", "questions.html"],["Show up","Text, call, visit or invite them to something this week. Keep it small and easy to say yes to. Pray for them by name.","#pray"]]},
-{"id": "optout", "label": "Choosing not to use AI", "who": "Keeping AI at a distance", "intro": "Saying no to AI is a real choice, and you can make it with a clear conscience. AI may still touch your life through your bank, your doctor or your phone, so it helps to know where it shows up and how to keep your choice.", "steps": [["Read “What if I never plan to use AI?”", "Plain answers in Common questions.", "questions.html"], ["Find where AI already shows up", "Start with “Opt out” and “Terms of service” in the glossary.", "glossary.html"], ["Know your right to say no", "People should be able to decline AI and still learn, work, worship and get care. See page 3 of the Speak up together guide.", "files/Speak-Up-Together-guide.pdf"], ["Try a digital sabbath", "Set aside one day a week with no screens at all. The glossary explains the idea.", "glossary.html"], ["Speak up together", "Ask your school, employer and faith community for a human alternative.", "#act"]]}
+{"id": "optout", "next": ["Make room for an AI-free life", "questions.html"], "label": "Choosing not to use AI", "who": "Keeping AI at a distance", "intro": "Saying no to AI is a real choice, and you can make it with a clear conscience. AI may still touch your life through your bank, your doctor or your phone, so it helps to know where it shows up and how to keep your choice.", "steps": [["Read “What if I never plan to use AI?”", "Plain answers in Common questions.", "questions.html"], ["Find where AI already shows up", "Start with “Opt out” and “Terms of service” in the glossary.", "glossary.html"], ["Know your right to say no", "People should be able to decline AI and still learn, work, worship and get care. See page 3 of the Speak up together guide.", "files/Speak-Up-Together-guide.pdf"], ["Try a digital sabbath", "Set aside one day a week with no screens at all. The glossary explains the idea.", "glossary.html"], ["Speak up together", "Ask your school, employer and faith community for a human alternative.", "#act"]]}
 ];
 var CHECK=[
  {h:"Understand it",items:[
   ["Learn the basic words","Read five glossary terms this week, starting with chatbot, hallucination and training data. Then explain one to someone else."],
   ["Follow one trusted source","Pick one newsletter or podcast from Resources and give it ten minutes a week."],
-  ["Test two tools side by side","Ask two chatbots the same question. Notice which one admits what it doesn’t know and which one sounds sure but is wrong."]]},
+  ["Test two tools side by side","Ask two chatbots the same question. Notice which one admits what it doesn’t know and which one sounds sure but is wrong. Rather not use AI? Compare two news stories about the same event and notice which one shows its sources."]]},
  {h:"A helper, not a stand-in",items:[
   ["Decide what stays human","Write down three things you will always do yourself, like visiting the sick, praying with someone or writing a condolence note."],
   ["Look for what’s missing","After an answer, ask whose voices are missing and whether it left faith out or favored one tradition. Then ask how your own tradition would answer."],
   ["Use AI backstage, be present frontstage", "Let AI help with research, scheduling and paperwork so you have more time with people. Make sure no one thinks they’re talking with you when AI is in the middle."]]},
  {h:"Protect privacy",items:[
   ["Keep private stories out of AI", "Private stories are not prompts. When someone trusts you with their health, family or faith, keep their words out. Never type in names, prayer requests, children’s information or member lists."],
-  ["Turn off training on your chats","Open your chatbot’s settings, find the data or privacy controls and turn off the option that lets the company train on your chats."],
+  ["Turn off training on your chats","Open your chatbot’s settings, find the data or privacy controls and turn off the option that lets the company train on your chats. This helps, but it doesn’t make your chats private, and settings differ by company. Keep sensitive details out either way."],
   ["Use approved accounts for ministry","For work in your faith community, use the accounts and tools it has approved. If there aren’t any, ask your leaders which to use."]]},
  {h:"Include everyone",items:[
   ["Check tools for accessibility","Before you choose a tool, try it with a screen reader, captions or read-aloud, and in the languages your community speaks."],
