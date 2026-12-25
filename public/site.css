@@ -567,3 +567,6 @@ a.move:hover .ph{filter:brightness(1.05)}
 
 .ppanel .pnext{margin:4px 0 16px}
 .ppanel .pnext .btn{white-space:normal;text-align:left}
+
+.hq-pope{margin:26px 0 6px;max-width:760px}
+.hq-pope blockquote{font-size:clamp(24px,2.4vw,32px)}
