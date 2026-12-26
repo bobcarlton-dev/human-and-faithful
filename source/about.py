@@ -44,5 +44,5 @@ def block(lang):
             f'<div class="abody"><p class="aname">{c["name"]}</p><p class="arole">{c["role"]}</p><dl>{facts}</dl>'
             f'<a class="btn ghost" href="https://bobcarlton.me"{X}>{c["btn"]}</a></div></aside>\n'
             f'    <div class="amain"><span class="kicker">{c["k"]}</span><h2 id="about-h">{c["h"]}</h2><p class="big">{c["big"]}</p>{body}'
-            f'<div class="amade"><h3>{c["madeh"]}</h3><p>{c["made"]}</p></div></div>\n  </div>\n'
+            f'</div>\n  </div>\n'
             f'  <div class="wrap afine">{fine}</div>\n</section>')
