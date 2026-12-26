@@ -5,7 +5,7 @@ ORGS = [
  ('Center for Humane Technology', 'https://www.humanetech.com/', 'Pushes for changes in the rules and incentives behind technology.', 'Impulsa cambios en las reglas e incentivos detrás de la tecnología.'),
  ('LOG OFF', 'https://www.logoffmovement.org/', 'Young people helping other young people build a healthier relationship with technology.', 'Jóvenes que ayudan a otros jóvenes a tener una relación más sana con la tecnología.'),
  ('Common Sense Media', 'https://www.commonsensemedia.org/', 'Research, ratings and policy work on kids, families and technology.', 'Investigación, reseñas y trabajo de políticas sobre niños, familias y tecnología.'),
- ('Sinai and Synapses', 'https://sinaiandsynapses.org/', 'A Jewish group that brings religion and science into conversation.', 'Un grupo judío que pone en diálogo la religión y la ciencia.'),
+ ('Faith Family Technology Network', 'https://www.faithfamilytech.org/', 'Faith leaders, researchers and tech experts working on how technology can serve families.', 'Líderes de fe, investigadores y expertos en tecnología que trabajan para que la tecnología sirva a las familias.'),
 ]
 T = {
  'en': dict(q='“AI is the defining civil and human rights issue of our lifetime.”', qa='Chris Hyams, former CEO of Indeed, and Meme Styles, founder and president of Measure.', kicker='Speak up together', credit='Drawing on the work of', h2='What we can do together',
