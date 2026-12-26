@@ -103,9 +103,14 @@
   const cats=Object.keys(R);let cat='*';
   const chips=$('chips'),rg=$('rgroups'),rq=$('rq'),rempty=$('rempty');
   chips.innerHTML=[['*',T.all],...cats.map(c=>[c,c])].map(([k,l],i)=>`<button type="button" data-c="${esc(k)}" aria-pressed="${!i}">${esc(l)}<sup>${k==='*'?cats.reduce((n,c)=>n+R[c].length,0):R[k].length}</sup></button>`).join('');
-  rg.innerHTML=cats.map(c=>`<div class="rgroup" data-c="${esc(c)}"><h3>${esc(c)}</h3><div class="${c===VIDEOS?'vids':'rlist'}">${R[c].map(c===VIDEOS?vid:item).join('')}</div></div>`).join('');
-  const rfilter=()=>{const q=rq.value.trim().toLowerCase();let total=0;rg.querySelectorAll('.rgroup').forEach(g=>{let n=0;[...g.lastElementChild.children].forEach(el=>{const hit=!q||el.dataset.s.includes(q);el.hidden=!hit;n+=hit});const show=(cat==='*'||cat===g.dataset.c)&&n>0;g.hidden=!show;if(show)total+=n});rempty.hidden=total>0};
-  chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));rfilter()});
+  rg.innerHTML=cats.map((c,ci)=>`<div class="rgroup" data-c="${esc(c)}"><h3>${esc(c)}</h3><div class="${c===VIDEOS?'vids':'rlist'}">${R[c].map((r,ii)=>(c===VIDEOS?vid:item)(r).replace(/^<(\w+)/,`<$1 data-k="${ci}-${ii}"`)).join('')}</div></div>`).join('');
+  let pick=null;const pk=$('picks');
+  const rfilter=()=>{const q=rq.value.trim().toLowerCase();let total=0;rg.querySelectorAll('.rgroup').forEach(g=>{let n=0;[...g.lastElementChild.children].forEach(el=>{const hit=(!q||el.dataset.s.includes(q))&&(!pick||pick.has(el.dataset.k));el.hidden=!hit;n+=hit});const show=(cat==='*'||cat===g.dataset.c)&&n>0;g.hidden=!show;if(show)total+=n});rempty.hidden=total>0};
+  const setPick=id=>{const P=typeof PICKS!=='undefined'&&PICKS.find(x=>x.id===id);pick=P?new Set(P.k):null;if(pk)pk.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',!!P&&x.dataset.p===id));if(P){cat='*';chips.querySelectorAll('button').forEach((x,i)=>x.setAttribute('aria-pressed',!i))}rfilter()};
+  if(pk&&typeof PICKS!=='undefined'){pk.innerHTML=`<p>${esc(PICKS_H.label)}</p><div>${PICKS.map(x=>`<button type="button" data-p="${x.id}" aria-pressed="false">${esc(x.label)}</button>`).join('')}</div>`;
+    pk.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;setPick(b.getAttribute('aria-pressed')==='true'?null:b.dataset.p)});
+    const hm=location.hash.match(/^#pick-(\w+)/);if(hm){setPick(hm[1]);setTimeout(()=>pk.scrollIntoView({block:'start'}),60)}}
+  chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(pick){pick=null;pk&&pk.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',false))}cat=b.dataset.c;chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));rfilter()});
   rq.addEventListener('input',rfilter);
   addEventListener('claude:export',e=>e.detail.setRows('#rgroups',cats.flatMap(c=>R[c].map(r=>({Category:c,Title:r[0],Link:c===VIDEOS?(r[3]?`https://www.youtube.com/watch?v=${r[3]}`:r[4]):r[1],About:r[2]})))));
 
@@ -169,3 +174,7 @@
   if($('suggest'))send($('suggest'),API+'/api/suggest',$('smsg'));
   if($('subscribe'))send($('subscribe'),API+'/api/subscribe',$('submsg'));
 }
+document.addEventListener('click',e=>{const b=e.target.closest('[data-print]');if(!b)return;const g=document.getElementById(b.dataset.print);if(!g)return;
+  let box=document.getElementById('printbox');if(!box){box=document.createElement('div');box.id='printbox';document.body.appendChild(box)}
+  box.innerHTML='';const c=g.cloneNode(true);c.removeAttribute('id');box.appendChild(c);document.body.classList.add('printing');
+  const done=()=>{document.body.classList.remove('printing');box.innerHTML='';removeEventListener('afterprint',done)};addEventListener('afterprint',done);window.print();});

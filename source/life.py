@@ -1,0 +1,227 @@
+# Everyday life, What would you do?, Practices, Conversation guides. block(lang) -> four sections.
+import html
+E = lambda x: x  # copy is hand-written HTML-safe text
+
+SIT = {
+'en': dict(k='Everyday life', h='AI in everyday life', p='Short reads for the moments when AI shows up in your own life. Each one ends with questions and one thing to try.',
+  faith='From faith traditions', ask='Questions to sit with', tryit='Try this', dl='What would you do?',
+  items=[
+  ('friendship','Friendship and loneliness',
+   ['AI companions are always awake and never tired of you. For someone who feels alone, that can be a real comfort. Some people say a chatbot helped them through a hard night, and that’s worth hearing.',
+    'A friend asks things of you, though. They forget your birthday and then make it up to you. They need you back. Those small costs are part of what makes a friendship real, and a program built to please you can’t share them.'],
+   'The Bible’s first story about people says it is not good for a person to be alone (Genesis 2:18). Many traditions treat friendship as a gift and as a duty we owe one another.',
+   ['Who do you talk to when something goes wrong?','Is there a friend you’ve been meaning to call?'],
+   'Text one person today just to ask how they’re doing.', [('latenight','The late-night conversation')]),
+  ('parenting','Parents and grandparents',
+   ['Kids meet AI in homework apps, games and their friends’ phones. You don’t have to know more about it than they do. They need an adult who stays curious and keeps the conversation going.',
+    'A screen can’t notice that a child is quiet at dinner, or tell the story of the day they were born. Those jobs belong to the people who love them.'],
+   'Many traditions give parents and grandparents the work of passing on faith and character. Jewish tradition tells parents to teach their children “when you sit at home and when you walk along the road” (Deuteronomy 6:7).',
+   ['What does your child or grandchild need from you that no app can give?','Do you know which AI tools they use, and what for?','What limits do you keep for yourself?'],
+   'Ask a child to show you an AI tool they like. Let them be the teacher.', [('homework','The ten-minute essay')]),
+  ('work','Work and purpose',
+   ['AI is changing many kinds of work. For a lot of people that brings worry about money, and a quieter worry about whether their skills will still count.',
+    'Your work matters. Your worth was there before your first job, and it will still be there after your last one.'],
+   'Jewish and Christian teaching sets aside a day of rest each week as a reminder that people are more than what they produce. Many traditions also honor work done with care as a way of serving others.',
+   ['What part of your work would you miss most if a machine did it?','Who would you be if your job changed tomorrow?'],
+   'Write down one thing you do at work that depends on knowing people well. Do more of it this week.', [('review','The performance reviews'),('coworker','The quiet shortcut')]),
+  ('grief','Grief and remembering',
+   ['When someone dies, AI can offer words for a card. It can even offer a chatbot that talks like the person you lost. Some of that can help. Some of it can keep grief from doing its slow work.',
+    'Grief usually heals in company. People bring food and sit with you. They tell stories about the one who died. No tool can show up at the door with a casserole.'],
+   'Many traditions surround mourners with people. Jewish families sit shiva for seven days and receive visitors at home. In many Muslim communities, neighbors bring meals to the family in the first days after a death.',
+   ['Who could you sit with, or call, this week?','What would the person you lost want you to remember?','If you’re thinking about a digital recreation of someone, who could you talk it through with first?'],
+   'Write down one story about someone you miss, and share it with a person who knew them.', [('condolence','The condolence note'),('voice','Grandma’s voice')]),
+  ('caregiving','Caregiving and growing older',
+   ['AI can remind someone to take their pills, call for help after a fall and read the mail out loud. For an older adult living alone, those tools can mean more years at home.',
+    'They can also make it easier to visit less. A sensor can report that Dad got out of bed this morning. It can’t hear that he sounds lonely.'],
+   'Jews and Christians share the commandment to honor your father and mother (Exodus 20:12). The Quran asks children to treat aging parents with kindness and humility (17:23).',
+   ['Where could technology ease the load for you or the person you care for?','Where does your presence matter most?'],
+   'Pick one tool that saves you time, and spend that time with the person you care for.', [('checkin','The daily check-in')]),
+  ]),
+'es': dict(k='Vida diaria', h='La IA en la vida diaria', p='Lecturas breves para los momentos en que la IA aparece en tu propia vida. Cada una termina con preguntas y algo para probar.',
+  faith='Desde las tradiciones de fe', ask='Preguntas para pensar', tryit='Prueba esto', dl='¿Qué harías tú?',
+  items=[
+  ('friendship','La amistad y la soledad',
+   ['Los compañeros de IA siempre están despiertos y nunca se cansan de ti. Para alguien que se siente solo, eso puede ser un verdadero consuelo. Hay personas que dicen que un chatbot las ayudó a pasar una noche difícil, y vale la pena escucharlas.',
+    'Un amigo, en cambio, te pide cosas. Se olvida de tu cumpleaños y luego te lo compensa. Te necesita a ti también. Esos pequeños costos son parte de lo que hace real una amistad, y un programa hecho para complacerte no puede compartirlos.'],
+   'La primera historia de la Biblia sobre las personas dice que no es bueno que el ser humano esté solo (Génesis 2:18). Muchas tradiciones ven la amistad como un regalo y como un deber que tenemos unos con otros.',
+   ['¿Con quién hablas cuando algo sale mal?','¿Hay algún amigo al que llevas tiempo queriendo llamar?'],
+   'Mándale hoy un mensaje a alguien solo para preguntarle cómo está.', [('latenight','La conversación de medianoche')]),
+  ('parenting','Padres y abuelos',
+   ['Los niños se encuentran con la IA en aplicaciones de tareas, en juegos y en los teléfonos de sus amigos. No necesitas saber más que ellos. Necesitan un adulto que siga con curiosidad y mantenga viva la conversación.',
+    'Una pantalla no puede notar que un niño está callado en la cena, ni contarle la historia del día en que nació. Eso les toca a las personas que lo quieren.'],
+   'Muchas tradiciones dan a padres y abuelos la tarea de transmitir la fe y el carácter. La tradición judía pide a los padres que enseñen a sus hijos «estando en tu casa, y andando por el camino» (Deuteronomio 6:7).',
+   ['¿Qué necesita de ti tu hijo o tu nieto que ninguna aplicación le puede dar?','¿Sabes qué herramientas de IA usa y para qué?','¿Qué límites te pones a ti mismo?'],
+   'Pídele a un niño que te muestre una herramienta de IA que le guste. Deja que él sea el maestro.', [('homework','El ensayo de diez minutos')]),
+  ('work','El trabajo y el propósito',
+   ['La IA está cambiando muchos tipos de trabajo. Para mucha gente eso trae preocupación por el dinero, y otra más callada sobre si sus habilidades seguirán contando.',
+    'Tu trabajo importa. Tu valor ya estaba antes de tu primer empleo, y seguirá ahí después del último.'],
+   'La enseñanza judía y cristiana aparta un día de descanso cada semana para recordar que las personas valen más que lo que producen. Muchas tradiciones también honran el trabajo bien hecho como una forma de servir a los demás.',
+   ['¿Qué parte de tu trabajo extrañarías más si la hiciera una máquina?','¿Quién serías si tu trabajo cambiara mañana?'],
+   'Anota una cosa que haces en el trabajo que depende de conocer bien a las personas. Hazla más esta semana.', [('review','Las evaluaciones de desempeño'),('coworker','El atajo silencioso')]),
+  ('grief','El duelo y la memoria',
+   ['Cuando alguien muere, la IA puede ofrecer palabras para una tarjeta. Hasta puede ofrecer un chatbot que habla como la persona que perdiste. Algo de eso puede ayudar. Algo puede impedir que el duelo haga su lento trabajo.',
+    'El duelo suele sanar en compañía. La gente trae comida y se sienta contigo. Cuenta historias de quien murió. Ninguna herramienta puede llegar a tu puerta con un guiso.'],
+   'Muchas tradiciones rodean de personas a quienes están de luto. Las familias judías guardan la shivá durante siete días y reciben visitas en casa. En muchas comunidades musulmanas, los vecinos llevan comida a la familia en los primeros días después de una muerte.',
+   ['¿Con quién podrías sentarte, o a quién podrías llamar, esta semana?','¿Qué querría la persona que perdiste que recordaras?','Si estás pensando en recrear digitalmente a alguien, ¿con quién podrías conversarlo primero?'],
+   'Escribe una historia de alguien a quien extrañas y compártela con una persona que lo conoció.', [('condolence','La nota de pésame'),('voice','La voz de la abuela')]),
+  ('caregiving','Cuidar a otros y envejecer',
+   ['La IA puede recordarle a alguien que tome sus pastillas, pedir ayuda después de una caída y leer el correo en voz alta. Para una persona mayor que vive sola, esas herramientas pueden significar más años en casa.',
+    'También pueden hacer más fácil visitar menos. Un sensor puede avisar que papá se levantó esta mañana. No puede oír que suena solo.'],
+   'Judíos y cristianos comparten el mandamiento de honrar a tu padre y a tu madre (Éxodo 20:12). El Corán pide a los hijos tratar a sus padres ancianos con bondad y humildad (17:23).',
+   ['¿Dónde podría la tecnología aliviar la carga para ti o para la persona que cuidas?','¿Dónde importa más tu presencia?'],
+   'Elige una herramienta que te ahorre tiempo, y dedica ese tiempo a la persona que cuidas.', [('checkin','La llamada de cada mañana')]),
+  ]),
+}
+
+DIL = {
+'en': dict(k='What would you do?', h='What would you do?', p='Short stories about real choices with AI. None of them has one right answer. Read one on your own, or bring it to dinner or a small group and see where the talk goes.', touch='What it touches',
+  items=[
+  ('condolence','The condolence note','A friend has lost her husband. You don’t know what to say, so you ask a chatbot to write a message. The words it gives you are lovely, better than anything you think you could write.',
+   ['What does your friend need from you right now?','Would it matter to her that AI wrote it?','What could you give her that a chatbot can’t?'],'Care and presence'),
+  ('sermon','The Sunday sermon','You learn that your pastor often uses AI to help write sermons. Some of those sermons meant a lot to you.',
+   ['Does knowing this change how you hear them?','What would you want your pastor to tell the congregation?'],'Trust and honesty'),
+  ('latenight','The late-night conversation','Your adult daughter talks with an AI companion every night. She says it listens better than most people do.',
+   ['What might she be getting from those talks?','How could you listen to her without judging?','Is there more room you could make for her in your week?'],'Loneliness and belonging'),
+  ('homework','The ten-minute essay','Your 12-year-old finishes a history essay in ten minutes with help from AI. It comes back with an A.',
+   ['What did they learn, and what did they skip?','How could you bring it up without making them feel caught?','What does their school say about AI?'],'Honesty and growing up'),
+  ('review','The performance reviews','Your manager asks you to use AI to write yearly reviews for the six people on your team. It would save you two full days.',
+   ['What would your team want to know about how their reviews were written?','Which parts would you write yourself?'],'Fairness and respect'),
+  ('coworker','The quiet shortcut','A coworker you like uses AI to do much of her job. Her work is good, and she hasn’t told your boss.',
+   ['Is this your business?','What would you want someone to do if it were you?','Does it change how you see your own work?'],'Honesty and loyalty'),
+  ('voice','Grandma’s voice','An app offers to recreate your late grandmother’s voice from old videos so she can read bedtime stories to your kids.',
+   ['What would your kids gain, and what might confuse them?','What would your grandmother have thought?','What other ways could you keep her voice alive in your family?'],'Memory and grief'),
+  ('checkin','The daily check-in','Your father lives alone, two states away. A smart speaker could call him each morning and alert you if he doesn’t answer. He says he’d rather hear from you.',
+   ['What is he really asking for?','How could the tool and your calls work together?'],'Care and dignity'),
+  ('apology','The apology','You hurt a close friend. AI drafts an apology that says exactly the right things, in words you never would have found.',
+   ['Would the apology still be yours?','What would your friend want to hear in your own voice?'],'Love and honesty'),
+  ('prayer','The borrowed prayer','You can’t find the words to pray, so you ask a chatbot to write a prayer for you. It moves you.',
+   ['Is a prayer you didn’t write still your prayer?','How is this different from praying with a prayer book?','Who could you pray with?'],'Faith and honesty'),
+  ]),
+'es': dict(k='¿Qué harías tú?', h='¿Qué harías tú?', p='Historias breves sobre decisiones reales con la IA. Ninguna tiene una sola respuesta correcta. Lee una por tu cuenta, o llévala a la cena o a un grupo pequeño y mira a dónde va la conversación.', touch='Lo que está en juego',
+  items=[
+  ('condolence','La nota de pésame','Una amiga perdió a su esposo. No sabes qué decirle, así que le pides a un chatbot que escriba un mensaje. Las palabras que te da son hermosas, mejores que cualquier cosa que crees que podrías escribir.',
+   ['¿Qué necesita tu amiga de ti en este momento?','¿Le importaría saber que lo escribió la IA?','¿Qué le podrías dar tú que un chatbot no puede?'],'El cuidado y la presencia'),
+  ('sermon','El sermón del domingo','Te enteras de que tu pastor usa la IA a menudo para escribir sus sermones. Algunos de esos sermones significaron mucho para ti.',
+   ['¿Saberlo cambia cómo los escuchas?','¿Qué te gustaría que tu pastor le dijera a la congregación?'],'La confianza y la honestidad'),
+  ('latenight','La conversación de medianoche','Tu hija adulta habla todas las noches con un compañero de IA. Dice que la escucha mejor que la mayoría de la gente.',
+   ['¿Qué podría estar encontrando en esas conversaciones?','¿Cómo podrías escucharla sin juzgarla?','¿Podrías hacerle más espacio en tu semana?'],'La soledad y la pertenencia'),
+  ('homework','El ensayo de diez minutos','Tu hijo de 12 años termina un ensayo de historia en diez minutos con ayuda de la IA. Le ponen la nota más alta.',
+   ['¿Qué aprendió y qué se saltó?','¿Cómo podrías hablarlo sin que se sienta descubierto?','¿Qué dice su escuela sobre la IA?'],'La honestidad y el crecer'),
+  ('review','Las evaluaciones de desempeño','Tu jefa te pide que uses la IA para escribir las evaluaciones anuales de las seis personas de tu equipo. Te ahorraría dos días completos.',
+   ['¿Qué querría saber tu equipo sobre cómo se escribieron sus evaluaciones?','¿Qué partes escribirías tú?'],'La justicia y el respeto'),
+  ('coworker','El atajo silencioso','Una compañera de trabajo que te cae bien usa la IA para hacer gran parte de su trabajo. Lo hace bien, y no se lo ha dicho a tu jefe.',
+   ['¿Es asunto tuyo?','¿Qué querrías que alguien hiciera si fueras tú?','¿Cambia cómo ves tu propio trabajo?'],'La honestidad y la lealtad'),
+  ('voice','La voz de la abuela','Una aplicación ofrece recrear la voz de tu abuela, que ya murió, a partir de videos viejos para que les lea cuentos a tus hijos antes de dormir.',
+   ['¿Qué ganarían tus hijos y qué los podría confundir?','¿Qué habría pensado tu abuela?','¿De qué otras formas podrías mantener viva su voz en tu familia?'],'La memoria y el duelo'),
+  ('checkin','La llamada de cada mañana','Tu papá vive solo, lejos de ti. Un altavoz inteligente podría llamarlo cada mañana y avisarte si no contesta. Él dice que prefiere saber de ti.',
+   ['¿Qué te está pidiendo en realidad?','¿Cómo podrían trabajar juntas la herramienta y tus llamadas?'],'El cuidado y la dignidad'),
+  ('apology','La disculpa','Lastimaste a un amigo cercano. La IA te redacta una disculpa que dice exactamente lo correcto, con palabras que tú nunca habrías encontrado.',
+   ['¿Seguiría siendo tuya la disculpa?','¿Qué querría escuchar tu amigo con tu propia voz?'],'El amor y la honestidad'),
+  ('prayer','La oración prestada','No encuentras las palabras para orar, así que le pides a un chatbot que escriba una oración para ti. Te conmueve.',
+   ['¿Una oración que no escribiste sigue siendo tu oración?','¿En qué se diferencia de orar con un libro de oraciones?','¿Con quién podrías orar?'],'La fe y la honestidad'),
+  ]),
+}
+
+PRA = {
+'en': dict(k='Practices', h='Practices for being human', p='Small things anyone can do, whatever you believe. Each one has deep roots in faith traditions. Pick one and try it this week.',
+  note='These practices belong to living traditions. If you take one up, learn a little about where it comes from.',
+  roots='Where it comes from',
+  items=[
+  ('Attention','Take a walk without your phone. Notice what you usually miss.','Walking prayer and walking meditation are old practices in Christian and Buddhist life.'),
+  ('Presence','Share a meal with someone, with every screen out of sight.','Shared meals sit at the center of the Shabbat table, the Christian practice of breaking bread and iftar during Ramadan.'),
+  ('Rest','Set aside a day, or even a few hours, each week away from screens.','The Jewish Sabbath sets apart one day in seven for rest, and many Christians keep a day of rest too.'),
+  ('Silence','Sit for five minutes without looking for an answer or filling the quiet.','Quaker worship begins in shared silence. Christian centering prayer and Buddhist meditation also make room for quiet.'),
+  ('Making','Make something with your hands. Bake, fix, sew, draw or build.','Many traditions see careful work as a way to take part in creation. The Shakers treated everyday work as a form of prayer.'),
+  ('Memory','Ask an older person to tell you a story from their childhood.','At Passover, Jewish families retell the story of leaving Egypt so the next generation will know it (Exodus 13:8).'),
+  ('Service','Do something for a neighbor without being asked.','Sikh gurdwaras serve a free meal, called langar, to anyone who comes. Jewish, Christian and Muslim teaching all call for care of the neighbor.'),
+  ('Wonder','Spend time outdoors without taking a single picture.','The Psalms are full of people stopping to notice the sky, the sea and the hills (Psalm 19:1).'),
+  ('Gratitude','Write someone a thank-you note by hand.','Jewish teaching encourages saying a hundred blessings a day. Muslims say “Alhamdulillah,” praise be to God, many times a day.'),
+  ('Welcome','Share a meal with someone whose life is different from yours.','Abraham and Sarah welcoming three strangers is a story Jews, Christians and Muslims share (Genesis 18, Quran 51:24).'),
+  ]),
+'es': dict(k='Prácticas', h='Prácticas para ser humanos', p='Cosas pequeñas que cualquiera puede hacer, crea lo que crea. Cada una tiene raíces profundas en las tradiciones de fe. Elige una y pruébala esta semana.',
+  note='Estas prácticas pertenecen a tradiciones vivas. Si adoptas una, aprende un poco sobre su origen.',
+  roots='De dónde viene',
+  items=[
+  ('Atención','Sal a caminar sin el teléfono. Fíjate en lo que sueles pasar por alto.','La oración caminando y la meditación caminando son prácticas antiguas en la vida cristiana y budista.'),
+  ('Presencia','Comparte una comida con alguien, con todas las pantallas fuera de la vista.','Las comidas compartidas están en el centro de la mesa del Shabat, de la práctica cristiana de partir el pan y del iftar durante el Ramadán.'),
+  ('Descanso','Aparta un día, o aunque sea unas horas, cada semana lejos de las pantallas.','El Shabat judío aparta un día de cada siete para descansar, y muchos cristianos también guardan un día de descanso.'),
+  ('Silencio','Siéntate cinco minutos sin buscar una respuesta y sin llenar el silencio.','El culto cuáquero comienza en un silencio compartido. La oración centrante cristiana y la meditación budista también le hacen espacio a la quietud.'),
+  ('Hacer con las manos','Haz algo con tus manos. Hornea, repara, cose, dibuja o construye.','Muchas tradiciones ven el trabajo cuidadoso como una forma de participar en la creación. Los shakers trataban el trabajo diario como una forma de oración.'),
+  ('Memoria','Pídele a una persona mayor que te cuente una historia de su infancia.','En la Pascua judía, las familias vuelven a contar la salida de Egipto para que la próxima generación la conozca (Éxodo 13:8).'),
+  ('Servicio','Haz algo por un vecino sin que te lo pida.','Los templos sijs, llamados gurdwaras, sirven una comida gratuita, el langar, a quien llegue. La enseñanza judía, cristiana y musulmana pide cuidar al prójimo.'),
+  ('Asombro','Pasa un rato al aire libre sin tomar ni una foto.','Los Salmos están llenos de personas que se detienen a mirar el cielo, el mar y los montes (Salmo 19:1).'),
+  ('Gratitud','Escríbele a alguien una nota de agradecimiento a mano.','La enseñanza judía anima a decir cien bendiciones al día. Los musulmanes dicen «Alhamdulillah», alabado sea Dios, muchas veces al día.'),
+  ('Hospitalidad','Comparte una comida con alguien cuya vida es distinta de la tuya.','Abraham y Sara recibiendo a tres desconocidos es una historia que comparten judíos, cristianos y musulmanes (Génesis 18, Corán 51:24).'),
+  ]),
+}
+
+CONV = {
+'en': dict(k='Talk together', h='Conversation guides', p='Guides you can use at a kitchen table or in a library. Print one and bring it along. No preparation needed.', print='Print this guide',
+  guides=[
+  ('g-dinner','Twelve conversations for the dinner table','One question a night. Everyone gets a turn, and nobody has to have the right answer. Phones stay in another room.',
+   [('',['What’s something you did this week that a machine couldn’t have done?','When did someone really listen to you lately?','If a robot could do one chore for you forever, which would you pick?','What’s a skill you hope you never stop practicing?','Have you ever been fooled by a fake photo or video? How did you find out?','Who would you call if you had a bad day?','Is it okay to have AI write a birthday card? Why or why not?','What makes a friend a friend?','What’s one thing our family should always do without screens?','If you could ask God, or the universe, one question about AI, what would it be?','What’s something an older person taught you that you still use?','What are you grateful for today?'])],
+   'Let the youngest person answer first, and share your own answer too.'),
+  ('g-grand','Grandparents and grandchildren','Grandparents remember life before smartphones, and grandchildren know today’s tools, so each one has something to teach. Plan an hour together, in person or on a video call.',
+   [('The grandparent asks',['What do you use AI for?','Can you show me how it works?','What do you like about it, and what bugs you?']),
+    ('The grandchild asks',['What did you do for fun when you were my age?','How did you find answers before the internet?','What’s something you made with your hands that you’re proud of?','What do you hope I never forget?'])],
+   'Ask an AI tool a question about your family’s hometown. Then the grandparent says what it got wrong, or what it left out.'),
+  ('g-mixed','Families who don’t share the same beliefs','Many families include people who pray and people who don’t, or people from different traditions. AI is a good topic to share, because everyone has a stake in it. Agree to listen more than you argue, and leave room for different reasons.',
+   [('',['What do you want to protect about being human?','Where does your sense of right and wrong come from?','Is there anything you think AI should never do?','What would you want a grandchild to learn from you?','Where do our answers overlap?'])],
+   'Write down the values you share and put the list where you’ll see it.'),
+  ]),
+'es': dict(k='Conversar juntos', h='Guías para conversar', p='Guías para usar en la mesa de la cocina o en una biblioteca. Imprime una y llévala. No hace falta preparar nada.', print='Imprimir esta guía',
+  guides=[
+  ('g-dinner','Doce conversaciones para la mesa','Una pregunta por noche. Todos tienen su turno, y nadie tiene que dar la respuesta correcta. Los teléfonos se quedan en otro cuarto.',
+   [('',['¿Qué hiciste esta semana que una máquina no habría podido hacer?','¿Cuándo fue la última vez que alguien te escuchó de verdad?','Si un robot pudiera hacer para siempre una tarea de la casa por ti, ¿cuál elegirías?','¿Qué habilidad esperas no dejar nunca de practicar?','¿Alguna vez te engañó una foto o un video falso? ¿Cómo te diste cuenta?','¿A quién llamarías si tuvieras un mal día?','¿Está bien que la IA escriba una tarjeta de cumpleaños? ¿Por qué sí o por qué no?','¿Qué hace que un amigo sea un amigo?','¿Qué cosa debería hacer siempre nuestra familia sin pantallas?','Si pudieras hacerle a Dios, o al universo, una pregunta sobre la IA, ¿cuál sería?','¿Qué te enseñó una persona mayor que todavía usas?','¿Por qué estás agradecido hoy?'])],
+   'Deja que la persona más joven conteste primero, y comparte también tu respuesta.'),
+  ('g-grand','Abuelos y nietos','Los abuelos recuerdan la vida antes de los teléfonos inteligentes, y los nietos conocen las herramientas de hoy, así que cada uno tiene algo que enseñar. Planeen una hora juntos, en persona o por videollamada.',
+   [('El abuelo pregunta',['¿Para qué usas la IA?','¿Me enseñas cómo funciona?','¿Qué te gusta de ella y qué te molesta?']),
+    ('El nieto pregunta',['¿Qué hacías para divertirte cuando tenías mi edad?','¿Cómo encontrabas respuestas antes de internet?','¿Qué hiciste con tus manos de lo que estás orgulloso?','¿Qué esperas que yo nunca olvide?'])],
+   'Háganle a una herramienta de IA una pregunta sobre el pueblo de su familia. Luego el abuelo dice en qué se equivocó o qué dejó fuera.'),
+  ('g-mixed','Familias que no comparten las mismas creencias','Muchas familias incluyen a personas que oran y a personas que no, o a personas de distintas tradiciones. La IA es un buen tema para compartir, porque a todos nos afecta. Pónganse de acuerdo en escuchar más de lo que discuten, y dejen espacio para razones distintas.',
+   [('',['¿Qué quieres proteger de lo que significa ser humano?','¿De dónde viene tu sentido del bien y del mal?','¿Hay algo que crees que la IA nunca debería hacer?','¿Qué querrías que un nieto aprendiera de ti?','¿En qué se parecen nuestras respuestas?'])],
+   'Escriban los valores que comparten y pongan la lista donde la vean.'),
+  ]),
+}
+
+def ul(xs): return '<ul>' + ''.join(f'<li>{x}</li>' for x in xs) + '</ul>'
+
+def block(lang):
+    pre = '' if lang == 'en' else 'es-'
+    S, D, P, C = SIT[lang], DIL[lang], PRA[lang], CONV[lang]
+    out = []
+    # everyday
+    cards = ''
+    for sid, h, read, faith, qs, tr, dls in S['items']:
+        dlinks = ' '.join(f'<a href="{pre}what-would-you-do.html#d-{d}">{t} →</a>' for d, t in dls)
+        cards += (f'<article class="life" id="l-{sid}"><h3>{h}</h3><div class="lmain">' + ''.join(f'<p>{x}</p>' for x in read) +
+                  f'<p class="ltry"><span>{S["tryit"]}</span>{tr}</p>'
+                  f'<p class="ldl"><span>{S["dl"]}</span> {dlinks}</p></div><div class="lside">'
+                  f'<div class="lf"><h4>{S["faith"]}</h4><p>{faith}</p></div>'
+                  f'<div class="lq"><h4>{S["ask"]}</h4>{ul(qs)}</div></div></article>')
+    out.append(f'<section class="sec" id="everyday" aria-labelledby="ev-h">\n  <div class="wrap">\n'
+               f'    <div class="sec-head"><div><span class="kicker">{S["k"]}</span><h2 id="ev-h">{S["h"]}</h2></div><p>{S["p"]}</p></div>\n'
+               f'    <div class="lifes">{cards}</div>\n  </div>\n</section>')
+    # dilemmas
+    cards = ''.join(f'<article class="dil" id="d-{i}"><h3>{h}</h3><p class="story">{st}</p>{ul(qs)}<p class="touch"><span>{D["touch"]}</span> {t}</p></article>'
+                    for i, h, st, qs, t in D['items'])
+    out.append(f'<section class="sec" id="dilemmas" aria-labelledby="dl-h">\n  <div class="wrap">\n'
+               f'    <div class="sec-head"><div><span class="kicker">{D["k"]}</span><h2 id="dl-h">{D["h"]}</h2></div><p>{D["p"]}</p></div>\n'
+               f'    <div class="dils">{cards}</div>\n  </div>\n</section>')
+    # practices
+    cards = ''.join(f'<li><span class="n">{n:02d}</span><h3>{h}</h3><p>{do}</p><p class="roots"><span>{P["roots"]}</span> {r}</p></li>'
+                    for n, (h, do, r) in enumerate(P['items'], 1))
+    out.append(f'<section class="sec" id="practices" aria-labelledby="pr-h">\n  <div class="wrap">\n'
+               f'    <div class="sec-head"><div><span class="kicker">{P["k"]}</span><h2 id="pr-h">{P["h"]}</h2></div><p>{P["p"]}</p></div>\n'
+               f'    <ol class="prs">{cards}</ol>\n    <p class="prnote">{P["note"]}</p>\n  </div>\n</section>')
+    # conversations
+    cards = ''
+    for gid, h, intro, groups, tip in C['guides']:
+        body = ''.join((f'<h4>{gh}</h4>' if gh else '') + ('<ol>' if not gh and len(qs) > 6 else '<ul>') + ''.join(f'<li>{q}</li>' for q in qs) + ('</ol>' if not gh and len(qs) > 6 else '</ul>') for gh, qs in groups)
+        cards += (f'<article class="guide-c" id="{gid}"><h3>{h}</h3><p class="gi">{intro}</p>{body}<p class="gt">{tip}</p>'
+                  f'<p class="gp"><button type="button" class="btn ghost" data-print="{gid}">{C["print"]}</button></p>'
+                  f'<p class="gfoot">humanandfaithful.ai</p></article>')
+    out.append(f'<section class="sec" id="together" aria-labelledby="tg-h">\n  <div class="wrap">\n'
+               f'    <div class="sec-head"><div><span class="kicker">{C["k"]}</span><h2 id="tg-h">{C["h"]}</h2></div><p>{C["p"]}</p></div>\n'
+               f'    <div class="guides-c">{cards}</div>\n  </div>\n</section>')
+    return '\n\n'.join(out)

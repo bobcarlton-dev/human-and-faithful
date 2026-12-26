@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://humanandfaithful.ai/</loc></url>
+  <url><loc>https://humanandfaithful.ai/everyday-life</loc></url>
+  <url><loc>https://humanandfaithful.ai/what-would-you-do</loc></url>
+  <url><loc>https://humanandfaithful.ai/practices</loc></url>
+  <url><loc>https://humanandfaithful.ai/conversations</loc></url>
   <url><loc>https://humanandfaithful.ai/checklist</loc></url>
   <url><loc>https://humanandfaithful.ai/questions</loc></url>
   <url><loc>https://humanandfaithful.ai/traditions</loc></url>
@@ -8,6 +12,10 @@
   <url><loc>https://humanandfaithful.ai/take-a-step</loc></url>
   <url><loc>https://humanandfaithful.ai/library</loc></url>
   <url><loc>https://humanandfaithful.ai/es</loc></url>
+  <url><loc>https://humanandfaithful.ai/es-everyday-life</loc></url>
+  <url><loc>https://humanandfaithful.ai/es-what-would-you-do</loc></url>
+  <url><loc>https://humanandfaithful.ai/es-practices</loc></url>
+  <url><loc>https://humanandfaithful.ai/es-conversations</loc></url>
   <url><loc>https://humanandfaithful.ai/es-checklist</loc></url>
   <url><loc>https://humanandfaithful.ai/es-questions</loc></url>
   <url><loc>https://humanandfaithful.ai/es-traditions</loc></url>
