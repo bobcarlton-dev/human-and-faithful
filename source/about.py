@@ -24,7 +24,7 @@ T = {
   name='Bob Carlton', role='Formador y coach en IA',
   facts=[('Vive en','Santa Fe, Nuevo México, y Austin, Texas'),
          ('Es miembro de',f'{BEDE} en Santa Fe y {JAMES} en Austin')],
-  btn='Contacto en bobcarlton.me (en inglés)',
+  btn='Escríbele en bobcarlton.me',
   madeh='Cómo se hizo este sitio',
   made='Bob usa la IA todos los días, y la usó para ayudar a construir este sitio. La IA le ayudó a buscar fuentes, redactar y corregir páginas, traducir la versión en español y revisar enlaces. Bob eligió lo que forma parte del sitio y revisó el trabajo antes de publicarlo, y cada estadística enlaza a su fuente.',
   fine=[('Usar y compartir',f'Los textos y las guías del sitio se comparten bajo una <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="noopener license">licencia Creative Commons BY-NC-SA 4.0</a>. Cópialos, tradúcelos y adáptalos para tu grupo. Da crédito a Human and Faithful, no los vendas y comparte lo que hagas de la misma forma. Las fotos, los logos y las citas pertenecen a sus dueños. Los archivos están en {GH}.'),
@@ -40,5 +40,5 @@ def block(lang):
     return (f'<section class="sec" id="about" aria-labelledby="about-h">\n  <div class="wrap about">\n'
             f'    <figure class="ph aphoto" data-img="about" data-alt="Bob Carlton"><span class="slot">{c["slot"]}</span></figure>\n'
             f'    <div class="amain"><span class="kicker">{c["k"]}</span><h2 id="about-h">{c["h"]}</h2><p class="big">{c["big"]}</p>{body}'
-            f'<div class="ameta"><dl>{facts}</dl><a class="btn ghost" href="https://bobcarlton.me"{X}>{c["btn"]}</a></div></div>\n  </div>\n'
+            f'</div>\n    <div class="ameta"><dl>{facts}</dl><a class="btn ghost" href="https://bobcarlton.me"{X}>{c["btn"]}</a></div>\n  </div>\n'
             f'  <div class="wrap afine">{fine}</div>\n</section>')
