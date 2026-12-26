@@ -699,3 +699,4 @@ a.move:hover .ph{filter:brightness(1.05)}
 @media(max-width:520px){.wgrid{grid-template-columns:minmax(0,1fr)}}
 
 .hq-who{display:flex;align-items:center;gap:12px;margin-top:4px}.hq-who .hq-c{margin:0}.hq-av{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:none}
+.hq-pair{margin:28px 0 0;padding-top:22px;border-top:1px solid rgba(255,255,255,.18)}.hq-pair .hq-k{font:600 13px/1.3 var(--sans);letter-spacing:.04em;text-transform:uppercase;color:#f2a48c;margin:0 0 10px}.hq-pair .hq-pope{margin:0;padding:0;border:0}.hq-pair .hq-pope+.hq-pope{margin-top:22px}
