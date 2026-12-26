@@ -644,3 +644,5 @@ a.move:hover .ph{filter:brightness(1.05)}
 
 .logo{flex-shrink:0}
 @media(min-width:1181px) and (max-width:1420px){.menu a{padding:10px 7px;font-size:14.5px}.logo{font-size:23px}}
+.move .ph figcaption{white-space:nowrap;font-size:0;padding:4px 9px}
+.move .ph figcaption a{font-size:12px}
