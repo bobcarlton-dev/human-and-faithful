@@ -2,13 +2,14 @@
 import re,html
 D='/home/claude/human-and-faithful/'
 BASE='https://humanandfaithful.ai/'
-PAIRS={'index':'es','checklist':'es-checklist','questions':'es-questions','traditions':'es-traditions','glossary':'es-glossary','library':'es-library','take-a-step':'es-take-a-step','everyday-life':'es-everyday-life','what-would-you-do':'es-what-would-you-do','practices':'es-practices','conversations':'es-conversations'}
+PAIRS={'index':'es','checklist':'es-checklist','questions':'es-questions','traditions':'es-traditions','glossary':'es-glossary','library':'es-library','take-a-step':'es-take-a-step','everyday-life':'es-everyday-life','what-would-you-do':'es-what-would-you-do','practices':'es-practices','conversations':'es-conversations','when-you-didnt-choose':'es-when-you-didnt-choose'}
 DESC={
  'index':"A place for anyone seeking wisdom, practical guidance and human connection as we navigate life in an age of AI. Free guides, practices and prayers from many faith traditions, curated by Bob Carlton.",
  'everyday-life':"Short reads on AI in everyday life, including friendship and loneliness, parenting, work and purpose, grief and caregiving, with questions and one thing to try.",
  'what-would-you-do':"Ten short stories about everyday choices with AI, such as a condolence note or a borrowed prayer, with questions for reflection and no single right answer.",
  'practices':"Ten simple practices for being human in an age of AI, like a walk without your phone or a handwritten note, each rooted in a faith tradition.",
  'conversations':"Printable conversation guides about AI for the dinner table, for grandparents and grandchildren, and for families who don't share the same beliefs.",
+ 'when-you-didnt-choose':"What to do when AI shapes a decision about you: ask if AI was used, reach a person, protect your information and act with others.",
  'checklist':"Eighteen everyday habits for staying human and faithful with AI, covering ethics, fairness, access and privacy, for one person, a family or a faith community.",
  'questions':"Plain answers to common questions people of faith ask about AI, such as prayer, privacy, sermons and AI companions.",
  'traditions':"What faith traditions say about AI: 29 statements from Catholic, Protestant, Orthodox, Latter-day Saint, Jewish, Muslim, Buddhist and interfaith groups, side by side.",
@@ -20,6 +21,7 @@ DESC={
  'es-what-would-you-do':"Diez historias breves sobre decisiones cotidianas con la IA, como una nota de pésame o una oración prestada, con preguntas y sin una sola respuesta correcta.",
  'es-practices':"Diez prácticas sencillas para ser humanos en la era de la IA, como caminar sin el teléfono o escribir una nota a mano, cada una con raíces en una tradición de fe.",
  'es-conversations':"Guías para imprimir sobre la IA, para la mesa, para abuelos y nietos, y para familias que no comparten las mismas creencias.",
+ 'es-when-you-didnt-choose':"Qué hacer cuando la IA influye en una decisión sobre ti: pregunta si se usó, habla con una persona, protege tu información y actúa con otros.",
  'es-checklist':"Dieciocho hábitos cotidianos para seguir siendo humanos y fieles con la IA, sobre ética, justicia, acceso y privacidad, para una persona, una familia o una comunidad de fe.",
  'es-questions':"Respuestas sencillas a preguntas comunes que las personas de fe se hacen sobre la IA, desde la oración y la privacidad hasta los sermones y los compañeros de IA.",
  'es-traditions':"Qué dicen las tradiciones de fe sobre la IA: 29 documentos de grupos católicos, protestantes, ortodoxos, Santos de los Últimos Días, judíos, musulmanes, budistas e interreligiosos.",

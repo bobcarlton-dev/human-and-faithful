@@ -2,6 +2,9 @@ import re
 s=open('/home/claude/human-and-faithful/index.src.html').read()
 import sys as _s; _s.path.insert(0,'/home/claude'); import hold
 s=s.replace(hold.block('en'),hold.block('es'))
+import about
+assert about.block('en') in s
+s=s.replace(about.block('en'),about.block('es'))
 # early-swaps
 s=s.replace('\n      <article class="guide">\n        <figure class="ph" data-img="guide-summit" data-alt="Cover of the AI and the Church Summit 2026 Report"><span class="slot">Report cover</span></figure>\n        <div class="tag">Summit report · 54 pages · 2026</div>\n        <h3>AI and the Church Summit 2026</h3>\n        <p>What United Methodist, Episcopal, Lutheran and Presbyterian leaders said about AI and human agency, plus a glossary, each denomination’s approach and the closing worship.</p>\n        <a class="dl" href="files/AI-and-the-Church-Summit-2026-Report.pdf" target="_blank" rel="noopener">Download PDF</a>\n      </article>','\n      <article class="guide">\n        <figure class="ph" data-img="guide-summit" data-alt="Portada del informe de la cumbre AI and the Church 2026"><span class="slot">Portada del informe</span></figure>\n        <div class="tag">Informe de la cumbre · 54 páginas · 2026</div>\n        <h3>AI and the Church Summit 2026</h3>\n        <p>Lo que dijeron líderes metodistas unidos, episcopales, luteranos y presbiterianos sobre la IA y la capacidad de actuar, con glosario, el enfoque de cada denominación y el culto de cierre.</p>\n        <a class="dl" href="files/AI-and-the-Church-Summit-2026-Report.pdf" target="_blank" rel="noopener">Descargar PDF</a>\n      </article>')
 s=s.replace('<figure class="hero-quote hq-solo hq-pope"><div><p class="hq-k">A call to wake up</p><blockquote>“Recover our awareness of what it means to be human and to act with humanity.”</blockquote><p class="hq-c">Pope Leo XIV. <a href="https://www.vatican.va/content/leo-xiv/en/messages/urbi/documents/20261225-urbi-et-orbi-natale.html" target="_blank" rel="noopener">Read the full message</a>.</p></div></figure>','<figure class="hero-quote hq-solo hq-pope"><div><p class="hq-k">Un llamado a despertar</p><blockquote>«Recuperemos la conciencia de lo que significa ser humanos y actuar con humanidad».</blockquote><p class="hq-c">Papa León XIV. <a href="https://www.vatican.va/content/leo-xiv/en/messages/urbi/documents/20261225-urbi-et-orbi-natale.html" target="_blank" rel="noopener">Lee el mensaje completo</a> (en inglés). Original: <span lang="en">“Recover our awareness of what it means to be human and to act with humanity.”</span></p></div></figure>')
@@ -44,8 +47,8 @@ R=[
 ('aria-label="Human and Faithful, home"','aria-label="Humanos y fieles, inicio"'),
 ('fill="#e07a5f"/></svg>Human and Faithful</a>','fill="#e07a5f"/></svg>Humanos y fieles</a>'),
 ('<nav class="menu" id="menu" aria-label="Main">','<nav class="menu" id="menu" aria-label="Principal">'),
-('<a href="#practice">Start here</a><a href="#everyday">Everyday life</a><a href="#pray">Faith and prayer</a><a href="#library">Resources</a><a class="only-m" href="es.html" lang="es">Español</a>',
- '<a href="#practice">Empieza aquí</a><a href="#everyday">Vida diaria</a><a href="#pray">Fe y oración</a><a href="#library">Recursos</a><a class="only-m" href="index.html" lang="en">English</a>'),
+('<a href="#practice">Start here</a><a href="#everyday">Everyday life</a><a href="#pray">Faith and prayer</a><a href="#library">Resources</a><a href="#about">About</a><a class="only-m" href="es.html" lang="es">Español</a>',
+ '<a href="#practice">Empieza aquí</a><a href="#everyday">Vida diaria</a><a href="#pray">Fe y oración</a><a href="#library">Recursos</a><a href="#about">Acerca de</a><a class="only-m" href="index.html" lang="en">English</a>'),
 ('<a class="lang" href="es.html" hreflang="es" lang="es">Español</a>','<a class="lang" href="index.html" hreflang="en" lang="en">English</a>'),
 ('<i></i>Menu</button>','<i></i>Menú</button>'),
 ('<span class="slot">Photo: neon sign reading Humanity</span>','<span class="slot">Foto: letrero de neón que dice Humanity</span>'),
@@ -216,6 +219,8 @@ s=s.replace(guides2.EN,guides2.ES)
 s=s.replace('<p>Short PDFs for one person or a small group, plus longer reports.</p>','<p>PDF breves para una persona o un grupo pequeño, y algunos informes más largos. Por ahora están en inglés.</p>')
 import life
 s=s.replace(life.block('en'),life.block('es'))
+import nochoice
+s=s.replace(nochoice.block('en'),nochoice.block('es'))
 open('/home/claude/es.full.html','w').write(s)
 left=[w for w in ['Download','Take a step','Guides</a>','Questions','Find a word','Search resources','Step 1','Step 2','Copy','Clear','Photo of','Sign me','Where would']]
 print([w for w in left if w in s])
