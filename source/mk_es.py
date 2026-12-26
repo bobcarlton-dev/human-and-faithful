@@ -55,7 +55,7 @@ R=[
 ('<a class="lang" href="es.html" hreflang="es" lang="es">Español</a>','<a class="lang" href="index.html" hreflang="en" lang="en">English</a>'),
 ('<i></i>Menu</button>','<i></i>Menú</button>'),
 ('<span class="slot">Photo: neon sign reading Humanity</span>','<span class="slot">Foto: letrero de neón que dice Humanity</span>'),
-('<span class="kicker">For people of faith and the spiritually curious</span><h1 id="h1">Human and faithful in an <em>age of AI</em></h1>','<span class="kicker">Para personas de fe y para quienes buscan</span><h1 id="h1">Humanos y fieles en la <em>era de la IA</em></h1>'),
+('<h1 id="h1">Human and faithful in an <em>age of AI</em></h1>','<h1 id="h1">Humanos y fieles en la <em>era de la IA</em></h1>'),
 ('<p>What’s on your mind?</p>','<p>¿Qué tienes en mente?</p>'),
 ('aria-label="Choose a path"','aria-label="Elige un camino"'),
 ('<span class="kicker">Look, ask, pray, choose</span><h2>Four questions to ask yourself about AI</h2></div><p>Each card has one question and a next step on this site. Start with any of them.</p>',
