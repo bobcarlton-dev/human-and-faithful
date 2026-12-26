@@ -40,9 +40,7 @@ def block(lang):
     body = ''.join(f'<p>{p}</p>' for p in c['body'])
     fine = ''.join(f'<div><h3>{h}</h3><p>{p}</p></div>' for h, p in c['fine'])
     return (f'<section class="sec" id="about" aria-labelledby="about-h">\n  <div class="wrap about">\n'
-            f'    <aside class="acard"><figure class="ph" data-img="about" data-alt="Bob Carlton"><span class="slot">{c["slot"]}</span></figure>'
-            f'<div class="abody"><p class="aname">{c["name"]}</p><p class="arole">{c["role"]}</p><dl>{facts}</dl>'
-            f'<a class="btn ghost" href="https://bobcarlton.me"{X}>{c["btn"]}</a></div></aside>\n'
+            f'    <figure class="ph aphoto" data-img="about" data-alt="Bob Carlton"><span class="slot">{c["slot"]}</span></figure>\n'
             f'    <div class="amain"><span class="kicker">{c["k"]}</span><h2 id="about-h">{c["h"]}</h2><p class="big">{c["big"]}</p>{body}'
-            f'</div>\n  </div>\n'
+            f'<div class="ameta"><dl>{facts}</dl><a class="btn ghost" href="https://bobcarlton.me"{X}>{c["btn"]}</a></div></div>\n  </div>\n'
             f'  <div class="wrap afine">{fine}</div>\n</section>')
