@@ -231,6 +231,7 @@ def section(lang):
              f'<div class="chips" id="tchips"></div></div><div id="tgroups"></div>')
     gaps = (f'<p class="tgap">{("We haven’t found standalone statements yet from Hindu, Sikh, Jain or Bahá’í bodies. The Hiroshima gathering above is a start. If you know of one, " if en else "Todavía no hemos encontrado documentos propios de organizaciones hindúes, sijes, jainistas o bahá’ís. El encuentro de Hiroshima es un comienzo. Si conoces alguno, ")}'
             f'<a href="#involved">{"please suggest it" if en else "sugiérelo"}</a>.</p>'
+            + ('<p class="tgap">For articles, talks and a podcast sorted by tradition, see <a href="https://aiandfaith.org/" target="_blank" rel="noopener">AI and Faith</a>, a global interfaith network of faith leaders, scholars and technologists.</p>' if en else '<p class="tgap">Para artículos, charlas y un pódcast organizados por tradición, visita <a href="https://aiandfaith.org/" target="_blank" rel="noopener">AI and Faith</a> (en inglés), una red interreligiosa mundial de líderes de fe, académicos y tecnólogos.</p>') +
             f'<p class="src">{("Links checked December 21, 2026. Descriptions are our own summaries, not quotations." if en else "Enlaces revisados el 21 de diciembre de 2026. Las descripciones son resúmenes nuestros, no citas.")}</p>')
     return (f'<section class="sec" id="traditions" aria-labelledby="tr-h">\n  <div class="wrap">\n    {head}\n    {agree_block}\n    {numbers(lang)}\n    {tools}\n    {gaps}\n  </div>\n</section>\n\n')
 
