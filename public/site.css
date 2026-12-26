@@ -697,3 +697,5 @@ a.move:hover .ph{filter:brightness(1.05)}
 .wcard .go{margin-top:auto;font-weight:700;color:var(--coral)}
 @media(max-width:1000px){.wgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.wgrid{grid-template-columns:minmax(0,1fr)}}
+
+.hq-who{display:flex;align-items:center;gap:12px;margin-top:4px}.hq-who .hq-c{margin:0}.hq-av{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:none}
