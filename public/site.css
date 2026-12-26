@@ -85,7 +85,7 @@ em.it{font-family:var(--serif);font-style:italic;font-weight:400}
 .menu-btn{display:none;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:600 15px var(--sans);cursor:pointer}
 .menu-btn i{width:16px;height:10px;border-block:2px solid currentColor;position:relative}
 .menu-btn i::after{content:"";position:absolute;left:0;right:0;top:2px;border-top:2px solid currentColor}
-@media(max-width:1080px){
+@media(max-width:1180px){
   .menu-btn{display:inline-flex}
   .menu{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--paper);border-bottom:1px solid var(--line);padding:8px var(--gut) 18px;box-shadow:0 18px 30px -20px #0004}
   .menu.open{display:flex}
@@ -641,3 +641,6 @@ a.move:hover .ph{filter:brightness(1.05)}
   #printbox .gfoot{display:block;margin-top:28px;font-size:13px}
   #printbox ol{columns:1}
 }
+
+.logo{flex-shrink:0}
+@media(min-width:1181px) and (max-width:1420px){.menu a{padding:10px 7px;font-size:14.5px}.logo{font-size:23px}}
