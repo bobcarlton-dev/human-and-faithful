@@ -17,7 +17,7 @@ T = {
    c3='Ideas for faith communities', c3n='',
    l3=['Partner with local groups pushing for AI guardrails', 'Ask companies to disclose how their AI works', 'Set AI safeguards for your schools and hospitals', 'Weigh in when data centers are planned nearby', 'Use your purchases and investments to demand accountability', 'Give young people a real seat in advocacy'],
    orgs='Groups working on this', src='Group descriptions are our own summaries.',
-   rm_h='Go deeper with the AI Roadmap', rm_p='The Center for Humane Technology’s 2026 report explains each principle, what lawmakers and researchers are already doing, and five first steps that are possible now. They include clear responsibility for AI products and safer designs that don’t pretend to be human. Others are control over your data and likeness, protection for whistleblowers, and calling your representatives about the AI issues in your own life.', rm_b='Read the AI Roadmap'),
+   rm_h='Go deeper with the AI Roadmap', rm_p='The Center for Humane Technology’s 2026 report explains each principle and offers five steps you can take now, including protecting your data and calling your representatives.', rm_b='Read the AI Roadmap'),
  'es': dict(q='“La IA es el gran tema de derechos civiles y derechos humanos de nuestra vida.”', qa='Chris Hyams, ex director ejecutivo de Indeed, y Meme Styles, fundadora y presidenta de Measure. Traducción nuestra.', kicker='Alcemos la voz juntos', credit='Basado en el trabajo de', h2='Lo que podemos hacer juntos',
    lede='Las decisiones personales importan, y las compartidas también. Pienses lo que pienses de la IA, puedes opinar sobre cómo se construye y se usa, y esa fuerza crece cuando las personas actúan juntas. Se puede trabajar a la vez en los daños de hoy y en los riesgos de mañana. Estas ideas se basan en el trabajo del <a href="https://www.humanetech.com/" target="_blank" rel="noopener">Center for Humane Technology</a>.',
    c1='Qué pedir', c1n='',
@@ -27,7 +27,7 @@ T = {
    c3='Ideas para comunidades de fe', c3n='',
    l3=['Únanse a grupos locales que piden límites para la IA', 'Pidan a las empresas que expliquen cómo funciona su IA', 'Pongan salvaguardas de IA en sus escuelas y hospitales', 'Opinen cuando se planee un centro de datos cerca', 'Usen sus compras e inversiones para exigir rendición de cuentas', 'Den a los jóvenes un lugar real en la incidencia'],
    orgs='Grupos que trabajan en esto', src='Las descripciones de los grupos son resúmenes nuestros.',
-   rm_h='Profundiza con el AI Roadmap', rm_p='El informe de 2026 del Center for Humane Technology explica cada principio, lo que legisladores e investigadores ya están haciendo y cinco primeros pasos posibles hoy. Entre ellos están la responsabilidad clara por los productos de IA y diseños más seguros que no se hacen pasar por humanos. Otros son el control sobre tus datos y tu imagen, la protección para quienes denuncian riesgos y llamar a tus representantes sobre los temas de IA que afectan tu vida. Está en inglés.', rm_b='Leer el AI Roadmap'),
+   rm_h='Profundiza con el AI Roadmap', rm_p='El informe de 2026 del Center for Humane Technology explica cada principio y ofrece cinco pasos que puedes dar ahora, como proteger tus datos y llamar a tus representantes. Está en inglés.', rm_b='Leer el AI Roadmap'),
 }
 ALT={'en':'Meme Styles and Chris Hyams','es':'Meme Styles y Chris Hyams'}
 K={'en':'What’s at stake','es':'Lo que está en juego'}
