@@ -80,8 +80,8 @@ ITEMS = {
    "Conecta los valores de la iglesia con cómo invierte y cómo vota como accionista en empresas de IA."],
   ["Report of the General Secretary", "Rev. Dr. Anne Burghardt, Lutheran World Federation", "June 2026", "report",
    "https://lutheranworld.org/sites/default/files/2026-06/Exhibit%2009%20Report%20of%20the%20General%20Secretary.pdf", 0,
-   "Paragraph 19 takes up AI: freedom, shared responsibility, creativity and power held by a few.",
-   "El párrafo 19 trata la IA: la libertad, la responsabilidad compartida, la creatividad y el poder en pocas manos."],
+   "Paragraph 19 covers AI, including freedom, shared responsibility, creativity and power held by a few.",
+   "El párrafo 19 trata la IA, incluidas la libertad, la responsabilidad compartida, la creatividad y el poder en pocas manos."],
  ],
  'lds': [
   ["Faith, Respect, and Moral Compass in an Age of Artificial Intelligence", "Elder Gerrit W. Gong, The Church of Jesus Christ of Latter-day Saints", "October 2025", "address",
@@ -126,8 +126,8 @@ ITEMS = {
  'interfaith': [
  ["Against Personhood for AI: Coalition Statement on the Nature and Purpose of Artificial Intelligence", "Faith Family Technology Network, with Catholic, evangelical, Muslim, Jewish and Buddhist signers", "December 2026", "joint",
    "https://stopaipersonhood.org/", 0,
-   "AI systems are made, not born, and should never be treated as legal or moral persons. People must stay accountable when AI causes harm.",
-   "Los sistemas de IA se fabrican, no nacen, y nunca deben tratarse como personas legales o morales. Las personas deben responder cuando la IA causa daño."],
+   "Says people make AI systems, and they should never be treated as legal or moral persons. People must stay accountable when AI causes harm.",
+   "Dice que las personas fabrican los sistemas de IA, y que nunca deben tratarse como personas legales o morales. Las personas deben responder cuando la IA causa daño."],
   ["AI Ethics: An Abrahamic Commitment to the Rome Call", "Jewish, Catholic and Muslim leaders", "January 2023", "joint",
    "https://www.romecall.org/wp-content/uploads/2023/01/AI-Joint-Declaration-5-Jan1-1.pdf", 0,
    "Human dignity, responsibility, protecting vulnerable people and what developers owe everyone else.",
