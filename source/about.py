@@ -8,7 +8,7 @@ ME = f'<a href="https://bobcarlton.me"{X}>bobcarlton.me</a>'
 T = {
 'en': dict(slot='Photo of Bob', k='About', h='Who’s behind this',
   big='Bob Carlton has spent his career helping people use new technology well. This site gathers what he shares in talks and workshops.',
-  body=['He started out building some of the first digital learning products, like early online courses, e-books and homework tools. In more than a thousand conversations with parents, he helped families make big decisions about college and career. He also launched one of the first AI tools for young people. More than 450,000 students, parents and counselors have used it.',
+  body=['He started out building some of the first digital learning products, like early online courses, e-books and homework tools. In more than a thousand conversations with parents and teenagers, he helped families make big decisions about college and career. He also launched one of the first AI tools for young people. More than 450,000 students, parents and counselors have used it.',
         'Since ChatGPT came out in November 2022, Bob has trained thousands of people to use AI well through workshops, hackathons and keynotes. He works with founders, small businesses, large companies, college counselors, youth ministers and people of faith. He also coaches founders, parents and people at turning points in their work and life.'],
   name='Bob Carlton', role='AI trainer and coach',
   facts=[('Lives in','Santa Fe, New Mexico, and Austin, Texas'),
@@ -21,7 +21,7 @@ T = {
         ('How facts are checked',f'Bob picks every resource and reviews every page. Facts and quotes are checked against their original sources. Faith group statements are labeled by type and dated. If you spot a mistake or a broken link, let Bob know through {ME}.')]),
 'es': dict(slot='Foto de Bob', k='Acerca de', h='Quién está detrás',
   big='Bob Carlton ha dedicado su carrera a ayudar a las personas a usar bien la nueva tecnología. Este sitio reúne lo que él comparte en charlas y talleres.',
-  body=['Empezó creando algunos de los primeros productos de aprendizaje digital, como los primeros cursos en línea, libros electrónicos y herramientas para tareas. En más de mil conversaciones con padres, ayudó a familias a tomar decisiones importantes sobre la universidad y la carrera. También lanzó una de las primeras herramientas de IA para jóvenes. Más de 450.000 estudiantes, padres y orientadores la han usado.',
+  body=['Empezó creando algunos de los primeros productos de aprendizaje digital, como los primeros cursos en línea, libros electrónicos y herramientas para tareas. En más de mil conversaciones con padres y adolescentes, ayudó a familias a tomar decisiones importantes sobre la universidad y la carrera. También lanzó una de las primeras herramientas de IA para jóvenes. Más de 450.000 estudiantes, padres y orientadores la han usado.',
         'Desde que salió ChatGPT en noviembre de 2022, Bob ha capacitado a miles de personas para usar bien la IA en talleres, hackatones y conferencias. Trabaja con emprendedores, pequeños negocios, grandes empresas, orientadores universitarios, ministros de jóvenes y personas de fe. También acompaña como coach a emprendedores, padres y personas que viven un momento de cambio en su trabajo o en su vida.'],
   name='Bob Carlton', role='Formador y coach en IA',
   facts=[('Vive en','Santa Fe, Nuevo México, y Austin, Texas'),
