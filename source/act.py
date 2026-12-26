@@ -41,7 +41,7 @@ def block(lang):
             f'    <div class="actgrid">{col(t["c1"],t["c1n"],t["l1"])}{col(t["c2"],t["c2n"],t["l2"])}{col(t["c3"],t["c3n"],t["l3"])}</div>\n'
             f'    <div class="roadmap"><div><h3>{t["rm_h"]}</h3><p>{t["rm_p"]}</p></div><a class="btn" href="{ROAD}" target="_blank" rel="noopener">{t["rm_b"]}</a></div>\n'
             f'    <h3 class="orgs-h">{t["orgs"]}</h3><div class="orgs">{orgs}</div>\n'
-            f'    <p class="src">{t["src"]}</p>\n  </div>\n</section>\n\n')
+            '  </div>\n</section>\n\n')
 CSS = """
 .act-quote{margin:4px 0 18px;padding:2px 0 2px 18px;border-left:3px solid var(--coral-fill)}
 .act-quote blockquote{margin:0;font:italic 400 clamp(22px,2.2vw,28px)/1.25 var(--serif);color:var(--ink)}
