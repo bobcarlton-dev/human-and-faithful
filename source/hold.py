@@ -1,0 +1,47 @@
+# "What we hold onto" convictions section. block(lang)
+T = {
+'en': dict(slot='Photo', k='What we hold onto', h='Seven convictions for a fast-moving time',
+  intro='However fast the news about AI changes, these help us stay steady. AI grows through choices people make about money, land and laws, so we can still shape it.',
+  items=[
+   ('People are to be known and loved','A chatbot can keep someone company. Knowing and loving them is still our work.'),
+   ('Prayer is ours to offer','AI can help us get ready to pray. The praying itself stays with us and God.'),
+   ('AI can be a real gift','It can read a page aloud for someone who can’t see well and help scientists search for new medicines. Use gifts like these with care.'),
+   ('People answer for what AI does','AI can sound caring and act on its own. The people who build and use it still answer for what it does.'),
+   ('Some struggle helps us grow','We build judgment by working through hard things, so some of that work should stay ours.'),
+   ('Confidences stay with people','When someone trusts us with their grief or a family worry, their story stays with us.'),
+   ('Every tool has a cost','Ask who carries it, including neighbors of data centers and workers who were never asked.'),
+  ],
+  trad='Christian, Jewish, Muslim, Buddhist and interfaith bodies have published 28 statements on AI, and they keep coming back to these themes. Researchers also ask whether AI treats people of faith fairly. Often it leaves faith out of its answers.',
+  b1='See what faith traditions say →', b2='See the research ↗'),
+'es': dict(slot='Foto', k='Lo que nos sostiene', h='Siete convicciones para un tiempo que corre',
+  intro='Por más rápido que cambien las noticias sobre la IA, estas nos ayudan a mantenernos firmes. La IA crece por decisiones que toman personas sobre dinero, tierra y leyes, así que todavía podemos darle forma.',
+  items=[
+   ('Las personas han de ser conocidas y amadas','Un chatbot puede acompañar a alguien. Conocerlo y amarlo sigue siendo tarea nuestra.'),
+   ('La oración nos corresponde a nosotros','La IA puede ayudarnos a prepararnos para orar. La oración misma queda entre nosotros y Dios.'),
+   ('La IA puede ser un verdadero regalo','Puede leer en voz alta para alguien que no ve bien y ayudar a los científicos a buscar nuevos medicamentos. Usemos estos regalos con cuidado.'),
+   ('Las personas responden por lo que hace la IA','La IA puede sonar cariñosa y actuar por su cuenta. Quienes la crean y la usan siguen respondiendo por lo que hace.'),
+   ('Parte del esfuerzo nos ayuda a crecer','El buen juicio se forma enfrentando cosas difíciles, así que parte de ese trabajo debe seguir siendo nuestro.'),
+   ('Las confidencias se quedan entre personas','Cuando alguien nos confía su duelo o una preocupación familiar, su historia se queda con nosotros.'),
+   ('Toda herramienta tiene un costo','Preguntemos quién lo paga, incluidos los vecinos de los centros de datos y los trabajadores a quienes nadie consultó.'),
+  ],
+  trad='Organismos cristianos, judíos, musulmanes, budistas e interreligiosos han publicado 28 declaraciones sobre la IA, y vuelven una y otra vez a estos temas. También hay investigadores que se preguntan si la IA trata con justicia a las personas de fe. A menudo deja la fe fuera de sus respuestas.',
+  b1='Ver qué dicen las tradiciones de fe →', b2='Ver la investigación ↗'),
+}
+
+def block(lang):
+    t = T[lang]
+    lis = '\n'.join(f'        <li><h3>{h}</h3><p>{p}</p></li>' for h, p in t['items'])
+    return f'''<section class="sec" aria-labelledby="hold-h">
+  <div class="wrap hold">
+    <figure class="ph" data-img="hold"><span class="slot">{t["slot"]}</span></figure>
+    <div>
+      <span class="kicker">{t["k"]}</span>
+      <h2 id="hold-h">{t["h"]}</h2>
+      <p class="intro">{t["intro"]}</p>
+      <ol class="convictions">
+{lis}
+      </ol>
+      <div class="hold-trad"><p>{t["trad"]}</p><div class="hold-btns"><a class="btn coral" href="#traditions">{t["b1"]}</a><a class="btn ghost" href="https://cefeai.org/" target="_blank" rel="noopener">{t["b2"]}</a></div></div>
+    </div>
+  </div>
+</section>'''

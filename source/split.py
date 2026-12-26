@@ -124,6 +124,9 @@ for lang, c in L.items():
     k, h, p = c['more']
     a, b = re.search(r'<section class="[^"]*" id="pray"', home).start(), None
     b = home.index('</section>', a) + len('</section>')
+    hh = home.find('aria-labelledby="hold-h"', b)
+    if hh != -1 and home[b:hh].count('<section') == 1:
+        b = home.index('</section>', hh) + len('</section>')
     home = home[:b] + '\n\n' + xsection(k, h, p, cards(skip='traditions'), 'mist') + home[b:]
     home = links(home, None)
     home = re.sub(r'(<nav class="menu"[^>]*>.*?)<a href="[^"]*take-a-step\.html#try">[^<]*</a>(.*?</nav>)', r'\1\2', home, count=1, flags=re.S)
