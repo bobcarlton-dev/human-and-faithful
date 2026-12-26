@@ -14,9 +14,10 @@ SIT = {
    'Text one person today just to ask how they’re doing.', [('latenight','The late-night conversation')]),
   ('parenting','Parents and grandparents',
    ['Kids meet AI in homework apps, games and their friends’ phones. You don’t have to know more about it than they do. They need an adult who stays curious and keeps the conversation going.',
-    'A screen can’t notice that a child is quiet at dinner, or tell the story of the day they were born. Those jobs belong to the people who love them.'],
+    'A screen can’t notice that a child is quiet at dinner, or tell the story of the day they were born. Those jobs belong to the people who love them.',
+    'Some apps are built to keep kids scrolling, and courts have started to say so. In March a jury in Santa Fe found that Meta harmed children’s <a href="https://www.npr.org/2026/03/24/g-s1-115019/new-mexico-meta-children-mental-health">mental health and safety</a>. Meta disagrees and plans to appeal. In August it agreed to pay up to $18 billion to settle a case brought by states, and to add limits such as a <a href="https://www.scientificamerican.com/article/meta-to-pay-18-billion-and-make-sweeping-app-changes-to-settle-social-media-harms-lawsuit/">two-hour daily default</a> for users under 18. In December, Google agreed to let <a href="https://www.edweek.org/technology/schools-win-google-lets-districts-disable-ai-without-losing-search/2026/12">schools turn off AI</a> in its search tool.'],
    'Many traditions give parents and grandparents the work of passing on faith and character. Jewish tradition tells parents to teach their children “when you sit at home and when you walk along the road” (Deuteronomy 6:7).',
-   ['What does your child or grandchild need from you that no app can give?','Do you know which AI tools they use, and what for?','What limits do you keep for yourself?'],
+   ['What does your child or grandchild need from you that no app can give?','Do you know which AI tools they use, and what for?','Have you asked their school which AI tools students use, and whether parents can turn them off?','What limits do you keep for yourself?'],
    'Ask a child to show you an AI tool they like. Let them be the teacher.', [('homework','The ten-minute essay')]),
   ('work','Work and purpose',
    ['AI is changing many kinds of work. For a lot of people that brings worry about money, and a quieter worry about whether their skills will still count.',
@@ -36,6 +37,13 @@ SIT = {
    'Jews and Christians share the commandment to honor your father and mother (Exodus 20:12). The Quran asks children to treat aging parents with kindness and humility (17:23).',
    ['Where could technology ease the load for you or the person you care for?','Where does your presence matter most?'],
    'Pick one tool that saves you time, and spend that time with the person you care for.', [('checkin','The daily check-in')]),
+  ('datacenter','When a data center comes to your town',
+   ['AI runs in data centers, huge buildings full of computers. They use a lot of electricity, and many use a lot of water. When one is planned near you, it can bring jobs and tax money. It can also bring noise, higher power bills and worries about water.',
+    'In 2026 more neighbors started asking hard questions. Local pushback blocked or delayed at least 120 projects in the first half of the year, says <a href="https://datacenterwatch.org/q1-2026">Data Center Watch</a>. In a <a href="https://www.pewresearch.org/short-reads/2026/09/22/americans-views-of-data-centers-have-turned-more-negative/">Pew Research Center survey</a> last summer, about half of Americans said data centers are mostly bad for the environment, energy bills and life nearby. Only 4% said they are mostly good. People were more split on jobs and taxes.',
+    'You have more say than you might think. In November, voters passed nearly all of the dozens of <a href="https://stateline.org/2026/11/04/voters-across-the-country-reject-data-centers">local ballot measures</a> to limit data centers. Most of them got on the ballot because neighbors gathered signatures.'],
+   'The Bible says the earth belongs to God (Psalm 24:1) and places people in the garden “to work it and take care of it” (Genesis 2:15). Many traditions teach that land and water are held in trust for our neighbors and for those who come after us.',
+   ['Who in your town would gain from a data center, and who would pay the cost?','Where does your town’s water come from?','Who makes the decision, and when is the next public meeting?'],
+   'Find your city or county’s next planning meeting. Go with a neighbor, or read the notes together afterward.', []),
   ]),
 'es': dict(k='Vida diaria', h='La IA en la vida diaria', p='Lecturas breves para los momentos en que la IA aparece en tu propia vida. Cada una termina con preguntas y algo para probar.',
   faith='Desde las tradiciones de fe', ask='Preguntas para pensar', tryit='Prueba esto', dl='¿Qué harías tú?',
@@ -48,9 +56,10 @@ SIT = {
    'Mándale hoy un mensaje a alguien solo para preguntarle cómo está.', [('latenight','La conversación de medianoche')]),
   ('parenting','Padres y abuelos',
    ['Los niños se encuentran con la IA en aplicaciones de tareas, en juegos y en los teléfonos de sus amigos. No necesitas saber más que ellos. Necesitan un adulto que siga con curiosidad y mantenga viva la conversación.',
-    'Una pantalla no puede notar que un niño está callado en la cena, ni contarle la historia del día en que nació. Eso les toca a las personas que lo quieren.'],
+    'Una pantalla no puede notar que un niño está callado en la cena, ni contarle la historia del día en que nació. Eso les toca a las personas que lo quieren.',
+    'Algunas aplicaciones están hechas para que los niños sigan deslizando la pantalla, y los tribunales empiezan a decirlo. En marzo, un jurado en Santa Fe concluyó que Meta dañó la <a href="https://www.npr.org/2026/03/24/g-s1-115019/new-mexico-meta-children-mental-health">salud mental y la seguridad</a> de los niños. Meta no está de acuerdo y planea apelar. En agosto aceptó pagar hasta 18.000 millones de dólares para cerrar una demanda de varios estados, y añadir límites como un <a href="https://www.scientificamerican.com/article/meta-to-pay-18-billion-and-make-sweeping-app-changes-to-settle-social-media-harms-lawsuit/">máximo diario de dos horas</a> por defecto para menores de 18 años. En diciembre, Google aceptó que las <a href="https://www.edweek.org/technology/schools-win-google-lets-districts-disable-ai-without-losing-search/2026/12">escuelas puedan apagar la IA</a> en su buscador.'],
    'Muchas tradiciones dan a padres y abuelos la tarea de transmitir la fe y el carácter. La tradición judía pide a los padres que enseñen a sus hijos «estando en tu casa, y andando por el camino» (Deuteronomio 6:7).',
-   ['¿Qué necesita de ti tu hijo o tu nieto que ninguna aplicación le puede dar?','¿Sabes qué herramientas de IA usa y para qué?','¿Qué límites te pones a ti mismo?'],
+   ['¿Qué necesita de ti tu hijo o tu nieto que ninguna aplicación le puede dar?','¿Sabes qué herramientas de IA usa y para qué?','¿Le has preguntado a su escuela qué herramientas de IA usan los alumnos, y si los padres pueden apagarlas?','¿Qué límites te pones a ti mismo?'],
    'Pídele a un niño que te muestre una herramienta de IA que le guste. Deja que él sea el maestro.', [('homework','El ensayo de diez minutos')]),
   ('work','El trabajo y el propósito',
    ['La IA está cambiando muchos tipos de trabajo. Para mucha gente eso trae preocupación por el dinero, y otra más callada sobre si sus habilidades seguirán contando.',
@@ -70,6 +79,13 @@ SIT = {
    'Judíos y cristianos comparten el mandamiento de honrar a tu padre y a tu madre (Éxodo 20:12). El Corán pide a los hijos tratar a sus padres ancianos con bondad y humildad (17:23).',
    ['¿Dónde podría la tecnología aliviar la carga para ti o para la persona que cuidas?','¿Dónde importa más tu presencia?'],
    'Elige una herramienta que te ahorre tiempo, y dedica ese tiempo a la persona que cuidas.', [('checkin','La llamada de cada mañana')]),
+  ('datacenter','Cuando llega un centro de datos a tu pueblo',
+   ['La IA funciona en centros de datos, edificios enormes llenos de computadoras. Usan mucha electricidad, y muchos usan mucha agua. Cuando se planea uno cerca de ti, puede traer empleos y dinero de impuestos. También puede traer ruido, facturas de luz más altas y preocupación por el agua.',
+    'En 2026 más vecinos empezaron a hacer preguntas difíciles. La oposición local frenó o retrasó al menos 120 proyectos en la primera mitad del año, según <a href="https://datacenterwatch.org/q1-2026">Data Center Watch</a>. En una <a href="https://www.pewresearch.org/short-reads/2026/09/22/americans-views-of-data-centers-have-turned-more-negative/">encuesta del Pew Research Center</a> del verano pasado, cerca de la mitad de los estadounidenses dijo que los centros de datos son sobre todo malos para el medio ambiente, las facturas de energía y la vida cerca de ellos. Solo el 4% dijo que son sobre todo buenos. Las opiniones estaban más divididas sobre los empleos y los impuestos.',
+    'Tienes más voz de lo que crees. En noviembre, los votantes aprobaron casi todas las decenas de <a href="https://stateline.org/2026/11/04/voters-across-the-country-reject-data-centers">medidas locales</a> para limitar los centros de datos. La mayoría llegó a la boleta porque los vecinos reunieron firmas.'],
+   'La Biblia dice que la tierra es de Dios (Salmo 24:1) y pone a las personas en el jardín «para que lo cultivaran y lo cuidaran» (Génesis 2:15). Muchas tradiciones enseñan que la tierra y el agua se reciben en confianza, para los vecinos y para quienes vendrán después.',
+   ['¿Quién ganaría con un centro de datos en tu pueblo, y quién pagaría el costo?','¿De dónde viene el agua de tu pueblo?','¿Quién toma la decisión, y cuándo es la próxima reunión pública?'],
+   'Busca la próxima reunión de planificación de tu ciudad o condado. Ve con un vecino, o lean juntos las notas después.', []),
   ]),
 }
 
@@ -196,7 +212,7 @@ def block(lang):
         dlinks = ' '.join(f'<a href="{pre}what-would-you-do.html#d-{d}">{t} →</a>' for d, t in dls)
         cards += (f'<article class="life" id="l-{sid}"><h3>{h}</h3><div class="lmain">' + ''.join(f'<p>{x}</p>' for x in read) +
                   f'<p class="ltry"><span>{S["tryit"]}</span>{tr}</p>'
-                  f'<p class="ldl"><span>{S["dl"]}</span> {dlinks}</p></div><div class="lside">'
+                  + (f'<p class="ldl"><span>{S["dl"]}</span> {dlinks}</p>' if dls else '') + f'</div><div class="lside">'
                   f'<div class="lf"><h4>{S["faith"]}</h4><p>{faith}</p></div>'
                   f'<div class="lq"><h4>{S["ask"]}</h4>{ul(qs)}</div></div></article>')
     out.append(f'<section class="sec" id="everyday" aria-labelledby="ev-h">\n  <div class="wrap">\n'
