@@ -10,14 +10,15 @@
   const copy=async(text,out,ok)=>{try{await navigator.clipboard.writeText(text);out.textContent=ok||T.copied}catch(e){out.textContent=T.copyBlocked}};
 
   // Paths
+  const PICON={"new": "<path d=\"M9 18h6M10 21h4\"/><path d=\"M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3z\"/>", "worried": "<path d=\"M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z\"/>", "parents": "<circle cx=\"9\" cy=\"7\" r=\"3\"/><path d=\"M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6\"/><circle cx=\"17.5\" cy=\"9.5\" r=\"2.2\"/><path d=\"M16 14.3c2.6.4 4.5 2.8 4.5 5.7\"/>", "future": "<rect x=\"3\" y=\"7\" width=\"18\" height=\"13\" rx=\"2\"/><path d=\"M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18\"/>", "curious": "<path d=\"M3 20h18M6.5 16.5a5.5 5.5 0 0 1 11 0M12 4v4M5.3 8.3l1.6 1.6M18.7 8.3l-1.6 1.6\"/>", "optout": "<path d=\"M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z\"/>", "faith": "<path d=\"M3 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H3zM21 5h-6a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h7z\"/>", "leaders": "<circle cx=\"12\" cy=\"7\" r=\"2.6\"/><circle cx=\"5.5\" cy=\"10\" r=\"2\"/><circle cx=\"18.5\" cy=\"10\" r=\"2\"/><path d=\"M7.5 20a4.5 4.5 0 0 1 9 0M2 19a3.5 3.5 0 0 1 4.5-3.4M22 19a3.5 3.5 0 0 0-4.5-3.4\"/>"};
   const pt=$('ptabs'),pp=$('ppanel');
   if(pt){
-    pt.innerHTML=PATHS.map((p,i)=>`<button type="button" role="tab" id="pt-${p.id}" aria-selected="${i===0}" aria-controls="ppanel" data-i="${i}" title="${esc(p.who)}">${esc(p.label)}</button>`).join('');
-    const show=i=>{const p=PATHS[i];pt.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-selected',j===i));
+    pt.innerHTML=PATHS.map((p,i)=>`<button type="button" role="tab" class="pcard" id="pt-${p.id}" aria-selected="false" aria-controls="ppanel" data-i="${i}"><svg viewBox="0 0 24 24" aria-hidden="true">${PICON[p.id]||''}</svg><b>${esc(p.card||p.label)}</b><span>${esc(p.sub||p.who)}</span></button>`).join('');
+    const show=(i,scroll)=>{const p=PATHS[i];pp.hidden=false;pt.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-selected',j===i));
       pp.innerHTML=`<p class="pintro">${esc(p.intro)}</p>${p.next?`<p class="pnext"><a class="btn coral" href="${esc(p.next[1])}">${esc(p.next[0])} →</a></p>`:''}<ol>${p.steps.map(([t,d,h])=>`<li><a href="${esc(h)}"${h.startsWith('http')?' target="_blank" rel="noopener"':''}><b>${esc(t)}</b><span>${esc(d)}</span></a></li>`).join('')}</ol>`};
-    pt.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
+    pt.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;show(+b.dataset.i);if(innerWidth<760)pp.scrollIntoView({behavior:'smooth',block:'start'})});
     pt.addEventListener('keydown',e=>{if(!/Arrow(Left|Right)/.test(e.key))return;const bs=[...pt.querySelectorAll('button')],i=bs.indexOf(document.activeElement);if(i<0)return;const n=(i+(e.key==='ArrowRight'?1:-1)+bs.length)%bs.length;bs[n].focus();show(n)});
-    show(0);
+    pp.hidden=true;
   }
 
   // Should I use AI for this? One question at a time.
@@ -64,10 +65,12 @@
     const KEY2='hf-check',total=CHECK.reduce((n,g)=>n+g.items.length,0);
     let saved={};try{saved=JSON.parse(localStorage.getItem(KEY2)||'{}')}catch(e){}
     ck.innerHTML=CHECK.map((g,i)=>`<fieldset class="ckgroup"><legend>${esc(g.h)}</legend>${g.items.map(([t,d],j)=>`<label class="ckitem" for="ck-${i}-${j}"><input type="checkbox" id="ck-${i}-${j}" ${saved[`${i}-${j}`]?'checked':''}><span><b>${esc(t)}</b>${esc(d)}</span></label>`).join('')}</fieldset>`).join('');
+    const cl=$('cklead');if(cl&&typeof CHECK_LEAD!=='undefined'){cl.innerHTML=`<details class="cklead"><summary>${esc(CHECK_LEAD.h)}</summary><p>${esc(CHECK_LEAD.note)}</p><div class="ckleadgrid">${CHECK_LEAD.items.map(([t,d],j)=>`<label class="ckitem" for="ckL-${j}"><input type="checkbox" id="ckL-${j}" ${saved['L-'+j]?'checked':''}><span><b>${esc(t)}</b>${esc(d)}</span></label>`).join('')}</div></details>`;
+      cl.addEventListener('change',()=>{const o={};document.querySelectorAll('#ckgrid input:checked').forEach(c=>o[c.id.slice(3)]=1);cl.querySelectorAll('input:checked').forEach(c=>o['L-'+c.id.slice(4)]=1);try{localStorage.setItem(KEY2,JSON.stringify(o))}catch(e){}})}
     const prog=()=>{const n=ck.querySelectorAll('input:checked').length;$('ckprog').textContent=T.checkProgress(n,total);const m=$('ckmeter');if(m)m.style.width=(n/total*100)+'%'};
-    ck.addEventListener('change',()=>{const o={};ck.querySelectorAll('input:checked').forEach(c=>o[c.id.slice(3)]=1);try{localStorage.setItem(KEY2,JSON.stringify(o))}catch(e){}prog()});
-    $('ckcopy').addEventListener('click',()=>copy(T.checkTitle+'\n\n'+CHECK.map((g,i)=>g.h+'\n'+g.items.map(([t,d],j)=>`${$(`ck-${i}-${j}`).checked?'[x]':'[ ]'} ${t}: ${d}`).join('\n')).join('\n\n'),$('ckmsg'),T.checkCopied));
-    $('ckclear').addEventListener('click',()=>{ck.querySelectorAll('input').forEach(c=>c.checked=false);try{localStorage.removeItem(KEY2)}catch(e){}prog();$('ckmsg').textContent=''});
+    ck.addEventListener('change',()=>{const o={};ck.querySelectorAll('input:checked').forEach(c=>o[c.id.slice(3)]=1);if(cl)cl.querySelectorAll('input:checked').forEach(c=>o['L-'+c.id.slice(4)]=1);try{localStorage.setItem(KEY2,JSON.stringify(o))}catch(e){}prog()});
+    $('ckcopy').addEventListener('click',()=>copy(T.checkTitle+'\n\n'+CHECK.map((g,i)=>g.h+'\n'+g.items.map(([t,d],j)=>`${$(`ck-${i}-${j}`).checked?'[x]':'[ ]'} ${t}: ${d}`).join('\n')).join('\n\n')+(typeof CHECK_LEAD!=='undefined'?'\n\n'+CHECK_LEAD.h+'\n'+CHECK_LEAD.items.map(([t,d],j)=>`${$('ckL-'+j)&&$('ckL-'+j).checked?'[x]':'[ ]'} ${t}: ${d}`).join('\n'):''),$('ckmsg'),T.checkCopied));
+    $('ckclear').addEventListener('click',()=>{ck.querySelectorAll('input').forEach(c=>c.checked=false);if(cl)cl.querySelectorAll('input').forEach(c=>c.checked=false);try{localStorage.removeItem(KEY2)}catch(e){}prog();$('ckmsg').textContent=''});
     prog();
   }
 
