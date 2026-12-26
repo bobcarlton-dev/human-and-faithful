@@ -4,7 +4,7 @@ D='/home/claude/human-and-faithful/'
 BASE='https://humanandfaithful.ai/'
 PAIRS={'index':'es','checklist':'es-checklist','questions':'es-questions','traditions':'es-traditions','glossary':'es-glossary','library':'es-library','take-a-step':'es-take-a-step','everyday-life':'es-everyday-life','what-would-you-do':'es-what-would-you-do','practices':'es-practices','conversations':'es-conversations'}
 DESC={
- 'index':"Free guides, practices, prayers and trusted reading on living well with AI, drawing on the wisdom of faith traditions. For people of faith and the spiritually curious. Curated by Bob Carlton.",
+ 'index':"A place for anyone seeking wisdom, practical guidance and human connection as we navigate life in an age of AI. Free guides, practices and prayers from many faith traditions, curated by Bob Carlton.",
  'everyday-life':"Short reads on AI in everyday life, including friendship and loneliness, parenting, work and purpose, grief and caregiving, with questions and one thing to try.",
  'what-would-you-do':"Ten short stories about everyday choices with AI, such as a condolence note or a borrowed prayer, with questions for reflection and no single right answer.",
  'practices':"Ten simple practices for being human in an age of AI, like a walk without your phone or a handwritten note, each rooted in a faith tradition.",
@@ -15,7 +15,7 @@ DESC={
  'glossary':"A plain-language glossary of AI terms for people of faith, families and congregations.",
  'take-a-step':"Start here with three small steps for people of faith. Decide what AI is for, work out task by task when it belongs, talk it over with someone you trust, and try AI safely for yourself.",
  'library':"Trusted videos, books, websites, newsletters, podcasts and people on AI, faith and being human.",
- 'es':"Guías, prácticas, oraciones y lecturas de confianza, gratis, para vivir bien con la IA desde la sabiduría de las tradiciones de fe. Para personas de fe y para quienes buscan. Curada por Bob Carlton.",
+ 'es':"Un lugar para cualquiera que busque sabiduría, orientación práctica y conexión humana mientras aprendemos a vivir en la era de la IA. Guías, prácticas y oraciones gratuitas de muchas tradiciones de fe, seleccionadas por Bob Carlton.",
  'es-everyday-life':"Lecturas breves sobre la IA en la vida diaria, como la amistad y la soledad, la crianza, el trabajo, el duelo y el cuidado de otros, con preguntas y algo para probar.",
  'es-what-would-you-do':"Diez historias breves sobre decisiones cotidianas con la IA, como una nota de pésame o una oración prestada, con preguntas y sin una sola respuesta correcta.",
  'es-practices':"Diez prácticas sencillas para ser humanos en la era de la IA, como caminar sin el teléfono o escribir una nota a mano, cada una con raíces en una tradición de fe.",
