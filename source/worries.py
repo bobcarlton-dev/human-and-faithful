@@ -12,7 +12,7 @@ T = {
    ('Privacy and fairness','Who sees my information, and is AI judging me fairly?','when-you-didnt-choose.html'),
    ('Fakes and scams','Can I trust what I see and hear?','questions.html'),
    ('Land, water and power','What does AI cost my town?','everyday-life.html#l-datacenter'),
-   ('Faith','Should AI have a say in my faith?','#pray'),
+   ('Faith','Should AI have a say in my faith?','everyday-life.html#l-faith'),
   ], go='Start here'),
 'es': dict(k='Lo que preocupa a la gente', h='Preocupaciones comunes, y por dónde empezar',
   p=f'No estás solo en tus preocupaciones. Cuando el <a href="{PEW}">Pew Research Center</a> (en inglés) pidió a los estadounidenses que explicaran sus preocupaciones sobre la IA, la que más mencionaron fue que la IA debilite nuestras habilidades y nuestros lazos con los demás. Elige la que más se parezca a la tuya.',
@@ -24,7 +24,7 @@ T = {
    ('Privacidad y justicia','¿Quién ve mi información, y me juzga la IA con justicia?','es-when-you-didnt-choose.html'),
    ('Falsificaciones y estafas','¿Puedo confiar en lo que veo y oigo?','es-questions.html'),
    ('Tierra, agua y energía','¿Cuánto le cuesta la IA a mi pueblo?','es-everyday-life.html#l-datacenter'),
-   ('La fe','¿Debería la IA opinar sobre mi fe?','#pray'),
+   ('La fe','¿Debería la IA opinar sobre mi fe?','es-everyday-life.html#l-faith'),
   ], go='Empieza aquí'),
 }
 
