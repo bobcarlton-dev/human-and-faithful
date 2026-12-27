@@ -747,9 +747,14 @@ var R={
    "Faith leaders, scholars and technologists from many religious traditions talk about AI, human dignity, spiritual life and responsibility. Start with “Religious Voices and Responsible AI Curriculum: Sharing Muslim Perspectives.”"
   ],
   [
-   "On Being with Krista Tippett",
-   "https://onbeing.org/programs/sherry-turkle-alive-enough-reflecting-on-our-technology/",
-   "Conversations about meaning, wisdom and relationships that make room for deeper questions about being human. Start with Sherry Turkle on “Alive Enough? Reflecting on Our Technology.”"
+   "Technically Human",
+   "https://dmdonig.podbean.com/e/the-work-of-thinking-in-the-age-of-ai-what-should-we-still-learn-to-do-for-ourselves/",
+   "Deb Donig, who teaches tech ethics at Cal Poly, asks guests what it means to be human in an age of technology. Start with “The Work of Thinking: In the Age of AI, What Should We Still Learn to Do for Ourselves?” with Karen Brennan of Harvard’s education school."
+  ],
+  [
+   "The Gray Area",
+   "https://podcasts.apple.com/us/podcast/the-gray-area-with-sean-illing/id1081584611",
+   "Sean Illing of Vox talks with thinkers about big questions in culture, technology and how to live. Start with “An AI God Test,” his December 2026 conversation with Robert Wright, author of The God Test."
   ],
   [
    "Parenting in the Screen Age",
@@ -770,33 +775,6 @@ var R={
    "Tech Policy Press",
    "https://www.techpolicy.press/researchers-map-the-human-rights-risks-of-large-language-models/",
    "Justin Hendrix talks with researchers, advocates and policymakers about technology, democracy, equality and human rights around the world. Start with “Researchers Map the Human Rights Risks of Large Language Models.”"
-  ]
- ],
- "People": [
-  [
-   "Mariann Edgar Budde",
-   "https://pcusa.org/news-storytelling/news/2026/9/8/human-courage-hour",
-   "The Episcopal Bishop of Washington on courage and staying present when the future is unclear."
-  ],
-  [
-   "Joy Buolamwini",
-   "https://www.unmasking.ai/",
-   "The author of Unmasking AI shows how bias can get built into AI and why we should ask who gets left out."
-  ],
-  [
-   "Jonny Baker and David Cotterill",
-   "https://jonny-baker.com/2025/12/fringe-dweller-coming-soon.html",
-   "Fringe Dweller offers Bible reflections and spiritual practices based on Jesus meeting people at the edges."
-  ],
-  [
-   "Mackenzie Roberts",
-   "https://www.mvskokemedia.com/muskogee-residents-learn-how-to-fight-data-centers/",
-   "A Mvskoke organizer whose work asks who gets a say when data centers come to town, and who pays the costs."
-  ],
-  [
-   "Pope Leo XIV",
-   "https://www.vaticannews.va/en/pope/news/2026-05/pope-leo-xiv-encyclical-magnifica-humanitas-ai.html",
-   "A short introduction to Magnifica Humanitas, his 2026 letter on human dignity, justice and AI."
   ]
  ]
 };

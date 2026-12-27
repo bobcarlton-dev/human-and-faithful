@@ -748,9 +748,14 @@ var R={
    "Líderes de fe, académicos y tecnólogos de muchas tradiciones religiosas conversan sobre la IA, la dignidad humana, la vida espiritual y la responsabilidad. Empieza con “Religious Voices and Responsible AI Curriculum: Sharing Muslim Perspectives” (en inglés)."
   ],
   [
-   "On Being with Krista Tippett",
-   "https://onbeing.org/programs/sherry-turkle-alive-enough-reflecting-on-our-technology/",
-   "Conversaciones sobre el sentido, la sabiduría y las relaciones que dejan espacio para preguntas profundas sobre lo que significa ser humanos. Empieza con Sherry Turkle en “Alive Enough? Reflecting on Our Technology” (en inglés)."
+   "Technically Human",
+   "https://dmdonig.podbean.com/e/the-work-of-thinking-in-the-age-of-ai-what-should-we-still-learn-to-do-for-ourselves/",
+   "Deb Donig, profesora de ética de la tecnología en Cal Poly, pregunta a sus invitados qué significa ser humano en una era de tecnología. Empieza con “The Work of Thinking: In the Age of AI, What Should We Still Learn to Do for Ourselves?” (El trabajo de pensar: en la era de la IA, ¿qué debemos seguir aprendiendo a hacer por nosotros mismos?), con Karen Brennan, de la escuela de educación de Harvard. En inglés."
+  ],
+  [
+   "The Gray Area",
+   "https://podcasts.apple.com/us/podcast/the-gray-area-with-sean-illing/id1081584611",
+   "Sean Illing, de Vox, conversa con pensadores sobre grandes preguntas de la cultura, la tecnología y cómo vivir. Empieza con “An AI God Test” (Una prueba de Dios para la IA), su conversación de diciembre de 2026 con Robert Wright, autor de The God Test. En inglés."
   ],
   [
    "Parenting in the Screen Age",
@@ -771,33 +776,6 @@ var R={
    "Tech Policy Press",
    "https://www.techpolicy.press/researchers-map-the-human-rights-risks-of-large-language-models/",
    "Justin Hendrix conversa con investigadores, defensores y responsables de políticas públicas sobre la tecnología, la democracia, la igualdad y los derechos humanos en el mundo. Empieza con “Researchers Map the Human Rights Risks of Large Language Models” (en inglés)."
-  ]
- ],
- "Personas": [
-  [
-   "Mariann Edgar Budde",
-   "https://pcusa.org/news-storytelling/news/2026/9/8/human-courage-hour",
-   "La obispa episcopal de Washington habla sobre la valentía y la presencia fiel cuando el futuro no está claro."
-  ],
-  [
-   "Joy Buolamwini",
-   "https://www.unmasking.ai/",
-   "La autora de Unmasking AI muestra cómo el sesgo puede quedar dentro de la IA y por qué debemos preguntar a quién se deja fuera."
-  ],
-  [
-   "Jonny Baker y David Cotterill",
-   "https://jonny-baker.com/2025/12/fringe-dweller-coming-soon.html",
-   "Fringe Dweller ofrece reflexiones bíblicas y prácticas espirituales basadas en los encuentros de Jesús con personas en los márgenes."
-  ],
-  [
-   "Mackenzie Roberts",
-   "https://www.mvskokemedia.com/muskogee-residents-learn-how-to-fight-data-centers/",
-   "Activista mvskoke cuyo trabajo pregunta quién tiene voz cuando llega un centro de datos al pueblo, y quién paga los costos."
-  ],
-  [
-   "Papa León XIV",
-   "https://www.vaticannews.va/en/pope/news/2026-05/pope-leo-xiv-encyclical-magnifica-humanitas-ai.html",
-   "Una breve introducción a Magnifica Humanitas, su carta de 2026 sobre la dignidad humana, la justicia y la IA."
   ]
  ]
 };
