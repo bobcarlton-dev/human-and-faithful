@@ -398,6 +398,10 @@ var G=[
  [
   "Wisdom",
   "Knowing what is good and how to live it out, which is more than knowing facts. AI can hold a great deal of information. Faith traditions teach that wisdom grows through practice and prayer, alongside other people."
+ ],
+ [
+  "World model",
+  "An AI system that learns how the physical world works, such as how objects move and take up space, so it can predict what happens next. Chatbots learn mostly from text. World models learn from images, video and 3D scenes. Researchers hope they will help robots and other machines act in the real world. Fei-Fei Li’s company, World Labs, builds them."
  ]
 ];
 var R={

@@ -268,6 +268,10 @@ var G=[
   "Una IA que resuelve un problema por pasos antes de responder, a menudo más lenta y cuidadosa."
  ],
  [
+  "Modelo del mundo (world model)",
+  "Un sistema de IA que aprende cómo funciona el mundo físico, por ejemplo cómo se mueven los objetos y cuánto espacio ocupan, para predecir lo que pasará después. Los chatbots aprenden sobre todo de texto. Los modelos del mundo aprenden de imágenes, video y escenas en 3D. Los investigadores esperan que ayuden a los robots y otras máquinas a actuar en el mundo real. La empresa de Fei-Fei Li, World Labs, los construye."
+ ],
+ [
   "Moderación de contenido",
   "Cómo deciden las plataformas qué se queda publicado y qué se quita. Usa IA y revisores humanos, muchos de ellos trabajadores mal pagados que ven material perturbador todo el día (ver Trabajo fantasma)."
  ],
