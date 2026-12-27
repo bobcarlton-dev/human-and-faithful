@@ -90,6 +90,7 @@
   az.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;letter=b.dataset.l;az.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));gfilter()});
   const gall=$('gall');let allOpen=false;
   gall.addEventListener('click',()=>{allOpen=!allOpen;gl.querySelectorAll('details').forEach(d=>d.open=allOpen);gall.textContent=allOpen?T.closeAll:T.openAll});
+  const hq=location.hash.match(/^#q=(.+)$/);if(hq){const term=decodeURIComponent(hq[1]);gq.value=term;gfilter();const i=G.findIndex(g=>g[0]===term);if(i>=0){const d=gl.children[i];d.open=true;setTimeout(()=>d.scrollIntoView({block:'center'}),80)}}
   gfilter();
 
   }
@@ -186,3 +187,40 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-print]');i
 (function(){var w=document.getElementById('aaudio');if(!w)return;var a=w.querySelector('audio');
 fetch(a.getAttribute('src'),{method:'HEAD'}).then(function(r){if(r.ok)w.hidden=false}).catch(function(){});
 a.addEventListener('contextmenu',function(e){e.preventDefault()});})();
+
+
+/* Glossary words in context: first use per section gets a tap-to-define link */
+(function(){
+  if(typeof G==='undefined'||!G.length)return;
+  const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+  const es=document.documentElement.lang==='es';
+  const W=es?[['Chatbot','chatbots?'],['Deepfake','deepfakes?'],['Servilismo','servilismo'],['Centro de datos','centros? de datos'],['Clonación de voz','clonación de voz|clonan voces'],['Algoritmo','algoritmos?'],['Alucinación','alucinaci(?:ón|ones)'],['IA generativa','IA generativa'],['Modelo de lenguaje','modelos? de lenguaje'],['Datos de entrenamiento','datos de entrenamiento'],['Grief bot (bot de duelo)','bots? de duelo'],['Patrones oscuros','patrones oscuros'],['Corredor de datos','corredores? de datos'],['Desinformación','desinformación'],['Vigilancia','vigilancia'],['Decisión automatizada','decisi(?:ón|ones) automatizadas?'],['Relación parasocial','parasociales?'],['Empatía simulada','empatía simulada'],['Economía de la atención','economía de la atención'],['Ayuno digital','ayuno digital'],['Aprendizaje automático','aprendizaje automático'],['Dependencia emocional','dependencia emocional'],['Compañero','compañeros? de IA']]
+          :[['Chatbot','chatbots?'],['Deepfake','deepfakes?'],['Sycophancy','sycophan(?:cy|tic)'],['Data center','data centers?'],['Voice cloning','voice[- ]cloning|cloned voices?'],['Algorithm','algorithms?'],['Hallucination','hallucinations?'],['Generative AI','generative AI'],['Language model','language models?'],['Training data','training data'],['Grief bot','grief ?bots?'],['Dark patterns','dark patterns?'],['Data broker','data brokers?'],['Misinformation','misinformation'],['Surveillance','surveillance'],['Automated decision','automated decisions?'],['Parasocial relationship','parasocial'],['Simulated empathy','simulated empathy'],['Attention economy','attention economy'],['Digital sabbath','digital sabbath'],['Machine learning','machine learning'],['AI slop','AI slop'],['Emotional dependence','emotional dependence'],['Companion','AI companions?']];
+  const D=new Map(G.map(g=>[g[0],g[1]]));
+  const terms=W.filter(w=>D.has(w[0])).map(([t,r])=>({t,re:new RegExp('(^|[^\\p{L}])('+r+')(?![\\p{L}])','iu')}));
+  if(!terms.length)return;
+  const page=es?'es-glossary.html':'glossary.html';
+  const scopes=document.querySelectorAll('.life, .nc, .dil, details');
+  scopes.forEach(sc=>{if(sc.closest('#glist')||(sc.tagName==='DETAILS'&&sc.closest('.life')))return;
+    const used=new Set();
+    const walker=document.createTreeWalker(sc,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('a,button,h1,h2,h3,h4,summary,.gterm,.ldl,.lq b')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+    const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+    nodes.forEach(node=>{
+      for(const w of terms){if(used.has(w.t))continue;const m=node.nodeValue.match(w.re);if(!m)continue;
+        used.add(w.t);const start=m.index+m[1].length,end=start+m[2].length;
+        const after=node.splitText(start);after.splitText(end-start);
+        const b=document.createElement('button');b.type='button';b.className='gterm';b.dataset.t=w.t;b.setAttribute('aria-expanded','false');b.textContent=after.nodeValue;
+        after.replaceWith(b);node=b.nextSibling;if(!node||node.nodeType!==3)break;}
+    });
+  });
+  let pop=null,cur=null;
+  const close=()=>{if(pop){pop.remove();pop=null}if(cur){cur.setAttribute('aria-expanded','false');cur=null}};
+  document.addEventListener('click',e=>{const b=e.target.closest('.gterm');if(!b){if(!e.target.closest('.gpop'))close();return}
+    e.preventDefault();if(cur===b){close();return}close();cur=b;b.setAttribute('aria-expanded','true');
+    pop=document.createElement('div');pop.className='gpop';pop.setAttribute('role','dialog');
+    pop.innerHTML=`<b>${esc(b.dataset.t)}</b><p>${esc(D.get(b.dataset.t))}</p><a href="${page}#q=${encodeURIComponent(b.dataset.t)}">${es?'Ver el glosario':'See the glossary'} →</a>`;
+    document.body.appendChild(pop);const r=b.getBoundingClientRect(),w=Math.min(340,innerWidth-24);pop.style.width=w+'px';
+    pop.style.left=Math.max(12,Math.min(r.left+scrollX,scrollX+innerWidth-w-12))+'px';pop.style.top=(r.bottom+scrollY+8)+'px';});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+  addEventListener('resize',close);
+})();
