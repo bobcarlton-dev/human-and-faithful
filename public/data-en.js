@@ -447,77 +447,77 @@ var R={
   [
    "Global Flourishing Study",
    "https://globalflourishingstudy.com/",
-   "A five-year study of more than 200,000 people in 22 countries on what helps lives go well, led by Baylor, Harvard, Gallup and the Center for Open Science. Its data is open to all."
+   "A five-year study of more than 200,000 people in 22 countries on what helps lives go well. Its researchers at Baylor and Harvard now use it to ask how AI affects flourishing."
   ],
   [
    "Buddhism & AI Initiative",
    "https://buddhismai.substack.com/",
-   "Buddhist teachers, technologists and researchers working on how Buddhist wisdom can shape AI, with courses planned for sanghas."
+   "Buddhist teachers, technologists and researchers who want Buddhist wisdom to help guide AI. They bring Buddhist voices to AI builders and policymakers and help communities adjust as AI arrives."
   ],
   [
    "Sinai and Synapses",
    "https://sinaiandsynapses.org/",
-   "A Jewish organization that brings religion and science into conversation. It produces the Belief in the Future podcast."
+   "A Jewish organization that brings religion and science into conversation. Its rabbis and scientists write about AI, including whether a machine can be a person, and it produces the Belief in the Future podcast."
   ],
   [
    "Faith Family Technology Network",
    "https://www.faithfamilytech.org/",
-   "Faith leaders, researchers and tech experts working on how technology can serve families, children and the common good."
+   "Faith leaders, researchers and tech experts working on how technology can serve families and the common good. Their weekly talks and policy work focus on AI companions and moral limits for AI."
   ],
   [
    "Pew Research Center",
    "https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/",
-   "Trusted, nonpartisan surveys on how Americans use AI and how they feel about it."
+   "A trusted, nonpartisan research group that surveys how Americans use AI and how they feel about it. This summary pulls together what its 2026 surveys found."
   ],
   [
    "Center for Humane Technology",
    "https://www.humanetech.com/",
-   "A nonprofit that explains how technology shapes our lives and pushes for tools that serve people well."
+   "A nonprofit that explains how technology shapes our lives and pushes for tools that serve people well. Much of its work now focuses on the risks of AI, and it produces the Your Undivided Attention podcast."
   ],
   [
    "Elon University, Imagining the Digital Future Center",
    "https://imaginingthedigitalfuture.org/reports-and-publications/the-rise-of-ai-companions/",
-   "A report called The Rise of AI Companions. It looks at why adults turn to AI for friendship and support."
+   "A university research center that studies how digital life is changing us. Its report The Rise of AI Companions looks at why adults turn to AI for friendship and support."
   ],
   [
    "Common Sense Media",
    "https://about.commonsensemedia.org/research/reports/talk-trust-and-trade-offs-how-and-why-teens-use-ai-companions",
-   "Research for parents and grandparents on how teens use AI companions."
+   "A nonprofit that helps parents and teachers make sense of kids’ media. This report looks at how and why teens use AI companions and what parents and grandparents can do."
   ],
   [
    "The Rithm Project: Sparks Toolkit",
    "https://www.therithmproject.org/sparks-toolkit",
-   "Activities that help young people and the adults in their lives talk about AI and friendship."
+   "A nonprofit focused on young people and human connection in an age of AI. Its free Sparks Toolkit has activities that help youth and adults talk about AI and friendship."
   ],
   [
    "The TAG Movement",
    "https://www.thetagmovement.org/",
-   "A campaign led by Jonathan Haidt, author of The Anxious Generation, to keep phones, social media and AI from crowding out a healthy childhood. It has guides for parents, schools and lawmakers. Some researchers question how much phones cause teens’ mental health problems."
+   "A campaign led by Jonathan Haidt to keep phones, social media and AI from crowding out a healthy childhood. It offers guides for parents, schools and lawmakers, though some researchers question how much phones harm teens."
   ],
   [
    "CEFE-AI: Consortium for Evaluating Faith and Ethics in AI",
    "https://cefeai.org/",
-   "Universities led by BYU, including Baylor, Notre Dame, Pepperdine, Yeshiva, Jawaharlal Nehru University in India and Aristotle University in Greece. Its AllFaith Benchmark tests whether AI leaves faith out of everyday advice and whether it favors some faiths over others."
+   "Universities led by BYU, including Baylor, Notre Dame, Yeshiva and schools in India and Greece. Its AllFaith Benchmark tests whether AI leaves faith out of everyday advice or favors some faiths over others."
   ],
   [
    "Indigenous Protocol and Artificial Intelligence",
    "https://www.indigenous-ai.net/position-paper/",
-   "Indigenous voices on AI, knowledge, land and responsibility. Especially relevant in New Mexico."
+   "Indigenous scholars, artists and technologists who asked how AI could reflect Indigenous values. Their position paper looks at AI, knowledge, land and responsibility, and it is especially relevant in New Mexico."
   ],
   [
    "Youth AI Safety Institute (Common Sense Media)",
    "https://institute.commonsensemedia.org/",
-   "A new, independent effort to study how AI affects children, set safety standards and test AI products that kids use."
+   "A new, independent institute started by Common Sense Media to study how AI affects children. It plans to set safety standards and test the AI products that kids use."
   ],
   [
    "AI and Youth Safety Research Initiative (Berkman Klein Center, Harvard)",
    "https://cyber.harvard.edu/story/2026-07/announcing-new-research-initiative-focused-ai-and-youth-safety",
-   "Harvard researchers studying how AI affects young people’s learning, development, decisions and wellbeing, and building better ways to test AI for kids’ safety. Announced July 2026."
+   "Harvard researchers studying how AI affects young people’s learning, growth, choices and wellbeing. Announced in July 2026, they are also building better ways to test AI for kids’ safety."
   ],
   [
    "Reconnect Movement",
    "https://reconnectmovement.org/",
-   "A student-started network of phone-free clubs in schools and communities, where young people meet to hang out, make friends and connect in person."
+   "A student-started network of phone-free clubs in schools and communities. As screens and chatbots compete for young people’s time, these clubs give them a place to make friends and connect in person."
   ]
  ],
  "Statements from faith groups": [

@@ -448,77 +448,77 @@ var R={
   [
    "Global Flourishing Study",
    "https://globalflourishingstudy.com/",
-   "Un estudio de cinco años con más de 200.000 personas en 22 países sobre lo que ayuda a que la vida vaya bien, dirigido por Baylor, Harvard, Gallup y el Center for Open Science. Sus datos son públicos (en inglés)."
+   "Un estudio de cinco años con más de 200,000 personas en 22 países sobre lo que ayuda a vivir bien. Sus investigadores de Baylor y Harvard ahora lo usan para preguntar cómo la IA afecta el florecimiento humano."
   ],
   [
    "Buddhism & AI Initiative",
    "https://buddhismai.substack.com/",
-   "Maestros budistas, tecnólogos e investigadores que trabajan para que la sabiduría budista ayude a dar forma a la IA, con cursos previstos para las sanghas."
+   "Maestros budistas, tecnólogos e investigadores que quieren que la sabiduría budista ayude a guiar la IA. Llevan voces budistas a quienes crean la IA y a quienes hacen las leyes, y ayudan a las comunidades a adaptarse a la IA."
   ],
   [
    "Sinai and Synapses",
    "https://sinaiandsynapses.org/",
-   "Una organización judía que pone en diálogo la religión y la ciencia. Produce el pódcast Belief in the Future."
+   "Una organización judía que pone en diálogo la religión y la ciencia. Sus rabinos y científicos escriben sobre la IA, incluso sobre si una máquina puede ser persona, y produce el pódcast Belief in the Future."
   ],
   [
    "Faith Family Technology Network",
    "https://www.faithfamilytech.org/",
-   "Líderes de fe, investigadores y expertos en tecnología que trabajan para que la tecnología sirva a las familias, los niños y el bien común."
+   "Líderes de fe, investigadores y expertos en tecnología que trabajan para que la tecnología sirva a las familias y al bien común. Sus charlas semanales y su trabajo en políticas públicas se enfocan en los compañeros de IA y en los límites morales de la IA."
   ],
   [
    "Pew Research Center",
    "https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/",
-   "Encuestas confiables e independientes sobre cómo usan la IA los estadounidenses y qué piensan de ella."
+   "Un centro de investigación confiable y sin partido que estudia cómo usan la IA los estadounidenses y qué sienten sobre ella. Este resumen reúne lo que encontraron sus encuestas de 2026. En inglés."
   ],
   [
    "Center for Humane Technology",
    "https://www.humanetech.com/",
-   "Una organización sin fines de lucro que explica cómo la tecnología influye en nuestra vida y promueve herramientas que sirvan bien a las personas."
+   "Una organización sin fines de lucro que explica cómo la tecnología moldea nuestra vida y pide herramientas que sirvan bien a las personas. Gran parte de su trabajo hoy se enfoca en los riesgos de la IA, y produce el pódcast Your Undivided Attention."
   ],
   [
    "Elon University, Imagining the Digital Future Center",
    "https://imaginingthedigitalfuture.org/reports-and-publications/the-rise-of-ai-companions/",
-   "Un informe llamado The Rise of AI Companions. Analiza por qué los adultos buscan amistad y apoyo en la IA."
+   "Un centro de investigación universitario que estudia cómo nos cambia la vida digital. Su informe The Rise of AI Companions explica por qué los adultos buscan en la IA amistad y apoyo. En inglés."
   ],
   [
    "Common Sense Media",
    "https://about.commonsensemedia.org/research/reports/talk-trust-and-trade-offs-how-and-why-teens-use-ai-companions",
-   "Investigación para padres y abuelos sobre cómo usan los adolescentes los compañeros de IA."
+   "Una organización sin fines de lucro que ayuda a padres y maestros a entender los medios que usan los niños. Este informe muestra cómo y por qué los adolescentes usan compañeros de IA y qué pueden hacer padres y abuelos. En inglés."
   ],
   [
    "The Rithm Project: Sparks Toolkit",
    "https://www.therithmproject.org/sparks-toolkit",
-   "Actividades que ayudan a los jóvenes y a los adultos que los acompañan a conversar sobre la IA y la amistad."
+   "Una organización sin fines de lucro enfocada en los jóvenes y la conexión humana en la era de la IA. Su Sparks Toolkit gratuito tiene actividades para que jóvenes y adultos hablen sobre la IA y la amistad. En inglés."
   ],
   [
    "The TAG Movement",
    "https://www.thetagmovement.org/",
-   "Una campaña dirigida por Jonathan Haidt, autor de The Anxious Generation, para que los teléfonos, las redes sociales y la IA no desplacen una infancia sana. Ofrece guías para familias, escuelas y legisladores. Algunos investigadores cuestionan hasta qué punto los teléfonos causan los problemas de salud mental de los adolescentes (en inglés)."
+   "Una campaña dirigida por Jonathan Haidt para que los teléfonos, las redes sociales y la IA no desplacen una infancia sana. Ofrece guías para padres, escuelas y legisladores, aunque algunos investigadores cuestionan cuánto dañan los teléfonos a los adolescentes."
   ],
   [
    "CEFE-AI: Consortium for Evaluating Faith and Ethics in AI",
    "https://cefeai.org/",
-   "Universidades encabezadas por BYU, entre ellas Baylor, Notre Dame, Pepperdine, Yeshiva, la Universidad Jawaharlal Nehru de la India y la Universidad Aristóteles de Grecia. Su AllFaith Benchmark evalúa si la IA deja la fe fuera de los consejos cotidianos y si favorece a unas religiones sobre otras (en inglés)."
+   "Universidades dirigidas por BYU, entre ellas Baylor, Notre Dame, Yeshiva y escuelas de la India y Grecia. Su AllFaith Benchmark prueba si la IA deja fuera la fe en los consejos diarios o favorece a unas religiones sobre otras."
   ],
   [
    "Indigenous Protocol and Artificial Intelligence",
    "https://www.indigenous-ai.net/position-paper/",
-   "Voces indígenas sobre la IA, el conocimiento, la tierra y la responsabilidad. Especialmente relevante en Nuevo México."
+   "Académicos, artistas y tecnólogos indígenas que se preguntaron cómo la IA podría reflejar los valores indígenas. Su documento de posición trata sobre la IA, el conocimiento, la tierra y la responsabilidad, y es muy relevante en Nuevo México. En inglés."
   ],
   [
    "Youth AI Safety Institute (Common Sense Media)",
    "https://institute.commonsensemedia.org/",
-   "Un esfuerzo nuevo e independiente para estudiar cómo afecta la IA a niños y niñas, fijar normas de seguridad y evaluar los productos de IA que usan (en inglés)."
+   "Un instituto nuevo e independiente creado por Common Sense Media para estudiar cómo la IA afecta a los niños. Planea fijar normas de seguridad y probar los productos de IA que usan los niños. En inglés."
   ],
   [
    "AI and Youth Safety Research Initiative (Berkman Klein Center, Harvard)",
    "https://cyber.harvard.edu/story/2026-07/announcing-new-research-initiative-focused-ai-and-youth-safety",
-   "Investigadores de Harvard que estudian cómo afecta la IA al aprendizaje, el desarrollo, las decisiones y el bienestar de los jóvenes, y que crean mejores formas de evaluar la seguridad de la IA para niños. Anunciada en julio de 2026 (en inglés)."
+   "Investigadores de Harvard que estudian cómo la IA afecta el aprendizaje, el crecimiento, las decisiones y el bienestar de los jóvenes. Anunciada en julio de 2026, la iniciativa también crea mejores formas de probar la IA para proteger a los niños. En inglés."
   ],
   [
    "Reconnect Movement",
    "https://reconnectmovement.org/",
-   "Una red de clubes sin teléfonos, iniciada por estudiantes, en escuelas y comunidades, donde los jóvenes se reúnen para pasar el rato, hacer amistades y conectarse en persona (en inglés)."
+   "Una red de clubes sin teléfonos, creada por estudiantes, en escuelas y comunidades. Mientras las pantallas y los chatbots compiten por el tiempo de los jóvenes, estos clubes les dan un lugar para hacer amigos y convivir en persona."
   ]
  ],
  "Declaraciones de grupos de fe": [
