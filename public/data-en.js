@@ -180,10 +180,6 @@ var G=[
   "Someone who expects AI to lead to disaster, sometimes even the end of humanity. This site tries to take real risks seriously without giving in to fear."
  ],
  [
-  "Echo chamber",
-  "A space where you mostly hear views like your own. Feeds and chatbots that learn what you like can make it stronger, so it helps to seek out people who see things differently."
- ],
- [
   "Ecotone",
   "Where two ecosystems meet. Bishop Lanette Plambeck uses it to describe where we stand with AI: a place where new life can grow and harm can spread."
  ],
@@ -224,10 +220,6 @@ var G=[
   "The hidden human labor behind AI, often low-paid workers around the world who label data and screen harmful content."
  ],
  [
-  "Global South",
-  "A broad term for countries in Africa, Latin America, Asia and the Pacific, many of them lower income. AI is often built elsewhere and then sold to these countries."
- ],
- [
   "Grief bot",
   "An AI built from someone’s messages and recordings to imitate a person who has died."
  ],
@@ -254,6 +246,10 @@ var G=[
  [
   "Image of God (imago Dei)",
   "The Jewish and Christian belief that every person is made in God’s image. It is a main reason these traditions say AI, however capable, is not a person. Islam teaches a related idea, that God has honored the children of Adam."
+ ],
+ [
+  "Interpretability",
+  "Research that tries to see inside an AI model and learn why it gives the answers it does. Large models are still hard to read, so researchers often compare them to a black box."
  ],
  [
   "Intimate image abuse",
@@ -290,6 +286,10 @@ var G=[
  [
   "Opt out",
   "A setting that stops a company from using your chats or data, for example to train its AI."
+ ],
+ [
+  "Pacing problem",
+  "The gap between how fast technology changes and how slowly laws, schools and communities can respond. With AI, new tools often arrive before anyone has agreed on rules for them."
  ],
  [
   "Parasocial relationship",

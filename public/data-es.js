@@ -72,10 +72,6 @@ var G=[
   "Un sistema cuyo funcionamiento interno no puedes ver. Ni siquiera quienes construyen los grandes modelos de IA pueden explicar del todo por qué uno da cierta respuesta."
  ],
  [
-  "Cámara de eco",
-  "Un espacio donde casi solo escuchas opiniones como la tuya. Los feeds y chatbots que aprenden lo que te gusta pueden reforzarla, así que ayuda buscar a personas que ven las cosas de otra manera."
- ],
- [
   "Catastrofista (doomer)",
   "Alguien que espera que la IA lleve al desastre, incluso al fin de la humanidad. Este sitio intenta tomar en serio los riesgos reales sin dejarse llevar por el miedo."
  ],
@@ -228,6 +224,10 @@ var G=[
   "Software que aprende patrones de enormes cantidades de datos y luego los usa para predecir, clasificar, escribir o decidir."
  ],
  [
+  "Interpretabilidad",
+  "Investigación que intenta ver dentro de un modelo de IA y entender por qué da las respuestas que da. Los modelos grandes todavía son difíciles de leer, por eso los investigadores suelen compararlos con una caja negra."
+ ],
+ [
   "Inyección de instrucciones",
   "Instrucciones ocultas en una página web o un correo que engañan a un agente de IA para que haga algo que nunca pediste."
  ],
@@ -308,6 +308,10 @@ var G=[
   "Tu derecho a controlar qué se recoge sobre ti, quién lo ve y cómo se usa."
  ],
  [
+  "Problema del ritmo (pacing problem)",
+  "La distancia entre lo rápido que cambia la tecnología y lo lento que pueden responder las leyes, las escuelas y las comunidades. Con la IA, las herramientas nuevas suelen llegar antes de que alguien haya acordado reglas para ellas."
+ ],
+ [
   "Prueba de referencia (benchmark)",
   "Una prueba estándar para comparar sistemas de IA. Una prueba nueva revisa cómo responden los modelos de IA a preguntas sobre la fe."
  ],
@@ -366,10 +370,6 @@ var G=[
  [
   "Superinteligencia",
   "Una posible IA futura mucho más inteligente que las personas en casi todo."
- ],
- [
-  "Sur Global",
-  "Un término amplio para países de África, América Latina, Asia y el Pacífico, muchos de ingresos bajos. La IA suele crearse en otros lugares y luego venderse a estos países."
  ],
  [
   "Términos de servicio",
