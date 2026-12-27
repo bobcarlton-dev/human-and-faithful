@@ -230,6 +230,10 @@ CONV = {
   ]),
 }
 
+SL = ['attention', 'presence', 'rest', 'silence', 'making', 'memory', 'service', 'wonder', 'gratitude', 'welcome']
+LPR = {'friendship':9,'parenting':5,'work':4,'grief':5,'caregiving':6,'faith':3,'scams':6,'datacenter':7}
+LPRL = {'en':'A practice for this','es':'Una práctica para esto'}
+
 def ul(xs): return '<ul>' + ''.join(f'<li>{x}</li>' for x in xs) + '</ul>'
 
 def block(lang):
@@ -242,6 +246,7 @@ def block(lang):
         dlinks = ' '.join(f'<a href="{pre}what-would-you-do.html#d-{d}">{t} →</a>' for d, t in dls)
         cards += (f'<article class="life" id="l-{sid}"><h3>{h}</h3><div class="lmain">' + ''.join(f'<p>{x}</p>' for x in read) +
                   f'<p class="ltry"><span>{S["tryit"]}</span>{tr}</p>'
+                  + (f'<p class="lpr"><span>{LPRL[lang]}</span> <a href="{pre}practices.html#p-{SL[LPR[sid]]}">{P["items"][LPR[sid]][0]} →</a></p>' if sid in LPR else '')
                   + (f'<p class="ldl"><span>{S["dl"]}</span> {dlinks}</p>' if dls else '') + f'</div><div class="lside">'
                   f'<div class="lf"><h4>{S["faith"]}</h4><p>{faith}</p></div>'
                   f'<div class="lq"><h4>{S["ask"]}</h4>{ul(qs)}</div></div></article>')
@@ -255,7 +260,7 @@ def block(lang):
                f'    <div class="sec-head"><div><span class="kicker">{D["k"]}</span><h2 id="dl-h">{D["h"]}</h2></div><p>{D["p"]}</p></div>\n'
                f'    <div class="dils">{cards}</div>\n  </div>\n</section>')
     # practices
-    cards = ''.join(f'<li><span class="n">{n:02d}</span><h3>{h}</h3><p>{do}</p><p class="roots"><span>{P["roots"]}</span> {r}</p></li>'
+    cards = ''.join(f'<li id="p-{SL[n-1]}"><span class="n">{n:02d}</span><h3>{h}</h3><p>{do}</p><p class="roots"><span>{P["roots"]}</span> {r}</p></li>'
                     for n, (h, do, r) in enumerate(P['items'], 1))
     out.append(f'<section class="sec" id="practices" aria-labelledby="pr-h">\n  <div class="wrap">\n'
                f'    <div class="sec-head"><div><span class="kicker">{P["k"]}</span><h2 id="pr-h">{P["h"]}</h2></div><p>{P["p"]}</p></div>\n'

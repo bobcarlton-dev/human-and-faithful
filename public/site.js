@@ -64,7 +64,7 @@
   if(ck&&typeof CHECK!=='undefined'){
     const KEY2='hf-check',total=CHECK.reduce((n,g)=>n+g.items.length,0);
     let saved={};try{saved=JSON.parse(localStorage.getItem(KEY2)||'{}')}catch(e){}
-    ck.innerHTML=CHECK.map((g,i)=>`<fieldset class="ckgroup"><legend>${esc(g.h)}</legend>${g.items.map(([t,d],j)=>`<label class="ckitem" for="ck-${i}-${j}"><input type="checkbox" id="ck-${i}-${j}" ${saved[`${i}-${j}`]?'checked':''}><span><b>${esc(t)}</b>${esc(d)}</span></label>`).join('')}</fieldset>`).join('');
+    ck.innerHTML=CHECK.map((g,i)=>`<fieldset class="ckgroup"><legend>${esc(g.h)}</legend>${g.items.map(([t,d],j)=>`<label class="ckitem" for="ck-${i}-${j}"><input type="checkbox" id="ck-${i}-${j}" ${saved[`${i}-${j}`]?'checked':''}><span><b>${esc(t)}</b>${esc(d)}</span></label>`).join('')}${g.pr?`<p class="ckpr">${document.documentElement.lang==='es'?'Una práctica que ayuda:':'A practice that helps:'} ${g.pr.map(([t,h])=>`<a href="${esc(h)}">${esc(t)} →</a>`).join(' · ')}</p>`:''}</fieldset>`).join('');
     const cl=$('cklead');if(cl&&typeof CHECK_LEAD!=='undefined'){cl.innerHTML=`<details class="cklead"><summary>${esc(CHECK_LEAD.h)}</summary><p>${esc(CHECK_LEAD.note)}</p><div class="ckleadgrid">${CHECK_LEAD.items.map(([t,d],j)=>`<label class="ckitem" for="ckL-${j}"><input type="checkbox" id="ckL-${j}" ${saved['L-'+j]?'checked':''}><span><b>${esc(t)}</b>${esc(d)}</span></label>`).join('')}</div></details>`;
       cl.addEventListener('change',()=>{const o={};document.querySelectorAll('#ckgrid input:checked').forEach(c=>o[c.id.slice(3)]=1);cl.querySelectorAll('input:checked').forEach(c=>o['L-'+c.id.slice(4)]=1);try{localStorage.setItem(KEY2,JSON.stringify(o))}catch(e){}})}
     const prog=()=>{const n=ck.querySelectorAll('input:checked').length;$('ckprog').textContent=T.checkProgress(n,total);const m=$('ckmeter');if(m)m.style.width=(n/total*100)+'%'};
@@ -224,3 +224,8 @@ a.addEventListener('contextmenu',function(e){e.preventDefault()});})();
   document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
   addEventListener('resize',close);
 })();
+
+/* Practice of the week: one practice per week, in order */
+(function(){const box=document.querySelector('#weekly .wkbox');if(!box)return;const ws=box.querySelectorAll('.wk');if(!ws.length)return;
+const wk=Math.floor((Date.now()-Date.UTC(2026,0,5))/(7*864e5));const i=((wk%ws.length)+ws.length)%ws.length;
+ws.forEach((w,j)=>w.hidden=j!==i);const a=box.querySelector('.wk-all');if(a)a.href=a.getAttribute('href').split('#')[0]+'#p-'+['attention','presence','rest','silence','making','memory','service','wonder','gratitude','welcome'][i];})();

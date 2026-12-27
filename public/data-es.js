@@ -426,16 +426,506 @@ var HELP={verdict:{stop:"Que esto lo haga una persona",self:"Hazlo tú mismo",ca
   check:"Asegúrate de que una persona lea y revise el resultado antes de que llegue a alguien.",
   ok:"Adelante, y revisa su trabajo. Luego dedica el tiempo que ahorres a alguien que te necesite."};
 var PATHS=[
-{"id":"new","next":["Aprende lo básico, pruebes o no una herramienta","es-glossary.html"],"label":"Nuevo en la IA","who":"Con curiosidad, con cautela o ambas","intro":"No necesitas saber de tecnología. Aprende algunas palabras, mira un video corto y prueba un ejercicio seguro.","steps":[["Aprende lo básico","Empieza con chatbot, instrucción y alucinación en el glosario.","es-glossary.html"],["Mira How AI Works en 14 minutos","Una introducción breve y clara (en inglés).","https://www.youtube.com/watch?v=aBUniZHgCnE"],["Prueba la IA con seguridad","Cuatro ejercicios sencillos con instrucciones para copiar. Cada uno funciona también sin IA.","es-take-a-step.html#try"],["Toma un curso gratuito en línea","Elements of AI, de la Universidad de Helsinki, es gratuito, abierto a todos y no requiere matemáticas ni programación. Está en español.","https://www.elementsofai.com/es/"],["Prueba lecciones cortas","Las lecciones gratuitas de LearnFree sobre la IA explican qué puede hacer, en qué falla y sus riesgos y oportunidades (en inglés).","https://www.learnfree.org/explore/ai-skills-and-learning"],["Conoce qué son los agentes","Descarga la guía sencilla sobre la IA que actúa por ti.","#guides"]],"card":"Quiero entender la IA","sub":"Qué es la IA y dónde ya aparece."},
-{"id":"worried","next":["Encuentra formas prácticas de acompañar","es-questions.html"],"label":"Me preocupa alguien","who":"Un ser querido que depende de la IA","intro":"Cuando alguien que amas pasa horas con un compañero de IA, quizá busca a alguien que no ha estado ahí. Acompañarlo suele ayudar más que discutir con él.","steps":[["Lee las preguntas frecuentes","Incluido qué hacer cuando alguien busca compañía en la IA.","es-questions.html"],["Entiende a los compañeros de IA","Por qué los adultos buscan conexión en la IA, de Elon University (en inglés).","https://imaginingthedigitalfuture.org/reports-and-publications/the-rise-of-ai-companions/"],["Escucha Echo Chambers of One","Un episodio de Your Undivided Attention sobre los compañeros de IA (en inglés).","https://www.humanetech.com/podcast/echo-chambers-of-one-companion-ai-and-the-future-of-human-connection"],["Lee Connection Error","Julia Freeland Fisher sobre la compañía de la IA y la amistad (en inglés).","https://juliafreelandfisher.substack.com/"],["Recuerda lo que un compañero de IA no puede hacer","Un compañero de IA puede imitar la amistad, pero no puede amar. Tu presencia ofrece lo que ningún producto puede dar.","es-questions.html"],["Hazte presente","Escríbele, llámala, visítala o invítala a algo esta semana. Que sea algo sencillo y fácil de aceptar. Ora por ella por su nombre.","#pray"]],"card":"Me preocupa alguien que quiero","sub":"La soledad y los compañeros de IA."},
-{"id":"parents","next":["Empieza una conversación en casa esta semana","es-take-a-step.html#talk"],"label":"Padres y abuelos","who":"Criar niños rodeados de IA","intro":"Muchos niños ya usan la IA para tareas, juegos y conversar. Cerca de 4 de cada 10 padres de adolescentes dicen que nunca han hablado con su hijo sobre eso. Estos pasos te ayudan a conocer lo que usan y a empezar esa conversación.","src":["Pew Research Center (en inglés)","https://www.pewresearch.org/internet/2026/02/24/what-parents-say-about-their-teens-ai-use/"],"steps":[["Aprende las palabras clave","Busca compañero, chatbot y servilismo en el glosario.","es-glossary.html"],["Mira cómo usan los adolescentes los compañeros de IA","Investigación de Common Sense Media (en inglés).","https://about.commonsensemedia.org/research/reports/talk-trust-and-trade-offs-how-and-why-teens-use-ai-companions"],["Consejos prácticos de seguridad","A Parent’s Guide to Digital Safety, del Family Online Safety Institute (en inglés).","https://fosi.org/a-parents-guide-to-digital-safety/"],["Conversen entre generaciones","Actividades del Sparks Toolkit de The Rithm Project (en inglés).","https://www.therithmproject.org/sparks-toolkit"],["Mira lo que encontró Gallup sobre las redes sociales","El uso moderado va de la mano con más bienestar en muchas personas, pero entre los jóvenes el uso intenso se asocia con una peor valoración de la vida en EE. UU. y otros 15 países (en inglés).","https://news.gallup.com/poll/715433/social-media-wellbeing-complicated.aspx"],["Oren juntos","Usen la oración para conversaciones sobre la IA en la mesa familiar.","#pray"]],"card":"Estoy criando niños","sub":"Ayudar a los jóvenes a crecer con cuidado y confianza."},
-{"id":"future","next":["Conversa con alguien de confianza","es-take-a-step.html#talk"],"label":"Me preocupa mi futuro","who":"El trabajo y el propósito","intro":"La IA está cambiando muchos tipos de trabajo. Estos pasos te ayudan a pensar con calma en tu trabajo y en tu valor.","steps":[["Lee sobre el trabajo y el propósito","Una lectura breve con preguntas y algo para probar.","es-everyday-life.html#l-work"],["Mira qué trabajos están cambiando","Respuestas sencillas sobre dónde la IA cambia el trabajo y qué sigue necesitando personas.","es-questions.html"],["Conversa sobre una decisión real","Una historia breve sobre la IA en el trabajo, con preguntas para conversar.","es-what-would-you-do.html#d-review"],["Prueba una práctica para ser humanos","Hábitos pequeños que te recuerdan que tu valor no es lo que produces.","es-practices.html"],["Ora por esto","Oraciones de muchas tradiciones para vivir con la tecnología.","#pray"]],"card":"Me preocupa mi futuro","sub":"Tu trabajo y tu sentido de propósito."},
-{"id":"curious","next":["Explora la IA en la vida diaria","es-everyday-life.html"],"label":"Explorar qué significa ser humanos","who":"Para los curiosos y los que no están seguros","intro":"No necesitas pertenecer a una congregación ni estar seguro de lo que crees para explorar estas preguntas. Si te importan las personas de tu vida y el mundo que heredarán nuestros hijos, este lugar también es para ti.","steps":[["Empieza por lo que valoras","Un ejercicio breve sobre para qué quieres la IA y qué quieres seguir haciendo tú.","es-take-a-step.html"],["Pregúntate: “¿Qué harías tú?”","Diez historias breves sobre decisiones reales, sin una sola respuesta correcta.","es-what-would-you-do.html"],["Prueba una práctica para ser humanos","Formas de prestar atención, descansar y conectar que no piden ninguna creencia en particular.","es-practices.html"],["Lee sobre las grandes preguntas de la vida","Algunos libros y pódcasts elegidos sobre el sentido, la pertenencia y lo que significa ser humanos.","es-library.html#pick-bigger"],["Conversa con alguien","Un amigo, un vecino o cualquier persona de confianza. No necesitas un pastor para esto.","es-take-a-step.html#talk"]],"card":"Exploro las grandes preguntas de la vida","sub":"Qué significa ser humanos, creas lo que creas."},
-{"id":"optout","next":["Haz espacio para una vida sin IA","es-questions.html"],"label":"Elegir no usar la IA","who":"Mantener la IA a distancia","intro":"Decir que no a la IA es una decisión real, y puedes tomarla con la conciencia tranquila. La IA puede llegar a tu vida de todos modos por medio de tu banco, tu médico o tu teléfono, así que conviene saber dónde aparece y cómo mantener tu decisión.","steps":[["Lee “¿Y si nunca pienso usar la IA?”","Respuestas sencillas en las preguntas frecuentes.","es-questions.html"],["Descubre dónde ya aparece la IA","Empieza con “Darse de baja (opt-out)” y “Términos de servicio” en el glosario.","es-glossary.html"],["Conoce tu derecho a decir que no","Las personas deberían poder rechazar la IA y aun así estudiar, trabajar, rendir culto y recibir cuidados. Mira la página 3 de la guía Speak up together (en inglés).","files/Speak-Up-Together-guide.pdf"],["Prueba un sábado digital","Aparta un día a la semana sin pantallas. El glosario explica la idea.","es-glossary.html"],["Alcemos la voz juntos","Pide a tu escuela, tu empleo y tu comunidad de fe una alternativa humana.","#act"]],"card":"Quiero poner límites","sub":"Proteger tu atención y tu decisión de decir que no."},
-{"id":"faith","next":["Conversa con alguien de confianza","es-take-a-step.html#talk"],"label":"Vivir mi fe cada día","who":"Para personas de fe en la vida diaria","intro":"No tienes que dirigir nada para que esto te importe. Estos pasos te ayudan a llevar lo que crees a la forma en que usas la IA, o a decidir no usarla.","steps":[["Mira la IA en la vida diaria","Lecturas breves sobre la amistad, el trabajo, la crianza, el duelo y el cuidado de otros, con preguntas para cada una.","es-everyday-life.html"],["Prueba una práctica para ser humanos","Las tradiciones de fe ofrecen hábitos sencillos, como caminar sin el teléfono o escribir una nota a mano.","es-practices.html"],["Mira qué dicen las tradiciones de fe","Orientaciones sobre la IA de grupos católicos, protestantes, judíos, musulmanes, budistas e interreligiosos, lado a lado.","es-traditions.html"],["Ora por esto","Oraciones de muchas tradiciones para vivir con la tecnología.","#pray"],["Repasa la lista","Dieciocho hábitos cotidianos. Elige uno para empezar esta semana.","es-checklist.html"]],"card":"Quiero vivir mi fe cada día","sub":"Llevar lo que crees a la forma en que usas la IA."},
-{"id":"leaders","next":["Planea una conversación con tu comunidad","#guides"],"label":"Guiar una comunidad","who":"Para clérigos, personal, juntas y voluntarios","intro":"Es muy probable que algunos de tus miembros ya usen la IA. Estos pasos te ayudan a abrir la conversación y a acordar límites sensatos.","steps":[["Mira qué dicen las tradiciones de fe","Orientaciones sobre la IA de grupos católicos, protestantes, judíos, musulmanes, budistas e interreligiosos, lado a lado.","es-traditions.html"],["Repasa la lista","Dieciocho hábitos de ética, justicia, acceso y privacidad. Háganla con su equipo o su junta.","es-checklist.html"],["Usa la herramienta de cuatro preguntas con tu equipo","Conversen sobre tareas reales que su oficina encarga a la IA.","es-take-a-step.html#helper-wrap"],["Dirige un grupo pequeño","Descarga la guía de san Beda o la de The AI Doc.","#guides"],["Alcen la voz juntos","Qué pedir, formas de alzar la voz e ideas para su comunidad.","#act"],["Sigue aprendiendo entre tradiciones","AI and Faith comparte artículos, un pódcast, eventos y un boletín mensual de muchas tradiciones de fe (en inglés).","https://aiandfaith.org/"]],"card":"Guío una comunidad","sub":"Para clérigos, personal, juntas y voluntarios."}
+ {
+  "id": "new",
+  "next": [
+   "Aprende lo básico, pruebes o no una herramienta",
+   "es-glossary.html"
+  ],
+  "label": "Nuevo en la IA",
+  "who": "Con curiosidad, con cautela o ambas",
+  "intro": "No necesitas saber de tecnología. Aprende algunas palabras, mira un video corto y prueba un ejercicio seguro.",
+  "steps": [
+   [
+    "Aprende lo básico",
+    "Empieza con chatbot, instrucción y alucinación en el glosario.",
+    "es-glossary.html"
+   ],
+   [
+    "Mira How AI Works en 14 minutos",
+    "Una introducción breve y clara (en inglés).",
+    "https://www.youtube.com/watch?v=aBUniZHgCnE"
+   ],
+   [
+    "Prueba la IA con seguridad",
+    "Cuatro ejercicios sencillos con instrucciones para copiar. Cada uno funciona también sin IA.",
+    "es-take-a-step.html#try"
+   ],
+   [
+    "Toma un curso gratuito en línea",
+    "Elements of AI, de la Universidad de Helsinki, es gratuito, abierto a todos y no requiere matemáticas ni programación. Está en español.",
+    "https://www.elementsofai.com/es/"
+   ],
+   [
+    "Prueba lecciones cortas",
+    "Las lecciones gratuitas de LearnFree sobre la IA explican qué puede hacer, en qué falla y sus riesgos y oportunidades (en inglés).",
+    "https://www.learnfree.org/explore/ai-skills-and-learning"
+   ],
+   [
+    "Conoce qué son los agentes",
+    "Descarga la guía sencilla sobre la IA que actúa por ti.",
+    "#guides"
+   ],
+   [
+    "Prueba una práctica: Atención",
+    "Sal a caminar sin el teléfono. Fíjate en lo que sueles pasar por alto.",
+    "es-practices.html#p-attention"
+   ]
+  ],
+  "card": "Quiero entender la IA",
+  "sub": "Qué es la IA y dónde ya aparece."
+ },
+ {
+  "id": "worried",
+  "next": [
+   "Encuentra formas prácticas de acompañar",
+   "es-questions.html"
+  ],
+  "label": "Me preocupa alguien",
+  "who": "Un ser querido que depende de la IA",
+  "intro": "Cuando alguien que amas pasa horas con un compañero de IA, quizá busca a alguien que no ha estado ahí. Acompañarlo suele ayudar más que discutir con él.",
+  "steps": [
+   [
+    "Lee las preguntas frecuentes",
+    "Incluido qué hacer cuando alguien busca compañía en la IA.",
+    "es-questions.html"
+   ],
+   [
+    "Entiende a los compañeros de IA",
+    "Por qué los adultos buscan conexión en la IA, de Elon University (en inglés).",
+    "https://imaginingthedigitalfuture.org/reports-and-publications/the-rise-of-ai-companions/"
+   ],
+   [
+    "Escucha Echo Chambers of One",
+    "Un episodio de Your Undivided Attention sobre los compañeros de IA (en inglés).",
+    "https://www.humanetech.com/podcast/echo-chambers-of-one-companion-ai-and-the-future-of-human-connection"
+   ],
+   [
+    "Lee Connection Error",
+    "Julia Freeland Fisher sobre la compañía de la IA y la amistad (en inglés).",
+    "https://juliafreelandfisher.substack.com/"
+   ],
+   [
+    "Recuerda lo que un compañero de IA no puede hacer",
+    "Un compañero de IA puede imitar la amistad, pero no puede amar. Tu presencia ofrece lo que ningún producto puede dar.",
+    "es-questions.html"
+   ],
+   [
+    "Prueba una práctica: Presencia",
+    "Comparte una comida con alguien, con todas las pantallas fuera de la vista.",
+    "es-practices.html#p-presence"
+   ],
+   [
+    "Hazte presente",
+    "Escríbele, llámala, visítala o invítala a algo esta semana. Que sea algo sencillo y fácil de aceptar. Ora por ella por su nombre.",
+    "#pray"
+   ]
+  ],
+  "card": "Me preocupa alguien que quiero",
+  "sub": "La soledad y los compañeros de IA."
+ },
+ {
+  "id": "parents",
+  "next": [
+   "Empieza una conversación en casa esta semana",
+   "es-take-a-step.html#talk"
+  ],
+  "label": "Padres y abuelos",
+  "who": "Criar niños rodeados de IA",
+  "intro": "Muchos niños ya usan la IA para tareas, juegos y conversar. Cerca de 4 de cada 10 padres de adolescentes dicen que nunca han hablado con su hijo sobre eso. Estos pasos te ayudan a conocer lo que usan y a empezar esa conversación.",
+  "src": [
+   "Pew Research Center (en inglés)",
+   "https://www.pewresearch.org/internet/2026/02/24/what-parents-say-about-their-teens-ai-use/"
+  ],
+  "steps": [
+   [
+    "Aprende las palabras clave",
+    "Busca compañero, chatbot y servilismo en el glosario.",
+    "es-glossary.html"
+   ],
+   [
+    "Mira cómo usan los adolescentes los compañeros de IA",
+    "Investigación de Common Sense Media (en inglés).",
+    "https://about.commonsensemedia.org/research/reports/talk-trust-and-trade-offs-how-and-why-teens-use-ai-companions"
+   ],
+   [
+    "Consejos prácticos de seguridad",
+    "A Parent’s Guide to Digital Safety, del Family Online Safety Institute (en inglés).",
+    "https://fosi.org/a-parents-guide-to-digital-safety/"
+   ],
+   [
+    "Conversen entre generaciones",
+    "Actividades del Sparks Toolkit de The Rithm Project (en inglés).",
+    "https://www.therithmproject.org/sparks-toolkit"
+   ],
+   [
+    "Mira lo que encontró Gallup sobre las redes sociales",
+    "El uso moderado va de la mano con más bienestar en muchas personas, pero entre los jóvenes el uso intenso se asocia con una peor valoración de la vida en EE. UU. y otros 15 países (en inglés).",
+    "https://news.gallup.com/poll/715433/social-media-wellbeing-complicated.aspx"
+   ],
+   [
+    "Prueba una práctica: Memoria",
+    "Pídele a una persona mayor que te cuente una historia de su infancia.",
+    "es-practices.html#p-memory"
+   ],
+   [
+    "Oren juntos",
+    "Usen la oración para conversaciones sobre la IA en la mesa familiar.",
+    "#pray"
+   ]
+  ],
+  "card": "Estoy criando niños",
+  "sub": "Ayudar a los jóvenes a crecer con cuidado y confianza."
+ },
+ {
+  "id": "future",
+  "next": [
+   "Conversa con alguien de confianza",
+   "es-take-a-step.html#talk"
+  ],
+  "label": "Me preocupa mi futuro",
+  "who": "El trabajo y el propósito",
+  "intro": "La IA está cambiando muchos tipos de trabajo. Estos pasos te ayudan a pensar con calma en tu trabajo y en tu valor.",
+  "steps": [
+   [
+    "Lee sobre el trabajo y el propósito",
+    "Una lectura breve con preguntas y algo para probar.",
+    "es-everyday-life.html#l-work"
+   ],
+   [
+    "Mira qué trabajos están cambiando",
+    "Respuestas sencillas sobre dónde la IA cambia el trabajo y qué sigue necesitando personas.",
+    "es-questions.html"
+   ],
+   [
+    "Conversa sobre una decisión real",
+    "Una historia breve sobre la IA en el trabajo, con preguntas para conversar.",
+    "es-what-would-you-do.html#d-review"
+   ],
+   [
+    "Prueba una práctica para ser humanos",
+    "Hábitos pequeños que te recuerdan que tu valor no es lo que produces.",
+    "es-practices.html"
+   ],
+   [
+    "Ora por esto",
+    "Oraciones de muchas tradiciones para vivir con la tecnología.",
+    "#pray"
+   ]
+  ],
+  "card": "Me preocupa mi futuro",
+  "sub": "Tu trabajo y tu sentido de propósito."
+ },
+ {
+  "id": "curious",
+  "next": [
+   "Explora la IA en la vida diaria",
+   "es-everyday-life.html"
+  ],
+  "label": "Explorar qué significa ser humanos",
+  "who": "Para los curiosos y los que no están seguros",
+  "intro": "No necesitas pertenecer a una congregación ni estar seguro de lo que crees para explorar estas preguntas. Si te importan las personas de tu vida y el mundo que heredarán nuestros hijos, este lugar también es para ti.",
+  "steps": [
+   [
+    "Empieza por lo que valoras",
+    "Un ejercicio breve sobre para qué quieres la IA y qué quieres seguir haciendo tú.",
+    "es-take-a-step.html"
+   ],
+   [
+    "Pregúntate: “¿Qué harías tú?”",
+    "Diez historias breves sobre decisiones reales, sin una sola respuesta correcta.",
+    "es-what-would-you-do.html"
+   ],
+   [
+    "Prueba una práctica para ser humanos",
+    "Formas de prestar atención, descansar y conectar que no piden ninguna creencia en particular.",
+    "es-practices.html"
+   ],
+   [
+    "Lee sobre las grandes preguntas de la vida",
+    "Algunos libros y pódcasts elegidos sobre el sentido, la pertenencia y lo que significa ser humanos.",
+    "es-library.html#pick-bigger"
+   ],
+   [
+    "Conversa con alguien",
+    "Un amigo, un vecino o cualquier persona de confianza. No necesitas un pastor para esto.",
+    "es-take-a-step.html#talk"
+   ]
+  ],
+  "card": "Exploro las grandes preguntas de la vida",
+  "sub": "Qué significa ser humanos, creas lo que creas."
+ },
+ {
+  "id": "optout",
+  "next": [
+   "Haz espacio para una vida sin IA",
+   "es-questions.html"
+  ],
+  "label": "Elegir no usar la IA",
+  "who": "Mantener la IA a distancia",
+  "intro": "Decir que no a la IA es una decisión real, y puedes tomarla con la conciencia tranquila. La IA puede llegar a tu vida de todos modos por medio de tu banco, tu médico o tu teléfono, así que conviene saber dónde aparece y cómo mantener tu decisión.",
+  "steps": [
+   [
+    "Lee “¿Y si nunca pienso usar la IA?”",
+    "Respuestas sencillas en las preguntas frecuentes.",
+    "es-questions.html"
+   ],
+   [
+    "Descubre dónde ya aparece la IA",
+    "Empieza con “Darse de baja (opt-out)” y “Términos de servicio” en el glosario.",
+    "es-glossary.html"
+   ],
+   [
+    "Conoce tu derecho a decir que no",
+    "Las personas deberían poder rechazar la IA y aun así estudiar, trabajar, rendir culto y recibir cuidados. Mira la página 3 de la guía Speak up together (en inglés).",
+    "files/Speak-Up-Together-guide.pdf"
+   ],
+   [
+    "Prueba un sábado digital",
+    "Aparta un día a la semana sin pantallas. El glosario explica la idea.",
+    "es-glossary.html"
+   ],
+   [
+    "Alcemos la voz juntos",
+    "Pide a tu escuela, tu empleo y tu comunidad de fe una alternativa humana.",
+    "#act"
+   ],
+   [
+    "Prueba una práctica: Descanso",
+    "Aparta un día, o aunque sea unas horas, cada semana lejos de las pantallas.",
+    "es-practices.html#p-rest"
+   ]
+  ],
+  "card": "Quiero poner límites",
+  "sub": "Proteger tu atención y tu decisión de decir que no."
+ },
+ {
+  "id": "faith",
+  "next": [
+   "Conversa con alguien de confianza",
+   "es-take-a-step.html#talk"
+  ],
+  "label": "Vivir mi fe cada día",
+  "who": "Para personas de fe en la vida diaria",
+  "intro": "No tienes que dirigir nada para que esto te importe. Estos pasos te ayudan a llevar lo que crees a la forma en que usas la IA, o a decidir no usarla.",
+  "steps": [
+   [
+    "Mira la IA en la vida diaria",
+    "Lecturas breves sobre la amistad, el trabajo, la crianza, el duelo y el cuidado de otros, con preguntas para cada una.",
+    "es-everyday-life.html"
+   ],
+   [
+    "Prueba una práctica para ser humanos",
+    "Las tradiciones de fe ofrecen hábitos sencillos, como caminar sin el teléfono o escribir una nota a mano.",
+    "es-practices.html"
+   ],
+   [
+    "Mira qué dicen las tradiciones de fe",
+    "Orientaciones sobre la IA de grupos católicos, protestantes, judíos, musulmanes, budistas e interreligiosos, lado a lado.",
+    "es-traditions.html"
+   ],
+   [
+    "Ora por esto",
+    "Oraciones de muchas tradiciones para vivir con la tecnología.",
+    "#pray"
+   ],
+   [
+    "Repasa la lista",
+    "Dieciocho hábitos cotidianos. Elige uno para empezar esta semana.",
+    "es-checklist.html"
+   ]
+  ],
+  "card": "Quiero vivir mi fe cada día",
+  "sub": "Llevar lo que crees a la forma en que usas la IA."
+ },
+ {
+  "id": "leaders",
+  "next": [
+   "Planea una conversación con tu comunidad",
+   "#guides"
+  ],
+  "label": "Guiar una comunidad",
+  "who": "Para clérigos, personal, juntas y voluntarios",
+  "intro": "Es muy probable que algunos de tus miembros ya usen la IA. Estos pasos te ayudan a abrir la conversación y a acordar límites sensatos.",
+  "steps": [
+   [
+    "Mira qué dicen las tradiciones de fe",
+    "Orientaciones sobre la IA de grupos católicos, protestantes, judíos, musulmanes, budistas e interreligiosos, lado a lado.",
+    "es-traditions.html"
+   ],
+   [
+    "Repasa la lista",
+    "Dieciocho hábitos de ética, justicia, acceso y privacidad. Háganla con su equipo o su junta.",
+    "es-checklist.html"
+   ],
+   [
+    "Usa la herramienta de cuatro preguntas con tu equipo",
+    "Conversen sobre tareas reales que su oficina encarga a la IA.",
+    "es-take-a-step.html#helper-wrap"
+   ],
+   [
+    "Dirige un grupo pequeño",
+    "Descarga la guía de san Beda o la de The AI Doc.",
+    "#guides"
+   ],
+   [
+    "Alcen la voz juntos",
+    "Qué pedir, formas de alzar la voz e ideas para su comunidad.",
+    "#act"
+   ],
+   [
+    "Sigue aprendiendo entre tradiciones",
+    "AI and Faith comparte artículos, un pódcast, eventos y un boletín mensual de muchas tradiciones de fe (en inglés).",
+    "https://aiandfaith.org/"
+   ],
+   [
+    "Prueba una práctica: Hospitalidad",
+    "Comparte una comida con alguien cuya vida es distinta de la tuya.",
+    "es-practices.html#p-welcome"
+   ]
+  ],
+  "card": "Guío una comunidad",
+  "sub": "Para clérigos, personal, juntas y voluntarios."
+ }
 ];
-var CHECK=[{"h":"Entiéndela","items":[["Aprende las palabras básicas","Lee cinco términos del glosario esta semana, empezando por chatbot, alucinación y datos de entrenamiento. Luego explícale uno a otra persona."],["Sigue una fuente confiable","Elige un boletín o pódcast de Recursos y dedícale diez minutos a la semana."],["Aprende sobre la IA, la uses o no","Mira un video breve sobre cómo funciona la IA. No necesitas usarla para entender lo que hace a tu alrededor."]]},{"h":"Ayuda, no reemplazo","items":[["Decide qué sigue siendo humano","Anota tres cosas que siempre harás tú, como visitar a un enfermo, orar con alguien o escribir una nota de pésame."],["Busca lo que falta","Después de una respuesta, pregúntate qué voces faltan y si dejó fuera la fe o favoreció una tradición. Luego pregúntate cómo respondería tu propia tradición."],["Usa la IA tras bambalinas y está presente al frente","Deja que la IA ayude con la investigación, la agenda y el papeleo para tener más tiempo con la gente. Asegúrate de que nadie crea que habla contigo cuando la IA está de por medio."]]},{"h":"Protege tu información","items":[["Deja las historias privadas fuera de la IA","Las historias privadas no son instrucciones para una máquina. Cuando alguien te confía algo sobre su salud, su familia o su fe, no escribas sus palabras en la IA. Nunca incluyas nombres, datos de salud ni información de niños."],["Desactiva el entrenamiento con tus chats","Abre la configuración de tu chatbot, busca los controles de datos o privacidad y desactiva la opción que permite a la empresa entrenar con tus chats. Esto ayuda, pero no hace privados tus chats, y la configuración cambia según la empresa. De todos modos, no incluyas datos delicados."],["Protege tu información dondequiera que uses la IA","En el trabajo, en la escuela o en el consultorio médico, pregunta qué pasa con lo que escribes y quién puede verlo. Si no estás seguro, no lo incluyas."]]},{"h":"Mantente cerca de la gente","items":[["Ofrece una opción humana","Cuando compartas algo hecho con ayuda de la IA, da a la gente una forma de comunicarse contigo en persona o por teléfono."],["Ayuda a otros a usarla bien","Si le configuras la IA a tu mamá, tu papá o un amigo, revisa que le funcione, con letra grande, lectura en voz alta o en su propio idioma."],["Aprendan algo juntos","Pasa 20 minutos con un amigo, un nieto o un vecino aprendiendo algo nuevo, sobre la IA o sobre cualquier otra cosa."]]},{"h":"Sé honesto y creativo","items":[["Empieza con tus propias ideas","Escribe tus primeras ideas antes de preguntarle a la IA. Úsala cuando te atasques y deja que las palabras finales sean tuyas."],["Lee cada palabra y di que te ayudó la IA","Revisa datos, nombres y citas, y reescribe lo que no suene a ti. Si lo compartes, agrega una nota breve, como “Redactado con ayuda de IA”."],["Sé honesto con los jóvenes","Cuéntales a niños y adolescentes cómo usas tú la IA. Las reglas parecen injustas cuando los adultos usan a escondidas las mismas herramientas que prohíben."]]},{"h":"Pon tus propios límites","items":[["Decide tus propios límites","Anota dónde usarás la IA y dónde no. Luego pregunta cuáles son las reglas de tu trabajo, tu escuela o tu comunidad de fe."],["Conversa con alguien de confianza","Pregúntale a un amigo o familiar cómo aparece la IA en su vida, y cuéntale cómo aparece en la tuya."],["Haz tiempo regular para descansar","Elige un momento fijo, como una noche a la semana, para dejar las pantallas a un lado y dedicarlo al descanso, la reflexión y las personas que quieres."]]}];
+var CHECK=[
+ {
+  "h": "Entiéndela",
+  "items": [
+   [
+    "Aprende las palabras básicas",
+    "Lee cinco términos del glosario esta semana, empezando por chatbot, alucinación y datos de entrenamiento. Luego explícale uno a otra persona."
+   ],
+   [
+    "Sigue una fuente confiable",
+    "Elige un boletín o pódcast de Recursos y dedícale diez minutos a la semana."
+   ],
+   [
+    "Aprende sobre la IA, la uses o no",
+    "Mira un video breve sobre cómo funciona la IA. No necesitas usarla para entender lo que hace a tu alrededor."
+   ]
+  ],
+  "pr": [
+   [
+    "Atención",
+    "es-practices.html#p-attention"
+   ]
+  ]
+ },
+ {
+  "h": "Ayuda, no reemplazo",
+  "items": [
+   [
+    "Decide qué sigue siendo humano",
+    "Anota tres cosas que siempre harás tú, como visitar a un enfermo, orar con alguien o escribir una nota de pésame."
+   ],
+   [
+    "Busca lo que falta",
+    "Después de una respuesta, pregúntate qué voces faltan y si dejó fuera la fe o favoreció una tradición. Luego pregúntate cómo respondería tu propia tradición."
+   ],
+   [
+    "Usa la IA tras bambalinas y está presente al frente",
+    "Deja que la IA ayude con la investigación, la agenda y el papeleo para tener más tiempo con la gente. Asegúrate de que nadie crea que habla contigo cuando la IA está de por medio."
+   ]
+  ],
+  "pr": [
+   [
+    "Silencio",
+    "es-practices.html#p-silence"
+   ]
+  ]
+ },
+ {
+  "h": "Protege tu información",
+  "items": [
+   [
+    "Deja las historias privadas fuera de la IA",
+    "Las historias privadas no son instrucciones para una máquina. Cuando alguien te confía algo sobre su salud, su familia o su fe, no escribas sus palabras en la IA. Nunca incluyas nombres, datos de salud ni información de niños."
+   ],
+   [
+    "Desactiva el entrenamiento con tus chats",
+    "Abre la configuración de tu chatbot, busca los controles de datos o privacidad y desactiva la opción que permite a la empresa entrenar con tus chats. Esto ayuda, pero no hace privados tus chats, y la configuración cambia según la empresa. De todos modos, no incluyas datos delicados."
+   ],
+   [
+    "Protege tu información dondequiera que uses la IA",
+    "En el trabajo, en la escuela o en el consultorio médico, pregunta qué pasa con lo que escribes y quién puede verlo. Si no estás seguro, no lo incluyas."
+   ]
+  ]
+ },
+ {
+  "h": "Mantente cerca de la gente",
+  "items": [
+   [
+    "Ofrece una opción humana",
+    "Cuando compartas algo hecho con ayuda de la IA, da a la gente una forma de comunicarse contigo en persona o por teléfono."
+   ],
+   [
+    "Ayuda a otros a usarla bien",
+    "Si le configuras la IA a tu mamá, tu papá o un amigo, revisa que le funcione, con letra grande, lectura en voz alta o en su propio idioma."
+   ],
+   [
+    "Aprendan algo juntos",
+    "Pasa 20 minutos con un amigo, un nieto o un vecino aprendiendo algo nuevo, sobre la IA o sobre cualquier otra cosa."
+   ]
+  ],
+  "pr": [
+   [
+    "Presencia",
+    "es-practices.html#p-presence"
+   ],
+   [
+    "Hospitalidad",
+    "es-practices.html#p-welcome"
+   ]
+  ]
+ },
+ {
+  "h": "Sé honesto y creativo",
+  "items": [
+   [
+    "Empieza con tus propias ideas",
+    "Escribe tus primeras ideas antes de preguntarle a la IA. Úsala cuando te atasques y deja que las palabras finales sean tuyas."
+   ],
+   [
+    "Lee cada palabra y di que te ayudó la IA",
+    "Revisa datos, nombres y citas, y reescribe lo que no suene a ti. Si lo compartes, agrega una nota breve, como “Redactado con ayuda de IA”."
+   ],
+   [
+    "Sé honesto con los jóvenes",
+    "Cuéntales a niños y adolescentes cómo usas tú la IA. Las reglas parecen injustas cuando los adultos usan a escondidas las mismas herramientas que prohíben."
+   ]
+  ],
+  "pr": [
+   [
+    "Hacer con las manos",
+    "es-practices.html#p-making"
+   ]
+  ]
+ },
+ {
+  "h": "Pon tus propios límites",
+  "items": [
+   [
+    "Decide tus propios límites",
+    "Anota dónde usarás la IA y dónde no. Luego pregunta cuáles son las reglas de tu trabajo, tu escuela o tu comunidad de fe."
+   ],
+   [
+    "Conversa con alguien de confianza",
+    "Pregúntale a un amigo o familiar cómo aparece la IA en su vida, y cuéntale cómo aparece en la tuya."
+   ],
+   [
+    "Haz tiempo regular para descansar",
+    "Elige un momento fijo, como una noche a la semana, para dejar las pantallas a un lado y dedicarlo al descanso, la reflexión y las personas que quieres."
+   ]
+  ],
+  "pr": [
+   [
+    "Descanso",
+    "es-practices.html#p-rest"
+   ]
+  ]
+ }
+];
 var CHECK_LEAD={"h":"Para quienes guían un grupo o una congregación","note":"Una lista opcional para clérigos, personal, juntas y voluntarios.","items":[["Escribe o actualiza la política de IA","Averigua qué dice sobre la IA tu denominación o tu red. Si no hay política, redacten entre varios un borrador de una página."],["Usa cuentas aprobadas para el ministerio","Elijan las cuentas y herramientas que usará la comunidad para su trabajo, y díganle a la gente cuáles son."],["Explica cómo usa la IA tu grupo","Si tu grupo o tu congregación usa la IA, explica cómo en una reunión o en un boletín."],["Pon la IA en la agenda","Reserva diez minutos en una reunión para preguntas y preocupaciones sobre la IA. Cada tres meses, pregunten qué ayuda y qué hay que cambiar."],["Revisa la accesibilidad","Antes de elegir una herramienta, pruébala con lector de pantalla, subtítulos o lectura en voz alta, y en los idiomas de tu comunidad."],["Enséñale a una persona este mes","Siéntate 20 minutos con alguien que sabe menos de IA. Pídele que también te enseñe algo."],["Guarden juntos un sabbat de la tecnología","Elijan un momento fijo en que la comunidad deje las pantallas a un lado para el descanso, la oración y las personas."]]};
 T.checkProgress=(n,t)=>`${n} de ${t} hechos`;T.checkCopied="Copiado. Pégalo en una nota o un correo.";
 T.checkTitle="Usar bien la IA: mi lista";
