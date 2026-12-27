@@ -711,3 +711,4 @@ a.move:hover .ph{filter:brightness(1.05)}
 .aaudio p{font-size:16px;margin:0;max-width:62ch}
 .aaudio audio{width:100%}
 @media(max-width:860px){.aaudio{grid-template-columns:minmax(0,1fr)}}
+.pintro a{color:#f2a48c;text-decoration:underline;text-underline-offset:3px}

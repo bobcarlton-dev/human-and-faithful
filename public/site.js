@@ -15,7 +15,7 @@
   if(pt){
     pt.innerHTML=PATHS.map((p,i)=>`<button type="button" role="tab" class="pcard" id="pt-${p.id}" aria-selected="false" aria-controls="ppanel" data-i="${i}"><svg viewBox="0 0 24 24" aria-hidden="true">${PICON[p.id]||''}</svg><b>${esc(p.card||p.label)}</b><span>${esc(p.sub||p.who)}</span></button>`).join('');
     const show=(i,scroll)=>{const p=PATHS[i];pp.hidden=false;pt.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-selected',j===i));
-      pp.innerHTML=`<p class="pintro">${esc(p.intro)}</p>${p.next?`<p class="pnext"><a class="btn coral" href="${esc(p.next[1])}">${esc(p.next[0])} →</a></p>`:''}<ol>${p.steps.map(([t,d,h])=>`<li><a href="${esc(h)}"${h.startsWith('http')?' target="_blank" rel="noopener"':''}><b>${esc(t)}</b><span>${esc(d)}</span></a></li>`).join('')}</ol>`};
+      pp.innerHTML=`<p class="pintro">${esc(p.intro)}${p.src?` <a href="${esc(p.src[1])}" target="_blank" rel="noopener">${esc(p.src[0])}</a>`:''}</p>${p.next?`<p class="pnext"><a class="btn coral" href="${esc(p.next[1])}">${esc(p.next[0])} →</a></p>`:''}<ol>${p.steps.map(([t,d,h])=>`<li><a href="${esc(h)}"${h.startsWith('http')?' target="_blank" rel="noopener"':''}><b>${esc(t)}</b><span>${esc(d)}</span></a></li>`).join('')}</ol>`};
     pt.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;show(+b.dataset.i);if(innerWidth<760)pp.scrollIntoView({behavior:'smooth',block:'start'})});
     pt.addEventListener('keydown',e=>{if(!/Arrow(Left|Right)/.test(e.key))return;const bs=[...pt.querySelectorAll('button')],i=bs.indexOf(document.activeElement);if(i<0)return;const n=(i+(e.key==='ArrowRight'?1:-1)+bs.length)%bs.length;bs[n].focus();show(n)});
     pp.hidden=true;
