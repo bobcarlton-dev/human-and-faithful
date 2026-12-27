@@ -15,6 +15,8 @@ T = {
   btn='Get in touch at bobcarlton.me',
   madeh='How this site was made',
   made='Bob uses AI every day, and he used it to help build this site. AI helped him research sources, draft and edit pages, translate the Spanish version and check links. Bob chose what belongs here and checked the work before it went up, and every statistic links to its source.',
+  audio=dict(k='Audio overview · 41 min', h='Reclaiming Human Agency From AI',
+    p='What will it mean to be human and faithful in an age of AI in 2027? Created with Gemini NotebookLM, this audio overview invites us to explore how we can hold on to our humanity, make wise choices and care for one another as AI becomes more woven into our daily lives. It asks us to consider the role our faith, values and communities can play in shaping a future where human dignity and belonging matter.'),
   fine=[('Use and share',f'The site’s text and guides are shared under a <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener license">Creative Commons BY-NC-SA 4.0 license</a>. Copy, translate and adapt them for your group. Credit Human and Faithful, don’t sell them, and share what you make the same way. Photos, logos and quotes belong to their owners. The files are on {GH}.'),
         ('Privacy',f'No ads, tracking cookies or chatbots. Visits are counted with Cloudflare Web Analytics, which uses no cookies. The sign-up and suggestion forms keep only what you send. It’s stored privately with Cloudflare and never sold or shared. To be removed, contact Bob through {ME}.'),
         ('How facts are checked',f'Bob picks every resource and reviews every page. Facts and quotes are checked against their original sources. Faith group statements are labeled by type and dated. If you spot a mistake or a broken link, let Bob know through {ME}.')]),
@@ -27,6 +29,8 @@ T = {
   btn='Escríbele en bobcarlton.me',
   madeh='Cómo se hizo este sitio',
   made='Bob usa la IA todos los días, y la usó para ayudar a construir este sitio. La IA le ayudó a buscar fuentes, redactar y corregir páginas, traducir la versión en español y revisar enlaces. Bob eligió lo que forma parte del sitio y revisó el trabajo antes de publicarlo, y cada estadística enlaza a su fuente.',
+  audio=dict(k='Resumen en audio · 41 min · en inglés', h='Reclaiming Human Agency From AI',
+    p='¿Qué significará ser humanos y fieles en la era de la IA en 2027? Creado con Gemini NotebookLM, este resumen en audio nos invita a explorar cómo conservar nuestra humanidad, tomar decisiones sabias y cuidarnos unos a otros a medida que la IA se integra más en la vida diaria. Nos pide pensar en el papel que nuestra fe, nuestros valores y nuestras comunidades pueden tener para construir un futuro donde importen la dignidad humana y la pertenencia.'),
   fine=[('Usar y compartir',f'Los textos y las guías del sitio se comparten bajo una <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="noopener license">licencia Creative Commons BY-NC-SA 4.0</a>. Cópialos, tradúcelos y adáptalos para tu grupo. Da crédito a Human and Faithful, no los vendas y comparte lo que hagas de la misma forma. Las fotos, los logos y las citas pertenecen a sus dueños. Los archivos están en {GH}.'),
         ('Privacidad',f'Sin anuncios, cookies de rastreo ni chatbots. Las visitas se cuentan con Cloudflare Web Analytics, que no usa cookies. Los formularios de suscripción y de sugerencias guardan solo lo que envías. Se guarda de forma privada con Cloudflare y nunca se vende ni se comparte. Para que te eliminen, escríbele a Bob a través de {ME}.'),
         ('Cómo se revisan los datos',f'Bob elige cada recurso y revisa cada página. Los datos y las citas se comparan con sus fuentes originales. Las declaraciones de grupos de fe se identifican por tipo y llevan fecha. Si encuentras un error o un enlace roto, avísale a Bob a través de {ME}.')]),
@@ -40,5 +44,7 @@ def block(lang):
     return (f'<section class="sec" id="about" aria-labelledby="about-h">\n  <div class="wrap about">\n'
             f'    <figure class="ph aphoto" data-img="about" data-alt="Bob Carlton"><span class="slot">{c["slot"]}</span></figure>\n'
             f'    <div class="amain"><span class="kicker">{c["k"]}</span><h2 id="about-h">{c["h"]}</h2><p class="big">{c["big"]}</p>{body}'
+            f'<div class="aaudio" id="aaudio" hidden><p class="aaudio-k">{c["audio"]["k"]}</p><h3>{c["audio"]["h"]}</h3><p>{c["audio"]["p"]}</p>'
+            f'<audio controls controlslist="nodownload noplaybackrate" preload="none" src="audio/reclaiming-human-agency.m4a"></audio></div>'
             f'</div>\n    <div class="ameta"><dl>{facts}</dl><a class="btn ghost" href="https://bobcarlton.me"{X}>{c["btn"]}</a></div>\n  </div>\n'
             f'  <div class="wrap afine">{fine}</div>\n</section>')

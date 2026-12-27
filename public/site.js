@@ -181,3 +181,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-print]');i
   let box=document.getElementById('printbox');if(!box){box=document.createElement('div');box.id='printbox';document.body.appendChild(box)}
   box.innerHTML='';const c=g.cloneNode(true);c.removeAttribute('id');box.appendChild(c);document.body.classList.add('printing');
   const done=()=>{document.body.classList.remove('printing');box.innerHTML='';removeEventListener('afterprint',done)};addEventListener('afterprint',done);window.print();});
+
+/* About audio: show only if the file exists; block the right-click save menu */
+(function(){var w=document.getElementById('aaudio');if(!w)return;var a=w.querySelector('audio');
+fetch(a.getAttribute('src'),{method:'HEAD'}).then(function(r){if(r.ok)w.hidden=false}).catch(function(){});
+a.addEventListener('contextmenu',function(e){e.preventDefault()});})();
