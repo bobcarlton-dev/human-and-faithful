@@ -405,17 +405,385 @@ var G=[
  ]
 ];
 var R={
- "Videos": [ [ "How AI Works (15 min)", "Chloe Lubinski", "Chloe Lubinski of Anthropic explains in plain terms how chatbots work and why the people who build them need moral wisdom. June 2026.", "aBUniZHgCnE" ], [ "The Hidden Biases Built Into Every AI System (77 min)", "Joy Buolamwini", "Joy Buolamwini talks with Sinead Bovell about bias, surveillance and what happens to the data we share. April 2026.", "uAWVD5aZJ4Q" ], [ "AI and the City of God (64 min)", "Virginia Theological Seminary", "Peter Levenstrong, Rowan Williams and Bishop Andy Doyle look at AI through the eyes of St. Augustine in a Virginia Theological Seminary webinar. December 2026.", "TNTM2KHRCGw" ], [ "Social Media Wanted Attention. AI Wants Our Attachment (75 min)", "Sherry Turkle", "Sherry Turkle and Ezra Klein talk about AI companions and the difference between feeling cared for and being cared for. October 2026.", "OMiR-GxTrtM" ], ["Staying Human in the Age of AI (40 min)", "Andy Crouch", "Andy Crouch talks with The Echoes Podcast, from the H. E. Butt Foundation, about staying human in an age of AI. March 2026.", "bWKMOt8qhak"] , ["AI, Consciousness and the Future of Humanity (67 min)", "Yuval Noah Harari and Mustafa Suleyman", "Yuval Noah Harari and Mustafa Suleyman, the CEO of Microsoft AI, debate whether AI will bring abundance and why intelligence is not the same as consciousness. November 2026.", "H43e72-2aAs"]],
- "Institutions": [ ["Global Flourishing Study", "https://globalflourishingstudy.com/", "A five-year study of more than 200,000 people in 22 countries on what helps lives go well, led by Baylor, Harvard, Gallup and the Center for Open Science. Its data is open to all."], ["Buddhism & AI Initiative", "https://buddhismai.substack.com/", "Buddhist teachers, technologists and researchers working on how Buddhist wisdom can shape AI, with courses planned for sanghas."], ["Sinai and Synapses", "https://sinaiandsynapses.org/", "A Jewish organization that brings religion and science into conversation. It produces the Belief in the Future podcast."], [ "Faith Family Technology Network", "https://www.faithfamilytech.org/", "Faith leaders, researchers and tech experts working on how technology can serve families, children and the common good." ], [ "Pew Research Center", "https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/", "Trusted, nonpartisan surveys on how Americans use AI and how they feel about it." ], [ "Center for Humane Technology", "https://www.humanetech.com/", "A nonprofit that explains how technology shapes our lives and pushes for tools that serve people well." ], [ "Elon University, Imagining the Digital Future Center", "https://imaginingthedigitalfuture.org/reports-and-publications/the-rise-of-ai-companions/", "A report called The Rise of AI Companions. It looks at why adults turn to AI for friendship and support." ], [ "Common Sense Media", "https://about.commonsensemedia.org/research/reports/talk-trust-and-trade-offs-how-and-why-teens-use-ai-companions", "Research for parents and grandparents on how teens use AI companions." ], [ "The Rithm Project: Sparks Toolkit", "https://www.therithmproject.org/sparks-toolkit", "Activities that help young people and the adults in their lives talk about AI and friendship." ], ["The TAG Movement","https://www.thetagmovement.org/","A campaign led by Jonathan Haidt, author of The Anxious Generation, to keep phones, social media and AI from crowding out a healthy childhood. It has guides for parents, schools and lawmakers. Some researchers question how much phones cause teens’ mental health problems."], ["CEFE-AI: Consortium for Evaluating Faith and Ethics in AI","https://cefeai.org/","Universities led by BYU, including Baylor, Notre Dame, Pepperdine, Yeshiva, Jawaharlal Nehru University in India and Aristotle University in Greece. Its AllFaith Benchmark tests whether AI leaves faith out of everyday advice and whether it favors some faiths over others."], [ "Indigenous Protocol and Artificial Intelligence", "https://www.indigenous-ai.net/position-paper/", "Indigenous voices on AI, knowledge, land and responsibility. Especially relevant in New Mexico." ], ["Youth AI Safety Institute (Common Sense Media)", "https://institute.commonsensemedia.org/", "A new, independent effort to study how AI affects children, set safety standards and test AI products that kids use."], ["AI and Youth Safety Research Initiative (Berkman Klein Center, Harvard)", "https://cyber.harvard.edu/story/2026-07/announcing-new-research-initiative-focused-ai-and-youth-safety", "Harvard researchers studying how AI affects young people’s learning, development, decisions and wellbeing, and building better ways to test AI for kids’ safety. Announced July 2026."], ["Reconnect Movement", "https://reconnectmovement.org/", "A student-started network of phone-free clubs in schools and communities, where young people meet to hang out, make friends and connect in person."] ],
- "Statements from faith groups": [ [ "What faith traditions say (on this site)", "traditions.html", "Our full listing of 28 statements on AI, side by side, including Pope Leo XIV’s Magnifica Humanitas. They come from Catholic, Presbyterian, Baptist, evangelical, Methodist, Lutheran, Adventist, Orthodox, Latter-day Saint, Jewish, Muslim, Buddhist and interfaith groups. Filter by tradition, and look for the stars that mark good places to start. Each one links to the original document, and most are in English." ] ],
- "Books": [ [ "The Life We’re Looking For (Andy Crouch)", "https://andy-crouch.com/books/the_life_were_looking_for", "A Christian look at our longing to be seen, known and loved in a world full of technology. April 2022." ], [ "The AI Mirror (Shannon Vallor)", "https://academic.oup.com/book/56292", "A philosopher on how to keep our own judgment and wisdom as machines take on more of our thinking. June 2024." ], [ "Artificial Intimacy (Sherry Turkle)", "https://www.sherryturkle.com/artificial-intimacy", "How talking with chatbots may change the way we care for one another. September 2026." ], ["Amusing Ourselves to Death (Neil Postman)","https://www.penguinrandomhouse.com/books/297276/amusing-ourselves-to-death-by-neil-postman/","A classic on how media shape what we pay attention to and what we can act on. Written about television, it reads like a warning about feeds and chatbots. October 1985."], ["Human Raised (Dana Suskind)","https://humanraised.org/","A pediatric surgeon and best-selling author on protecting the early years and the bonds between adults and children as AI enters kids’ lives. Written for parents. July 2026."], ["Co-Existence (Ethan Mollick)", "https://www.penguinrandomhouse.com/books/813026/co-existence-by-ethan-mollick/", "The Wharton professor behind Co-Intelligence on how to live and work alongside AI that is sometimes smarter than us, while keeping our own judgment and voice. Practical and often funny. October 2026."], ["I Am Not a Robot (Joanna Stern)", "https://bookshop.org/p/books/i-am-not-a-robot-my-year-using-ai-to-do-almost-everything-joanna-stern/f4f2bde5f7986a39", "A tech journalist spends a year letting AI run as much of her life as she can, from self-driving cars to chatbot companions. Funny, honest and clear about what works and what doesn’t. May 2026."], ["Smart and Capable (Jennifer Keys Adair)", "https://www.beacon.org/Smart-and-Capable-P2558.aspx", "An early childhood researcher shows how children build agency by exploring, caring for others and working through conflict with the people around them. December 2026."],
-["Disciplines of Hope (Bob Johansen, Andy Doyle and Jeremy Kirshbaum)", "https://disciplinesofhope.com/", "A futurist, a bishop and an AI engineer on how leaders can build hope people trust in anxious times, using faith and AI. November 2026."] ],
- "Websites": [ [ "Elements of AI", "https://www.elementsofai.com/", "A free online course from the University of Helsinki for anyone curious about AI. No math or coding needed." ], [ "LearnFree: AI Skills & Learning", "https://www.learnfree.org/explore/ai-skills-and-learning", "Free, plain-language lessons and short videos on what AI can do, where it struggles and the risks it brings. Formerly GCFGlobal." ], [ "AI and Faith", "https://aiandfaith.org/", "A global interfaith network of faith leaders, scholars and technologists. Articles, a podcast and a monthly newsletter, with resources sorted by faith tradition." ], [ "Family Online Safety Institute: A Parent’s Guide to Digital Safety", "https://fosi.org/a-parents-guide-to-digital-safety/", "Practical tips for parents and grandparents, including how to talk with kids about AI chatbots." ], [ "AI and the Essentialness of Embodiment (Noreen Herzfeld)", "https://scienceforthechurch.org/2024/01/30/ai-and-the-essentialness-of-embodiment-an-interview-with-noreen-herzfeld/", "A theologian who is also a computer scientist explains why being present in our bodies matters for faith and friendship." ], [ "Anatomy of an AI System (Kate Crawford and Vladan Joler)", "https://anatomyof.ai/", "A large visual map of the workers, energy and materials behind one everyday AI device." ], ["Omissive Bias in Religious Representation (CEFE-AI)","https://arxiv.org/abs/2605.24319","The research paper behind the AllFaith Benchmark. It tests 150 everyday questions about grief, forgiveness, family and honesty to see how often AI includes a faith perspective."], ["When AI Takes Sides on Questions of Faith (CEFE-AI)", "https://arxiv.org/abs/2605.22975", "A May 2026 study of 20 AI models giving advice to people thinking about changing faiths. The models did not treat all traditions the same. They tended to favor some and discourage others."], ["The Invisible Work of AI (Notre Dame-IBM Tech Ethics Lab)", "https://ethics.nd.edu/news-and-events/news/ai-is-creating-new-forms-of-invisible-work-notre-dame-ibm-tech-ethics-lab-finds/", "A September 2026 summary of workshops with managers and executives. AI is adding unlisted work, like checking its output and keeping teams in sync, and much of it lands on middle managers. Leaders also worried about losing the mentoring those managers provide."], ["A Comprehensive Report on Teens, Tweens, and AI (Common Sense Media)", "https://about.commonsensemedia.org/research/reports/comprehensive-report-teens-tweens-and-ai", "A June 2026 survey of more than 1,000 kids ages 9 to 17 on how they use AI. Nearly half have never talked with their parents about AI safety. A good conversation starter for families."], ["Teens and Screens (UCLA Center for Scholars & Storytellers)", "https://www.scholarsandstorytellers.com/teens-and-screens", "An annual survey of about 1,500 young people ages 10 to 24 on what they want from movies, shows, games, social media and AI. The 2026 report finds they want hopeful stories, close friendships and characters whose lives look like their own."], ["Faith Focused Tech", "https://faithfocusedtech.com/", "Media scholar Heidi A. Campbell helps congregations, seminaries and faith-based nonprofits use AI in line with their beliefs. It offers a free church AI policy generator and free ebooks, plus paid consulting."] ],
- "Writers on AI": [ [ "The Human Part (Peter Levenstrong)", "https://thehumanpart.substack.com/p/church-should-be-an-analog-haven", "An Episcopal priest writes about keeping church a place where people meet face to face. Start with “Church Should Be an Analog Haven.”" ], [ "Connection Error (Julia Freeland Fisher)", "https://juliafreelandfisher.substack.com/", "Clear, warm writing about AI companions and what they mean for friends and families." ], [ "Old Raven’s Table (Bishop Andy Doyle)", "https://cadoyle.substack.com/", "The Bishop of Texas writes about faith, technology and justice. Start with “AI, the Gig Economy, and the Anglican Word.”" ], [ "Living Dharma (Shoukei Matsumoto)", "https://www.living-dharma.com/p/human-literacy-in-the-age-of-ai", "A Japanese Buddhist monk asks what it means to be human when AI can imitate our thinking. Start with “Human Literacy in the Age of AI.”" ], ["The Convivial Society (L. M. Sacasas)", "https://theconvivialsociety.substack.com/p/do-not-resign-from-life", "A writer on technology and the moral life who asks what we lose when we hand our living over to machines. Start with “Do Not Resign From Life.”"], ["David W. Swanson’s Newsletter", "https://buttondown.com/david.w.swanson/archive/thinking-theologically-about-ai/", "A Chicago pastor’s occasional letter on faith, race and justice, now with a series on AI. Start with “Thinking Theologically about AI.”"], ["Only Dead Fish (Neil Perkin)","https://onlydeadfish.substack.com/","A weekly business and strategy newsletter on AI. Recent issues look at cognitive surrender, how AI wears down judgment and why a sense of agency is shrinking."], ["The Conversations We Aren’t Having (The Human Delta)", "https://aidelta.substack.com/p/the-conversations-we-arent-having", "A December 2026 guest post by Mohammad Rashidujjaman Rifat, a professor at the University of Notre Dame. He makes the case for more in-person conversation between the people who build AI, the people who study it and the people it affects, while decisions are still being made."], ["Moral Understanding (Kurt Gray)", "https://www.moralunderstandingnewsletter.com/", "Social psychologist Kurt Gray writes about the science of what divides and unites people. His research covers morality, religion and AI, including why people resist letting machines make moral decisions."], ["All Tech Is Human", "https://alltechishuman.substack.com/", "The newsletter of a nonprofit that brings together people working on responsible technology. It shares events, reports and ways to get involved."], ["Youth, Tech, and All the Feels (Anastasia Goodstein)", "https://www.linkedin.com/newsletters/youth-tech-and-all-the-feels-7208622135190171648/", "A short roundup every other week on how technology, including AI, shapes kids’ lives and wellbeing. Each issue links to news, research and new rules on screens and teen safety. Useful for parents, teachers and youth leaders."], ["The Golden Hour (Anya Kamenetz)", "https://thegoldenhour.substack.com/p/ai-is-threatening-human-agency", "A former NPR education reporter writes about children, climate and mental health. Start with “AI Is Threatening Human Agency.”"] ],
- "AI industry": [ [ "Kevin Kelly", "https://kk.org/", "A founding editor of Wired who writes about where technology, including AI, is heading over the long run. His view is big-picture and hopeful." ], [ "One Useful Thing (Ethan Mollick)", "https://www.oneusefulthing.org/", "A Wharton professor on what AI can and can’t do right now, and what it means for work, school and daily life." ], ["The Software Singularity (Boris Cherny)","https://borischerny.com/ai/2026/12/21/software-singularity.html","The engineer who started Claude Code at Anthropic argues that AI now writes most code, so the hard part is deciding what to build. It is an insider’s view, and the figures are his company’s own."], [ "Marcus on AI (Gary Marcus)", "https://garymarcus.substack.com/", "A cognitive scientist and well-known skeptic who questions industry hype and asks what today’s AI systems can really do." ], ["Fei-Fei Li", "https://hai.stanford.edu/people/fei-fei-li", "A Stanford computer scientist and pioneer of modern AI who argues that technology should serve people, their communities and society. She leads Stanford’s Institute for Human-Centered AI."], [ "AI Breakfast", "https://aibreakfast.beehiiv.com/subscribe", "A short, regular roundup of new AI projects, products and news, for keeping up without reading everything." ] ],
- "Global perspectives": [ ["Thinking Freely (Nita Farahany)", "https://nitafarahany.substack.com/", "A Duke law professor writes about protecting our freedom of thought and our attention as new technology learns to read and shape the mind."], ["AI: A Guide for Thinking Humans (Melanie Mitchell)", "https://aiguide.substack.com/", "A Santa Fe Institute scientist explains what AI can and can’t do, and what makes human intelligence different."], ["AI as Normal Technology (Arvind Narayanan and Sayash Kapoor)", "https://www.normaltech.ai/", "Two Princeton computer scientists look at the evidence on AI’s real effects on society and push back on hype."], ["Digital Futures Lab (India)", "https://digitalfutureslab.substack.com/", "A research group in India writing about AI, human agency and well-being from the point of view of the Global South."], ["Abeba Birhane (Ethiopia)", "https://escholarship.org/content/qt8q15786s/qt8q15786s_noSplash_400b303c546117ad96cbba09eda68165.pdf#page=7", "An Ethiopian cognitive scientist who studies bias and accountability in AI. Her essay “Human Agency in the Age of AI” shows what gets lost when people are reduced to data."], ["Karen Hao", "https://karendhao.com/", "An investigative journalist and author of Empire of AI. She reports on the power of AI companies and on who pays the hidden costs around the world."], ["Payal Arora (India)", "https://payalarora.com/", "A digital anthropologist and author of The Next Billion Users. She studies how young people across the Global South use technology with creativity and hope."], ["Pollicy (Uganda)", "https://pollicy.org/", "A feminist collective in Kampala working on data justice and digital rights from an African point of view."], ["Derechos Digitales (Latin America)", "https://www.derechosdigitales.org/en/", "A Latin American group that defends human rights and community control in how AI and other technology are used."], ["Rest of World", "https://restofworld.org/", "A nonprofit newsroom reporting on how technology, including AI, changes everyday life outside the big Western tech centers."] ],
- "Podcasts": [ [ "Your Undivided Attention", "https://www.humanetech.com/podcast/echo-chambers-of-one-companion-ai-and-the-future-of-human-connection", "Start with the episode “Echo Chambers of One,” about AI companions and human connection." ], [ "Belief in the Future", "https://www.beliefinthefuture.com/", "David Zvi Kalman talks with guests about technology and religion, including AI, death and meaning, from Jewish and other faith traditions." ] , ["AI and Faith", "https://aiandfaith.org/aif-podcast/religious-voices-and-responsible-ai-curriculum-sharing-muslim-perspectives/", "Faith leaders, scholars and technologists from many religious traditions talk about AI, human dignity, spiritual life and responsibility. Start with “Religious Voices and Responsible AI Curriculum: Sharing Muslim Perspectives.”"], ["On Being with Krista Tippett", "https://onbeing.org/programs/sherry-turkle-alive-enough-reflecting-on-our-technology/", "Conversations about meaning, wisdom and relationships that make room for deeper questions about being human. Start with Sherry Turkle on “Alive Enough? Reflecting on Our Technology.”"], ["Parenting in the Screen Age", "https://www.screenagersmovie.com/podcasts/how-to-talk-to-teens-about-ai", "Physician and filmmaker Delaney Ruston talks with parents, young people and experts about digital life, AI companions and healthy limits. Start with “How to Talk to Teens About AI,” with Lisa Damour."], ["The Good Robot", "https://www.thegoodrobot.co.uk/post/live-from-the-victoria-albert-museum-disability-design", "Researchers Eleanor Drage and Kerry McInerney talk about care, disability, inequality and who bears the costs of AI. Start with “Disability & Design,” recorded live at the Victoria & Albert Museum."], ["Tech Won’t Save Us", "https://techwontsave.us/episode/349_brazils_data_center_boom_is_enabled_by_renewables_firms_w_lais_martins", "Paris Marx looks at how the tech industry affects workers and communities, and how people push back. Start with Laís Martins on Brazil’s data center boom."], ["Tech Policy Press", "https://www.techpolicy.press/researchers-map-the-human-rights-risks-of-large-language-models/", "Justin Hendrix talks with researchers, advocates and policymakers about technology, democracy, equality and human rights around the world. Start with “Researchers Map the Human Rights Risks of Large Language Models.”"]],
- "People": [ [ "Mariann Edgar Budde", "https://pcusa.org/news-storytelling/news/2026/9/8/human-courage-hour", "The Episcopal Bishop of Washington on courage and staying present when the future is unclear." ], [ "Joy Buolamwini", "https://www.unmasking.ai/", "The author of Unmasking AI shows how bias can get built into AI and why we should ask who gets left out." ], [ "Jonny Baker and David Cotterill", "https://jonny-baker.com/2025/12/fringe-dweller-coming-soon.html", "Fringe Dweller offers Bible reflections and spiritual practices based on Jesus meeting people at the edges." ], [ "Mackenzie Roberts", "https://www.mvskokemedia.com/muskogee-residents-learn-how-to-fight-data-centers/", "A Mvskoke organizer whose work asks who gets a say when data centers come to town, and who pays the costs." ], [ "Pope Leo XIV", "https://www.vaticannews.va/en/pope/news/2026-05/pope-leo-xiv-encyclical-magnifica-humanitas-ai.html", "A short introduction to Magnifica Humanitas, his 2026 letter on human dignity, justice and AI." ] ]
+ "Videos": [
+  [
+   "How AI Works (15 min)",
+   "Chloe Lubinski",
+   "Chloe Lubinski of Anthropic explains in plain terms how chatbots work and why the people who build them need moral wisdom. June 2026.",
+   "aBUniZHgCnE"
+  ],
+  [
+   "The Hidden Biases Built Into Every AI System (77 min)",
+   "Joy Buolamwini",
+   "Joy Buolamwini talks with Sinead Bovell about bias, surveillance and what happens to the data we share. April 2026.",
+   "uAWVD5aZJ4Q"
+  ],
+  [
+   "AI and the City of God (64 min)",
+   "Virginia Theological Seminary",
+   "Peter Levenstrong, Rowan Williams and Bishop Andy Doyle look at AI through the eyes of St. Augustine in a Virginia Theological Seminary webinar. December 2026.",
+   "TNTM2KHRCGw"
+  ],
+  [
+   "Social Media Wanted Attention. AI Wants Our Attachment (75 min)",
+   "Sherry Turkle",
+   "Sherry Turkle and Ezra Klein talk about AI companions and the difference between feeling cared for and being cared for. October 2026.",
+   "OMiR-GxTrtM"
+  ],
+  [
+   "Staying Human in the Age of AI (40 min)",
+   "Andy Crouch",
+   "Andy Crouch talks with The Echoes Podcast, from the H. E. Butt Foundation, about staying human in an age of AI. March 2026.",
+   "bWKMOt8qhak"
+  ],
+  [
+   "AI, Consciousness and the Future of Humanity (67 min)",
+   "Yuval Noah Harari and Mustafa Suleyman",
+   "Yuval Noah Harari and Mustafa Suleyman, the CEO of Microsoft AI, debate whether AI will bring abundance and why intelligence is not the same as consciousness. November 2026.",
+   "H43e72-2aAs"
+  ]
+ ],
+ "Institutions": [
+  [
+   "Global Flourishing Study",
+   "https://globalflourishingstudy.com/",
+   "A five-year study of more than 200,000 people in 22 countries on what helps lives go well, led by Baylor, Harvard, Gallup and the Center for Open Science. Its data is open to all."
+  ],
+  [
+   "Buddhism & AI Initiative",
+   "https://buddhismai.substack.com/",
+   "Buddhist teachers, technologists and researchers working on how Buddhist wisdom can shape AI, with courses planned for sanghas."
+  ],
+  [
+   "Sinai and Synapses",
+   "https://sinaiandsynapses.org/",
+   "A Jewish organization that brings religion and science into conversation. It produces the Belief in the Future podcast."
+  ],
+  [
+   "Faith Family Technology Network",
+   "https://www.faithfamilytech.org/",
+   "Faith leaders, researchers and tech experts working on how technology can serve families, children and the common good."
+  ],
+  [
+   "Pew Research Center",
+   "https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/",
+   "Trusted, nonpartisan surveys on how Americans use AI and how they feel about it."
+  ],
+  [
+   "Center for Humane Technology",
+   "https://www.humanetech.com/",
+   "A nonprofit that explains how technology shapes our lives and pushes for tools that serve people well."
+  ],
+  [
+   "Elon University, Imagining the Digital Future Center",
+   "https://imaginingthedigitalfuture.org/reports-and-publications/the-rise-of-ai-companions/",
+   "A report called The Rise of AI Companions. It looks at why adults turn to AI for friendship and support."
+  ],
+  [
+   "Common Sense Media",
+   "https://about.commonsensemedia.org/research/reports/talk-trust-and-trade-offs-how-and-why-teens-use-ai-companions",
+   "Research for parents and grandparents on how teens use AI companions."
+  ],
+  [
+   "The Rithm Project: Sparks Toolkit",
+   "https://www.therithmproject.org/sparks-toolkit",
+   "Activities that help young people and the adults in their lives talk about AI and friendship."
+  ],
+  [
+   "The TAG Movement",
+   "https://www.thetagmovement.org/",
+   "A campaign led by Jonathan Haidt, author of The Anxious Generation, to keep phones, social media and AI from crowding out a healthy childhood. It has guides for parents, schools and lawmakers. Some researchers question how much phones cause teens’ mental health problems."
+  ],
+  [
+   "CEFE-AI: Consortium for Evaluating Faith and Ethics in AI",
+   "https://cefeai.org/",
+   "Universities led by BYU, including Baylor, Notre Dame, Pepperdine, Yeshiva, Jawaharlal Nehru University in India and Aristotle University in Greece. Its AllFaith Benchmark tests whether AI leaves faith out of everyday advice and whether it favors some faiths over others."
+  ],
+  [
+   "Indigenous Protocol and Artificial Intelligence",
+   "https://www.indigenous-ai.net/position-paper/",
+   "Indigenous voices on AI, knowledge, land and responsibility. Especially relevant in New Mexico."
+  ],
+  [
+   "Youth AI Safety Institute (Common Sense Media)",
+   "https://institute.commonsensemedia.org/",
+   "A new, independent effort to study how AI affects children, set safety standards and test AI products that kids use."
+  ],
+  [
+   "AI and Youth Safety Research Initiative (Berkman Klein Center, Harvard)",
+   "https://cyber.harvard.edu/story/2026-07/announcing-new-research-initiative-focused-ai-and-youth-safety",
+   "Harvard researchers studying how AI affects young people’s learning, development, decisions and wellbeing, and building better ways to test AI for kids’ safety. Announced July 2026."
+  ],
+  [
+   "Reconnect Movement",
+   "https://reconnectmovement.org/",
+   "A student-started network of phone-free clubs in schools and communities, where young people meet to hang out, make friends and connect in person."
+  ]
+ ],
+ "Statements from faith groups": [
+  [
+   "What faith traditions say (on this site)",
+   "traditions.html",
+   "Our full listing of 28 statements on AI, side by side, including Pope Leo XIV’s Magnifica Humanitas. They come from Catholic, Presbyterian, Baptist, evangelical, Methodist, Lutheran, Adventist, Orthodox, Latter-day Saint, Jewish, Muslim, Buddhist and interfaith groups. Filter by tradition, and look for the stars that mark good places to start. Each one links to the original document, and most are in English."
+  ]
+ ],
+ "Books": [
+  [
+   "The Life We’re Looking For (Andy Crouch)",
+   "https://andy-crouch.com/books/the_life_were_looking_for",
+   "A Christian look at our longing to be seen, known and loved in a world full of technology. April 2022."
+  ],
+  [
+   "The AI Mirror (Shannon Vallor)",
+   "https://academic.oup.com/book/56292",
+   "A philosopher on how to keep our own judgment and wisdom as machines take on more of our thinking. June 2024."
+  ],
+  [
+   "Artificial Intimacy (Sherry Turkle)",
+   "https://www.sherryturkle.com/artificial-intimacy",
+   "How talking with chatbots may change the way we care for one another. September 2026."
+  ],
+  [
+   "Amusing Ourselves to Death (Neil Postman)",
+   "https://www.penguinrandomhouse.com/books/297276/amusing-ourselves-to-death-by-neil-postman/",
+   "A classic on how media shape what we pay attention to and what we can act on. Written about television, it reads like a warning about feeds and chatbots. October 1985."
+  ],
+  [
+   "Human Raised (Dana Suskind)",
+   "https://humanraised.org/",
+   "A pediatric surgeon and best-selling author on protecting the early years and the bonds between adults and children as AI enters kids’ lives. Written for parents. July 2026."
+  ],
+  [
+   "Co-Existence (Ethan Mollick)",
+   "https://www.penguinrandomhouse.com/books/813026/co-existence-by-ethan-mollick/",
+   "The Wharton professor behind Co-Intelligence on how to live and work alongside AI that is sometimes smarter than us, while keeping our own judgment and voice. Practical and often funny. October 2026."
+  ],
+  [
+   "I Am Not a Robot (Joanna Stern)",
+   "https://bookshop.org/p/books/i-am-not-a-robot-my-year-using-ai-to-do-almost-everything-joanna-stern/f4f2bde5f7986a39",
+   "A tech journalist spends a year letting AI run as much of her life as she can, from self-driving cars to chatbot companions. Funny, honest and clear about what works and what doesn’t. May 2026."
+  ],
+  [
+   "Smart and Capable (Jennifer Keys Adair)",
+   "https://www.beacon.org/Smart-and-Capable-P2558.aspx",
+   "An early childhood researcher shows how children build agency by exploring, caring for others and working through conflict with the people around them. December 2026."
+  ],
+  [
+   "Disciplines of Hope (Bob Johansen, Andy Doyle and Jeremy Kirshbaum)",
+   "https://disciplinesofhope.com/",
+   "A futurist, a bishop and an AI engineer on how leaders can build hope people trust in anxious times, using faith and AI. November 2026."
+  ]
+ ],
+ "Websites": [
+  [
+   "Elements of AI",
+   "https://www.elementsofai.com/",
+   "A free online course from the University of Helsinki for anyone curious about AI. No math or coding needed."
+  ],
+  [
+   "LearnFree: AI Skills & Learning",
+   "https://www.learnfree.org/explore/ai-skills-and-learning",
+   "Free, plain-language lessons and short videos on what AI can do, where it struggles and the risks it brings. Formerly GCFGlobal."
+  ],
+  [
+   "AI and Faith",
+   "https://aiandfaith.org/",
+   "A global interfaith network of faith leaders, scholars and technologists. Articles, a podcast and a monthly newsletter, with resources sorted by faith tradition."
+  ],
+  [
+   "Family Online Safety Institute: A Parent’s Guide to Digital Safety",
+   "https://fosi.org/a-parents-guide-to-digital-safety/",
+   "Practical tips for parents and grandparents, including how to talk with kids about AI chatbots."
+  ],
+  [
+   "AI and the Essentialness of Embodiment (Noreen Herzfeld)",
+   "https://scienceforthechurch.org/2024/01/30/ai-and-the-essentialness-of-embodiment-an-interview-with-noreen-herzfeld/",
+   "A theologian who is also a computer scientist explains why being present in our bodies matters for faith and friendship."
+  ],
+  [
+   "Anatomy of an AI System (Kate Crawford and Vladan Joler)",
+   "https://anatomyof.ai/",
+   "A large visual map of the workers, energy and materials behind one everyday AI device."
+  ],
+  [
+   "Omissive Bias in Religious Representation (CEFE-AI)",
+   "https://arxiv.org/abs/2605.24319",
+   "The research paper behind the AllFaith Benchmark. It tests 150 everyday questions about grief, forgiveness, family and honesty to see how often AI includes a faith perspective."
+  ],
+  [
+   "When AI Takes Sides on Questions of Faith (CEFE-AI)",
+   "https://arxiv.org/abs/2605.22975",
+   "A May 2026 study of 20 AI models giving advice to people thinking about changing faiths. The models did not treat all traditions the same. They tended to favor some and discourage others."
+  ],
+  [
+   "The Invisible Work of AI (Notre Dame-IBM Tech Ethics Lab)",
+   "https://ethics.nd.edu/news-and-events/news/ai-is-creating-new-forms-of-invisible-work-notre-dame-ibm-tech-ethics-lab-finds/",
+   "A September 2026 summary of workshops with managers and executives. AI is adding unlisted work, like checking its output and keeping teams in sync, and much of it lands on middle managers. Leaders also worried about losing the mentoring those managers provide."
+  ],
+  [
+   "A Comprehensive Report on Teens, Tweens, and AI (Common Sense Media)",
+   "https://about.commonsensemedia.org/research/reports/comprehensive-report-teens-tweens-and-ai",
+   "A June 2026 survey of more than 1,000 kids ages 9 to 17 on how they use AI. Nearly half have never talked with their parents about AI safety. A good conversation starter for families."
+  ],
+  [
+   "Teens and Screens (UCLA Center for Scholars & Storytellers)",
+   "https://www.scholarsandstorytellers.com/teens-and-screens",
+   "An annual survey of about 1,500 young people ages 10 to 24 on what they want from movies, shows, games, social media and AI. The 2026 report finds they want hopeful stories, close friendships and characters whose lives look like their own."
+  ],
+  [
+   "Faith Focused Tech",
+   "https://faithfocusedtech.com/",
+   "Media scholar Heidi A. Campbell helps congregations, seminaries and faith-based nonprofits use AI in line with their beliefs. It offers a free church AI policy generator and free ebooks, plus paid consulting."
+  ]
+ ],
+ "Substacks and blogs": [
+  [
+   "The Human Part (Peter Levenstrong)",
+   "https://thehumanpart.substack.com/p/i-would-never-baptize-an-ai",
+   "An Episcopal priest posts most weeks about church, faith and AI. He wants churches to stay places where people meet face to face. Start with “I Would Never Baptize an AI,” on why even a very smart machine should not be treated as a person."
+  ],
+  [
+   "Thinking Freely (Nita Farahany)",
+   "https://nitafarahany.substack.com/p/five-last-minute-gifts-you-can-write",
+   "A Duke law professor writes about our right to think freely, keep our minds private and guard our attention as technology learns to read and shape the brain. Many posts are for paid subscribers. Start with “Five Last-Minute Gifts You Can Write in a Card,” simple ways to give someone your full attention and room to think."
+  ],
+  [
+   "The Golden Hour (Anya Kamenetz)",
+   "https://thegoldenhour.substack.com/p/ai-is-threatening-human-agency",
+   "A former NPR education reporter writes about children, mental health, climate and technology. Start with “AI Is Threatening Human Agency. We Can Only Respond Together,” on why our power to make choices grows out of our relationships."
+  ],
+  [
+   "Only Dead Fish (Neil Perkin)",
+   "https://onlydeadfish.substack.com/p/fish-food-716-resilience-lives-in",
+   "A weekly newsletter on business, work and how AI is changing them. Start with “Fish Food 716: Resilience Lives in the Boring Bits,” on how handing routine work to AI can weaken the shared know-how that holds a team together."
+  ],
+  [
+   "Old Raven’s Table (Bishop Andy Doyle)",
+   "https://cadoyle.substack.com/p/the-bread-god-never-made",
+   "The Bishop of Texas writes about faith, work and justice, including AI and the gig economy. This year he began a series on the dignity of work. Start with “The Bread God Never Made,” the first essay in that series."
+  ],
+  [
+   "Living Dharma (Shoukei Matsumoto)",
+   "https://www.living-dharma.com/p/my-dharmamd",
+   "A Japanese Buddhist monk writes about Buddhism for everyday life, including how to live wisely with AI. Start with “my-dharma.md,” a short guide he wrote so his daily conversations with AI could become part of his practice. He shares it so readers can write their own."
+  ],
+  [
+   "The Human Delta (Meghan Sullivan)",
+   "https://aidelta.substack.com/p/whats-love-got-to-do-with-it",
+   "A newsletter from the University of Notre Dame’s Institute for Ethics and the Common Good, led by philosopher Meghan Sullivan. Its writers ask how to keep human dignity and the common good at the center of AI. Start with “What’s Love Got to Do With IT,” Adam Gustine’s case that love can do more for the common good than any technology."
+  ],
+  [
+   "Connection Error (Julia Freeland Fisher)",
+   "https://juliafreelandfisher.substack.com/p/what-were-reaching-for-in-each-otherand",
+   "A researcher at the Clayton Christensen Institute writes about AI companions and what they mean for friends and families. Start with “What We’re Reaching For in Each Other, and in AI,” on why people turn to AI in hard moments and why other people should come first."
+  ],
+  [
+   "AI as Normal Technology (Arvind Narayanan and Sayash Kapoor)",
+   "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+   "Two Princeton computer scientists look at the evidence on what AI is really doing to work and society, and push back on hype. Start with “The Missing Quadrant in Responses to AI,” on why AI will change society only as fast as people and institutions can adapt."
+  ]
+ ],
+ "AI industry": [
+  [
+   "Kevin Kelly",
+   "https://kk.org/",
+   "A founding editor of Wired who writes about where technology, including AI, is heading over the long run. His view is big-picture and hopeful."
+  ],
+  [
+   "One Useful Thing (Ethan Mollick)",
+   "https://www.oneusefulthing.org/",
+   "A Wharton professor on what AI can and can’t do right now, and what it means for work, school and daily life."
+  ],
+  [
+   "The Software Singularity (Boris Cherny)",
+   "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "The engineer who started Claude Code at Anthropic argues that AI now writes most code, so the hard part is deciding what to build. It is an insider’s view, and the figures are his company’s own."
+  ],
+  [
+   "Marcus on AI (Gary Marcus)",
+   "https://garymarcus.substack.com/",
+   "A cognitive scientist and well-known skeptic who questions industry hype and asks what today’s AI systems can really do."
+  ],
+  [
+   "Fei-Fei Li",
+   "https://hai.stanford.edu/people/fei-fei-li",
+   "A Stanford computer scientist and pioneer of modern AI who argues that technology should serve people, their communities and society. She leads Stanford’s Institute for Human-Centered AI."
+  ],
+  [
+   "AI Breakfast",
+   "https://aibreakfast.beehiiv.com/subscribe",
+   "A short, regular roundup of new AI projects, products and news, for keeping up without reading everything."
+  ]
+ ],
+ "Podcasts": [
+  [
+   "Your Undivided Attention",
+   "https://www.humanetech.com/podcast/echo-chambers-of-one-companion-ai-and-the-future-of-human-connection",
+   "Start with the episode “Echo Chambers of One,” about AI companions and human connection."
+  ],
+  [
+   "Belief in the Future",
+   "https://www.beliefinthefuture.com/",
+   "David Zvi Kalman talks with guests about technology and religion, including AI, death and meaning, from Jewish and other faith traditions."
+  ],
+  [
+   "AI and Faith",
+   "https://aiandfaith.org/aif-podcast/religious-voices-and-responsible-ai-curriculum-sharing-muslim-perspectives/",
+   "Faith leaders, scholars and technologists from many religious traditions talk about AI, human dignity, spiritual life and responsibility. Start with “Religious Voices and Responsible AI Curriculum: Sharing Muslim Perspectives.”"
+  ],
+  [
+   "On Being with Krista Tippett",
+   "https://onbeing.org/programs/sherry-turkle-alive-enough-reflecting-on-our-technology/",
+   "Conversations about meaning, wisdom and relationships that make room for deeper questions about being human. Start with Sherry Turkle on “Alive Enough? Reflecting on Our Technology.”"
+  ],
+  [
+   "Parenting in the Screen Age",
+   "https://www.screenagersmovie.com/podcasts/how-to-talk-to-teens-about-ai",
+   "Physician and filmmaker Delaney Ruston talks with parents, young people and experts about digital life, AI companions and healthy limits. Start with “How to Talk to Teens About AI,” with Lisa Damour."
+  ],
+  [
+   "The Good Robot",
+   "https://www.thegoodrobot.co.uk/post/live-from-the-victoria-albert-museum-disability-design",
+   "Researchers Eleanor Drage and Kerry McInerney talk about care, disability, inequality and who bears the costs of AI. Start with “Disability & Design,” recorded live at the Victoria & Albert Museum."
+  ],
+  [
+   "Tech Won’t Save Us",
+   "https://techwontsave.us/episode/349_brazils_data_center_boom_is_enabled_by_renewables_firms_w_lais_martins",
+   "Paris Marx looks at how the tech industry affects workers and communities, and how people push back. Start with Laís Martins on Brazil’s data center boom."
+  ],
+  [
+   "Tech Policy Press",
+   "https://www.techpolicy.press/researchers-map-the-human-rights-risks-of-large-language-models/",
+   "Justin Hendrix talks with researchers, advocates and policymakers about technology, democracy, equality and human rights around the world. Start with “Researchers Map the Human Rights Risks of Large Language Models.”"
+  ]
+ ],
+ "People": [
+  [
+   "Mariann Edgar Budde",
+   "https://pcusa.org/news-storytelling/news/2026/9/8/human-courage-hour",
+   "The Episcopal Bishop of Washington on courage and staying present when the future is unclear."
+  ],
+  [
+   "Joy Buolamwini",
+   "https://www.unmasking.ai/",
+   "The author of Unmasking AI shows how bias can get built into AI and why we should ask who gets left out."
+  ],
+  [
+   "Jonny Baker and David Cotterill",
+   "https://jonny-baker.com/2025/12/fringe-dweller-coming-soon.html",
+   "Fringe Dweller offers Bible reflections and spiritual practices based on Jesus meeting people at the edges."
+  ],
+  [
+   "Mackenzie Roberts",
+   "https://www.mvskokemedia.com/muskogee-residents-learn-how-to-fight-data-centers/",
+   "A Mvskoke organizer whose work asks who gets a say when data centers come to town, and who pays the costs."
+  ],
+  [
+   "Pope Leo XIV",
+   "https://www.vaticannews.va/en/pope/news/2026-05/pope-leo-xiv-encyclical-magnifica-humanitas-ai.html",
+   "A short introduction to Magnifica Humanitas, his 2026 letter on human dignity, justice and AI."
+  ]
+ ]
 };
 var VIDEOS="Videos";
 var T={all:"All",openAll:"Open all",closeAll:"Close all",termCount:(n,t)=>`${n} of ${t} terms`,playVideo:"Play video",filmSite:"Visit the film’s site",startMinute:"Start one minute",stop:"Stop",amen:"Amen",

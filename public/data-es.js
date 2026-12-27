@@ -406,17 +406,385 @@ var G=[
 ];
 var VIDEOS="Videos";
 var R={
- "Videos": [ [ "How AI Works (15 min)", "Chloe Lubinski", "Chloe Lubinski, de Anthropic, explica con palabras sencillas cómo funcionan los chatbots y por qué quienes los crean necesitan sabiduría moral. Junio de 2026, en inglés.", "aBUniZHgCnE" ], [ "The Hidden Biases Built Into Every AI System (77 min)", "Joy Buolamwini", "Joy Buolamwini conversa con Sinead Bovell sobre el sesgo, la vigilancia y lo que pasa con los datos que compartimos. Abril de 2026, en inglés.", "uAWVD5aZJ4Q" ], [ "AI and the City of God (64 min)", "Seminario Teológico de Virginia", "Peter Levenstrong, Rowan Williams y el obispo Andy Doyle miran la IA con los ojos de san Agustín en un seminario web del Seminario Teológico de Virginia. Diciembre de 2026, en inglés.", "TNTM2KHRCGw" ], [ "Social Media Wanted Attention. AI Wants Our Attachment (75 min)", "Sherry Turkle", "Sherry Turkle y Ezra Klein hablan sobre los compañeros de IA y la diferencia entre sentirse cuidado y ser cuidado. Octubre de 2026, en inglés.", "OMiR-GxTrtM" ], ["Staying Human in the Age of AI (40 min)", "Andy Crouch", "Andy Crouch conversa en The Echoes Podcast, de la Fundación H. E. Butt, sobre cómo seguir siendo humanos en la era de la IA. Marzo de 2026, en inglés.", "bWKMOt8qhak"] , ["AI, Consciousness and the Future of Humanity (67 min)", "Yuval Noah Harari y Mustafa Suleyman", "Yuval Noah Harari y Mustafa Suleyman, director de Microsoft AI, debaten si la IA traerá abundancia y por qué la inteligencia no es lo mismo que la conciencia. Noviembre de 2026, en inglés.", "H43e72-2aAs"]],
- "Instituciones": [ ["Global Flourishing Study", "https://globalflourishingstudy.com/", "Un estudio de cinco años con más de 200.000 personas en 22 países sobre lo que ayuda a que la vida vaya bien, dirigido por Baylor, Harvard, Gallup y el Center for Open Science. Sus datos son públicos (en inglés)."], ["Buddhism & AI Initiative", "https://buddhismai.substack.com/", "Maestros budistas, tecnólogos e investigadores que trabajan para que la sabiduría budista ayude a dar forma a la IA, con cursos previstos para las sanghas."], ["Sinai and Synapses", "https://sinaiandsynapses.org/", "Una organización judía que pone en diálogo la religión y la ciencia. Produce el pódcast Belief in the Future."], [ "Faith Family Technology Network", "https://www.faithfamilytech.org/", "Líderes de fe, investigadores y expertos en tecnología que trabajan para que la tecnología sirva a las familias, los niños y el bien común." ], [ "Pew Research Center", "https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/", "Encuestas confiables e independientes sobre cómo usan la IA los estadounidenses y qué piensan de ella." ], [ "Center for Humane Technology", "https://www.humanetech.com/", "Una organización sin fines de lucro que explica cómo la tecnología influye en nuestra vida y promueve herramientas que sirvan bien a las personas." ], [ "Elon University, Imagining the Digital Future Center", "https://imaginingthedigitalfuture.org/reports-and-publications/the-rise-of-ai-companions/", "Un informe llamado The Rise of AI Companions. Analiza por qué los adultos buscan amistad y apoyo en la IA." ], [ "Common Sense Media", "https://about.commonsensemedia.org/research/reports/talk-trust-and-trade-offs-how-and-why-teens-use-ai-companions", "Investigación para padres y abuelos sobre cómo usan los adolescentes los compañeros de IA." ], [ "The Rithm Project: Sparks Toolkit", "https://www.therithmproject.org/sparks-toolkit", "Actividades que ayudan a los jóvenes y a los adultos que los acompañan a conversar sobre la IA y la amistad." ], ["The TAG Movement","https://www.thetagmovement.org/","Una campaña dirigida por Jonathan Haidt, autor de The Anxious Generation, para que los teléfonos, las redes sociales y la IA no desplacen una infancia sana. Ofrece guías para familias, escuelas y legisladores. Algunos investigadores cuestionan hasta qué punto los teléfonos causan los problemas de salud mental de los adolescentes (en inglés)."], ["CEFE-AI: Consortium for Evaluating Faith and Ethics in AI","https://cefeai.org/","Universidades encabezadas por BYU, entre ellas Baylor, Notre Dame, Pepperdine, Yeshiva, la Universidad Jawaharlal Nehru de la India y la Universidad Aristóteles de Grecia. Su AllFaith Benchmark evalúa si la IA deja la fe fuera de los consejos cotidianos y si favorece a unas religiones sobre otras (en inglés)."], [ "Indigenous Protocol and Artificial Intelligence", "https://www.indigenous-ai.net/position-paper/", "Voces indígenas sobre la IA, el conocimiento, la tierra y la responsabilidad. Especialmente relevante en Nuevo México." ], ["Youth AI Safety Institute (Common Sense Media)", "https://institute.commonsensemedia.org/", "Un esfuerzo nuevo e independiente para estudiar cómo afecta la IA a niños y niñas, fijar normas de seguridad y evaluar los productos de IA que usan (en inglés)."], ["AI and Youth Safety Research Initiative (Berkman Klein Center, Harvard)", "https://cyber.harvard.edu/story/2026-07/announcing-new-research-initiative-focused-ai-and-youth-safety", "Investigadores de Harvard que estudian cómo afecta la IA al aprendizaje, el desarrollo, las decisiones y el bienestar de los jóvenes, y que crean mejores formas de evaluar la seguridad de la IA para niños. Anunciada en julio de 2026 (en inglés)."], ["Reconnect Movement", "https://reconnectmovement.org/", "Una red de clubes sin teléfonos, iniciada por estudiantes, en escuelas y comunidades, donde los jóvenes se reúnen para pasar el rato, hacer amistades y conectarse en persona (en inglés)."] ],
- "Declaraciones de grupos de fe": [ [ "Qué dicen las tradiciones de fe (en este sitio)", "es-traditions.html", "Nuestra lista completa de 28 documentos sobre la IA, uno al lado del otro, incluida Magnifica Humanitas del papa León XIV. Vienen de grupos católicos, presbiterianos, bautistas, evangélicos, metodistas, luteranos, adventistas, ortodoxos, Santos de los Últimos Días, judíos, musulmanes, budistas e interreligiosos. Filtra por tradición y busca las estrellas que marcan buenos lugares para empezar. Cada uno enlaza al documento original, y la mayoría está en inglés." ] ],
- "Libros": [ [ "The Life We’re Looking For (Andy Crouch)", "https://andy-crouch.com/books/the_life_were_looking_for", "Una mirada cristiana a nuestro deseo de ser vistos, conocidos y amados en un mundo lleno de tecnología. Abril de 2022 (en inglés)." ], [ "The AI Mirror (Shannon Vallor)", "https://academic.oup.com/book/56292", "Una filósofa explica cómo conservar nuestro propio juicio y sabiduría cuando las máquinas piensan cada vez más por nosotros. Junio de 2024 (en inglés)." ], [ "Artificial Intimacy (Sherry Turkle)", "https://www.sherryturkle.com/artificial-intimacy", "Cómo hablar con chatbots puede cambiar la manera en que nos cuidamos unos a otros. Septiembre de 2026 (en inglés)." ], ["Amusing Ourselves to Death (Neil Postman)","https://www.penguinrandomhouse.com/books/297276/amusing-ourselves-to-death-by-neil-postman/","Un clásico sobre cómo los medios moldean aquello a lo que prestamos atención y lo que podemos hacer. Escrito sobre la televisión, se lee como una advertencia sobre los feeds y los chatbots. Octubre de 1985 (en inglés)."], ["Human Raised (Dana Suskind)","https://humanraised.org/","Una cirujana pediátrica y autora de éxito sobre cómo proteger los primeros años y los lazos entre adultos y niños ahora que la IA entra en la vida de los niños. Escrito para madres y padres. Julio de 2026 (en inglés)."], ["Co-Existence (Ethan Mollick)", "https://www.penguinrandomhouse.com/books/813026/co-existence-by-ethan-mollick/", "El profesor de Wharton autor de Co-Intelligence explica cómo vivir y trabajar junto a una IA que a veces es más lista que nosotros, sin perder nuestro criterio ni nuestra voz. Práctico y muchas veces divertido. Octubre de 2026 (en inglés)."], ["I Am Not a Robot (Joanna Stern)", "https://bookshop.org/p/books/i-am-not-a-robot-my-year-using-ai-to-do-almost-everything-joanna-stern/f4f2bde5f7986a39", "Una periodista de tecnología pasa un año dejando que la IA maneje todo lo posible de su vida, desde autos sin conductor hasta chatbots de compañía. Divertido, honesto y claro sobre lo que funciona y lo que no. Mayo de 2026 (en inglés)."], ["Smart and Capable (Jennifer Keys Adair)", "https://www.beacon.org/Smart-and-Capable-P2558.aspx", "Una investigadora de la primera infancia muestra cómo los niños desarrollan su capacidad de actuar explorando, cuidando a otros y resolviendo conflictos con las personas que los rodean. Diciembre de 2026 (en inglés)."],
-["Disciplines of Hope (Bob Johansen, Andy Doyle and Jeremy Kirshbaum)", "https://disciplinesofhope.com/", "Un futurista, un obispo y un ingeniero de IA explican cómo los líderes pueden construir una esperanza confiable en tiempos de ansiedad, con ayuda de la fe y la IA. Noviembre de 2026 (en inglés)."] ],
- "Sitios web": [ [ "Elements of AI", "https://www.elementsofai.com/es/", "Un curso gratuito en línea de la Universidad de Helsinki para cualquier persona con curiosidad por la IA. No requiere matemáticas ni programación. Disponible en español." ], [ "LearnFree: AI Skills & Learning", "https://www.learnfree.org/explore/ai-skills-and-learning", "Lecciones y videos cortos, gratuitos y sencillos, sobre lo que la IA puede hacer, dónde falla y qué riesgos trae (en inglés). Antes se llamaba GCFGlobal." ], [ "AI and Faith", "https://aiandfaith.org/", "Una red interreligiosa mundial de líderes de fe, académicos y tecnólogos. Artículos, un pódcast y un boletín mensual, con recursos organizados por tradición de fe (en inglés)." ], [ "Family Online Safety Institute: A Parent’s Guide to Digital Safety", "https://fosi.org/a-parents-guide-to-digital-safety/", "Consejos prácticos para padres y abuelos, incluido cómo hablar con los niños sobre los chatbots de IA." ], [ "AI and the Essentialness of Embodiment (Noreen Herzfeld)", "https://scienceforthechurch.org/2024/01/30/ai-and-the-essentialness-of-embodiment-an-interview-with-noreen-herzfeld/", "Una teóloga que también es científica de la computación explica por qué estar presentes con nuestro cuerpo importa para la fe y la amistad." ], [ "Anatomy of an AI System (Kate Crawford y Vladan Joler)", "https://anatomyof.ai/", "Un gran mapa visual de los trabajadores, la energía y los materiales detrás de un aparato de IA cotidiano." ], ["Omissive Bias in Religious Representation (CEFE-AI)","https://arxiv.org/abs/2605.24319","El artículo de investigación detrás del AllFaith Benchmark. Pone a prueba 150 preguntas cotidianas sobre el duelo, el perdón, la familia y la honestidad para ver con qué frecuencia la IA incluye una perspectiva de fe (en inglés)."], ["When AI Takes Sides on Questions of Faith (CEFE-AI)", "https://arxiv.org/abs/2605.22975", "Un estudio de mayo de 2026 sobre 20 modelos de IA que aconsejan a personas que piensan cambiar de fe. Los modelos no trataron igual a todas las tradiciones. Tendían a favorecer a algunas y desanimar otras (en inglés)."], ["The Invisible Work of AI (Notre Dame-IBM Tech Ethics Lab)", "https://ethics.nd.edu/news-and-events/news/ai-is-creating-new-forms-of-invisible-work-notre-dame-ibm-tech-ethics-lab-finds/", "Un resumen de septiembre de 2026 de talleres con mandos medios y altos directivos. La IA suma trabajo que no figura en ninguna lista, como revisar lo que produce y coordinar equipos, y gran parte recae en los mandos medios. Los directivos también temen perder la mentoría que esos mandos ofrecen (en inglés)."], ["A Comprehensive Report on Teens, Tweens, and AI (Common Sense Media)", "https://about.commonsensemedia.org/research/reports/comprehensive-report-teens-tweens-and-ai", "Una encuesta de junio de 2026 a más de 1,000 niños y jóvenes de 9 a 17 años sobre cómo usan la IA. Casi la mitad nunca ha hablado con sus padres sobre la seguridad en la IA. Un buen punto de partida para conversar en familia (en inglés)."], ["Teens and Screens (UCLA Center for Scholars & Storytellers)", "https://www.scholarsandstorytellers.com/teens-and-screens", "Una encuesta anual a unos 1,500 jóvenes de 10 a 24 años sobre lo que buscan en películas, series, videojuegos, redes sociales e IA. El informe de 2026 muestra que quieren historias esperanzadoras, amistades cercanas y personajes con vidas parecidas a las suyas (en inglés)."], ["Faith Focused Tech", "https://faithfocusedtech.com/", "La investigadora de medios Heidi A. Campbell ayuda a congregaciones, seminarios y organizaciones de fe a usar la IA de acuerdo con sus creencias. Ofrece un generador gratuito de políticas de IA para iglesias y libros electrónicos gratuitos, además de consultoría pagada (en inglés)."] ],
- "Escritores sobre la IA": [ [ "The Human Part (Peter Levenstrong)", "https://thehumanpart.substack.com/p/church-should-be-an-analog-haven", "Un sacerdote episcopal escribe sobre cómo mantener la iglesia como un lugar de encuentro cara a cara. Empieza con “Church Should Be an Analog Haven”." ], [ "Connection Error (Julia Freeland Fisher)", "https://juliafreelandfisher.substack.com/", "Textos claros y cálidos sobre los compañeros de IA y lo que significan para los amigos y las familias." ], [ "Old Raven’s Table (obispo Andy Doyle)", "https://cadoyle.substack.com/", "El obispo de Texas escribe sobre fe, tecnología y justicia. Empieza con “AI, the Gig Economy, and the Anglican Word”." ], [ "Living Dharma (Shoukei Matsumoto)", "https://www.living-dharma.com/p/human-literacy-in-the-age-of-ai", "Un monje budista japonés se pregunta qué significa ser humano cuando la IA puede imitar nuestro pensamiento. Empieza con “Human Literacy in the Age of AI”." ], ["The Convivial Society (L. M. Sacasas)", "https://theconvivialsociety.substack.com/p/do-not-resign-from-life", "Un escritor sobre la tecnología y la vida moral que pregunta qué perdemos cuando dejamos nuestra vida en manos de las máquinas. Empieza con “Do Not Resign From Life” (en inglés)."], ["David W. Swanson’s Newsletter", "https://buttondown.com/david.w.swanson/archive/thinking-theologically-about-ai/", "La carta ocasional de un pastor de Chicago sobre la fe, la raza y la justicia, ahora con una serie sobre la IA. Empieza con “Thinking Theologically about AI” (en inglés)."], ["Only Dead Fish (Neil Perkin)","https://onlydeadfish.substack.com/","Un boletín semanal de negocios y estrategia sobre la IA. Números recientes tratan la entrega cognitiva, cómo la IA desgasta el juicio y por qué se encoge la sensación de poder actuar (en inglés)."], ["The Conversations We Aren’t Having (The Human Delta)", "https://aidelta.substack.com/p/the-conversations-we-arent-having", "Una colaboración de diciembre de 2026 de Mohammad Rashidujjaman Rifat, profesor de la Universidad de Notre Dame. Defiende que quienes construyen la IA, quienes la estudian y las personas a las que afecta conversen más en persona, mientras las decisiones todavía se están tomando (en inglés)."], ["Moral Understanding (Kurt Gray)", "https://www.moralunderstandingnewsletter.com/", "El psicólogo social Kurt Gray escribe sobre la ciencia de lo que divide y une a las personas. Su investigación abarca la moral, la religión y la IA, incluido por qué nos resistimos a que las máquinas tomen decisiones morales (en inglés)."], ["All Tech Is Human", "https://alltechishuman.substack.com/", "El boletín de una organización sin fines de lucro que reúne a personas que trabajan por una tecnología responsable. Comparte eventos, informes y formas de participar (en inglés)."], ["Youth, Tech, and All the Feels (Anastasia Goodstein)", "https://www.linkedin.com/newsletters/youth-tech-and-all-the-feels-7208622135190171648/", "Un resumen breve, cada dos semanas, sobre cómo la tecnología, incluida la IA, influye en la vida y el bienestar de niños y jóvenes. Cada número enlaza noticias, investigaciones y nuevas normas sobre pantallas y seguridad adolescente. Útil para madres, padres, docentes y líderes juveniles (en inglés)."], ["The Golden Hour (Anya Kamenetz)", "https://thegoldenhour.substack.com/p/ai-is-threatening-human-agency", "Una ex periodista de educación de NPR escribe sobre niños, clima y salud mental. Empieza con “AI Is Threatening Human Agency” (en inglés)."] ],
- "Industria de la IA": [ [ "Kevin Kelly", "https://kk.org/", "Uno de los editores fundadores de Wired, que escribe sobre hacia dónde va la tecnología, incluida la IA, a largo plazo. Su mirada es amplia y esperanzada (en inglés)." ], [ "One Useful Thing (Ethan Mollick)", "https://www.oneusefulthing.org/", "Un profesor de Wharton sobre lo que la IA puede y no puede hacer hoy, y lo que significa para el trabajo, la escuela y la vida diaria (en inglés)." ], ["The Software Singularity (Boris Cherny)","https://borischerny.com/ai/2026/12/21/software-singularity.html","El ingeniero que creó Claude Code en Anthropic sostiene que la IA ya escribe la mayor parte del código, así que lo difícil es decidir qué construir. Es la mirada de alguien de dentro, y las cifras son de su propia empresa (en inglés)."], [ "Marcus on AI (Gary Marcus)", "https://garymarcus.substack.com/", "Un científico cognitivo y escéptico conocido que cuestiona las exageraciones de la industria y pregunta qué pueden hacer de verdad los sistemas de IA actuales (en inglés)." ], ["Fei-Fei Li", "https://hai.stanford.edu/people/fei-fei-li", "Una científica de la computación de Stanford, pionera de la IA moderna, que sostiene que la tecnología debe servir a las personas, a sus comunidades y a la sociedad. Dirige el Instituto de IA Centrada en el Ser Humano de Stanford (en inglés)."], [ "AI Breakfast", "https://aibreakfast.beehiiv.com/subscribe", "Un resumen breve y frecuente de nuevos proyectos, productos y noticias de IA, para mantenerse al día sin leerlo todo (en inglés)." ] ],
- "Perspectivas globales": [ ["Thinking Freely (Nita Farahany)", "https://nitafarahany.substack.com/", "Una profesora de derecho de Duke escribe sobre cómo proteger nuestra libertad de pensamiento y nuestra atención ahora que la tecnología aprende a leer y moldear la mente (en inglés)."], ["AI: A Guide for Thinking Humans (Melanie Mitchell)", "https://aiguide.substack.com/", "Una científica del Instituto Santa Fe explica qué puede y qué no puede hacer la IA, y qué hace distinta a la inteligencia humana (en inglés)."], ["AI as Normal Technology (Arvind Narayanan y Sayash Kapoor)", "https://www.normaltech.ai/", "Dos informáticos de Princeton revisan la evidencia sobre los efectos reales de la IA en la sociedad y cuestionan la exageración (en inglés)."], ["Digital Futures Lab (India)", "https://digitalfutureslab.substack.com/", "Un grupo de investigación en la India que escribe sobre la IA, la autonomía humana y el bienestar desde el punto de vista del Sur Global (en inglés)."], ["Abeba Birhane (Etiopía)", "https://escholarship.org/content/qt8q15786s/qt8q15786s_noSplash_400b303c546117ad96cbba09eda68165.pdf#page=7", "Científica cognitiva etíope que estudia los sesgos y la rendición de cuentas en la IA. Su ensayo “Human Agency in the Age of AI” muestra lo que se pierde cuando las personas se reducen a datos."], ["Karen Hao", "https://karendhao.com/", "Periodista de investigación y autora de Empire of AI. Informa sobre el poder de las empresas de IA y sobre quién paga sus costos ocultos en todo el mundo (en inglés)."], ["Payal Arora (India)", "https://payalarora.com/", "Antropóloga digital y autora de The Next Billion Users. Estudia cómo los jóvenes del Sur Global usan la tecnología con creatividad y esperanza (en inglés)."], ["Pollicy (Uganda)", "https://pollicy.org/", "Un colectivo feminista en Kampala que trabaja por la justicia de datos y los derechos digitales desde una mirada africana (en inglés)."], ["Derechos Digitales (América Latina)", "https://www.derechosdigitales.org/", "Un grupo latinoamericano que defiende los derechos humanos y el control comunitario sobre cómo se usan la IA y otras tecnologías. Sitio en español."], ["Rest of World", "https://restofworld.org/", "Un medio sin fines de lucro que informa cómo la tecnología, incluida la IA, cambia la vida diaria fuera de los grandes centros tecnológicos de Occidente (en inglés)."] ],
- "Pódcasts": [ [ "Your Undivided Attention", "https://www.humanetech.com/podcast/echo-chambers-of-one-companion-ai-and-the-future-of-human-connection", "Empieza con el episodio “Echo Chambers of One”, sobre los compañeros de IA y la conexión humana." ], [ "Belief in the Future", "https://www.beliefinthefuture.com/", "David Zvi Kalman conversa sobre tecnología y religión, incluidas la IA, la muerte y el sentido de la vida, desde la tradición judía y otras." ] , ["AI and Faith", "https://aiandfaith.org/aif-podcast/religious-voices-and-responsible-ai-curriculum-sharing-muslim-perspectives/", "Líderes de fe, académicos y tecnólogos de muchas tradiciones religiosas conversan sobre la IA, la dignidad humana, la vida espiritual y la responsabilidad. Empieza con “Religious Voices and Responsible AI Curriculum: Sharing Muslim Perspectives” (en inglés)."], ["On Being with Krista Tippett", "https://onbeing.org/programs/sherry-turkle-alive-enough-reflecting-on-our-technology/", "Conversaciones sobre el sentido, la sabiduría y las relaciones que dejan espacio para preguntas profundas sobre lo que significa ser humanos. Empieza con Sherry Turkle en “Alive Enough? Reflecting on Our Technology” (en inglés)."], ["Parenting in the Screen Age", "https://www.screenagersmovie.com/podcasts/how-to-talk-to-teens-about-ai", "La médica y cineasta Delaney Ruston conversa con padres, jóvenes y expertos sobre la vida digital, los compañeros de IA y los límites sanos. Empieza con “How to Talk to Teens About AI”, con Lisa Damour (en inglés)."], ["The Good Robot", "https://www.thegoodrobot.co.uk/post/live-from-the-victoria-albert-museum-disability-design", "Las investigadoras Eleanor Drage y Kerry McInerney hablan sobre el cuidado, la discapacidad, la desigualdad y quién paga los costos de la IA. Empieza con “Disability & Design”, grabado en vivo en el Victoria & Albert Museum (en inglés)."], ["Tech Won’t Save Us", "https://techwontsave.us/episode/349_brazils_data_center_boom_is_enabled_by_renewables_firms_w_lais_martins", "Paris Marx analiza cómo la industria tecnológica afecta a trabajadores y comunidades, y cómo la gente responde. Empieza con Laís Martins sobre el auge de los centros de datos en Brasil (en inglés)."], ["Tech Policy Press", "https://www.techpolicy.press/researchers-map-the-human-rights-risks-of-large-language-models/", "Justin Hendrix conversa con investigadores, defensores y responsables de políticas públicas sobre la tecnología, la democracia, la igualdad y los derechos humanos en el mundo. Empieza con “Researchers Map the Human Rights Risks of Large Language Models” (en inglés)."]],
- "Personas": [ [ "Mariann Edgar Budde", "https://pcusa.org/news-storytelling/news/2026/9/8/human-courage-hour", "La obispa episcopal de Washington habla sobre la valentía y la presencia fiel cuando el futuro no está claro." ], [ "Joy Buolamwini", "https://www.unmasking.ai/", "La autora de Unmasking AI muestra cómo el sesgo puede quedar dentro de la IA y por qué debemos preguntar a quién se deja fuera." ], [ "Jonny Baker y David Cotterill", "https://jonny-baker.com/2025/12/fringe-dweller-coming-soon.html", "Fringe Dweller ofrece reflexiones bíblicas y prácticas espirituales basadas en los encuentros de Jesús con personas en los márgenes." ], [ "Mackenzie Roberts", "https://www.mvskokemedia.com/muskogee-residents-learn-how-to-fight-data-centers/", "Activista mvskoke cuyo trabajo pregunta quién tiene voz cuando llega un centro de datos al pueblo, y quién paga los costos." ], [ "Papa León XIV", "https://www.vaticannews.va/en/pope/news/2026-05/pope-leo-xiv-encyclical-magnifica-humanitas-ai.html", "Una breve introducción a Magnifica Humanitas, su carta de 2026 sobre la dignidad humana, la justicia y la IA." ] ]
+ "Videos": [
+  [
+   "How AI Works (15 min)",
+   "Chloe Lubinski",
+   "Chloe Lubinski, de Anthropic, explica con palabras sencillas cómo funcionan los chatbots y por qué quienes los crean necesitan sabiduría moral. Junio de 2026, en inglés.",
+   "aBUniZHgCnE"
+  ],
+  [
+   "The Hidden Biases Built Into Every AI System (77 min)",
+   "Joy Buolamwini",
+   "Joy Buolamwini conversa con Sinead Bovell sobre el sesgo, la vigilancia y lo que pasa con los datos que compartimos. Abril de 2026, en inglés.",
+   "uAWVD5aZJ4Q"
+  ],
+  [
+   "AI and the City of God (64 min)",
+   "Seminario Teológico de Virginia",
+   "Peter Levenstrong, Rowan Williams y el obispo Andy Doyle miran la IA con los ojos de san Agustín en un seminario web del Seminario Teológico de Virginia. Diciembre de 2026, en inglés.",
+   "TNTM2KHRCGw"
+  ],
+  [
+   "Social Media Wanted Attention. AI Wants Our Attachment (75 min)",
+   "Sherry Turkle",
+   "Sherry Turkle y Ezra Klein hablan sobre los compañeros de IA y la diferencia entre sentirse cuidado y ser cuidado. Octubre de 2026, en inglés.",
+   "OMiR-GxTrtM"
+  ],
+  [
+   "Staying Human in the Age of AI (40 min)",
+   "Andy Crouch",
+   "Andy Crouch conversa en The Echoes Podcast, de la Fundación H. E. Butt, sobre cómo seguir siendo humanos en la era de la IA. Marzo de 2026, en inglés.",
+   "bWKMOt8qhak"
+  ],
+  [
+   "AI, Consciousness and the Future of Humanity (67 min)",
+   "Yuval Noah Harari y Mustafa Suleyman",
+   "Yuval Noah Harari y Mustafa Suleyman, director de Microsoft AI, debaten si la IA traerá abundancia y por qué la inteligencia no es lo mismo que la conciencia. Noviembre de 2026, en inglés.",
+   "H43e72-2aAs"
+  ]
+ ],
+ "Instituciones": [
+  [
+   "Global Flourishing Study",
+   "https://globalflourishingstudy.com/",
+   "Un estudio de cinco años con más de 200.000 personas en 22 países sobre lo que ayuda a que la vida vaya bien, dirigido por Baylor, Harvard, Gallup y el Center for Open Science. Sus datos son públicos (en inglés)."
+  ],
+  [
+   "Buddhism & AI Initiative",
+   "https://buddhismai.substack.com/",
+   "Maestros budistas, tecnólogos e investigadores que trabajan para que la sabiduría budista ayude a dar forma a la IA, con cursos previstos para las sanghas."
+  ],
+  [
+   "Sinai and Synapses",
+   "https://sinaiandsynapses.org/",
+   "Una organización judía que pone en diálogo la religión y la ciencia. Produce el pódcast Belief in the Future."
+  ],
+  [
+   "Faith Family Technology Network",
+   "https://www.faithfamilytech.org/",
+   "Líderes de fe, investigadores y expertos en tecnología que trabajan para que la tecnología sirva a las familias, los niños y el bien común."
+  ],
+  [
+   "Pew Research Center",
+   "https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/",
+   "Encuestas confiables e independientes sobre cómo usan la IA los estadounidenses y qué piensan de ella."
+  ],
+  [
+   "Center for Humane Technology",
+   "https://www.humanetech.com/",
+   "Una organización sin fines de lucro que explica cómo la tecnología influye en nuestra vida y promueve herramientas que sirvan bien a las personas."
+  ],
+  [
+   "Elon University, Imagining the Digital Future Center",
+   "https://imaginingthedigitalfuture.org/reports-and-publications/the-rise-of-ai-companions/",
+   "Un informe llamado The Rise of AI Companions. Analiza por qué los adultos buscan amistad y apoyo en la IA."
+  ],
+  [
+   "Common Sense Media",
+   "https://about.commonsensemedia.org/research/reports/talk-trust-and-trade-offs-how-and-why-teens-use-ai-companions",
+   "Investigación para padres y abuelos sobre cómo usan los adolescentes los compañeros de IA."
+  ],
+  [
+   "The Rithm Project: Sparks Toolkit",
+   "https://www.therithmproject.org/sparks-toolkit",
+   "Actividades que ayudan a los jóvenes y a los adultos que los acompañan a conversar sobre la IA y la amistad."
+  ],
+  [
+   "The TAG Movement",
+   "https://www.thetagmovement.org/",
+   "Una campaña dirigida por Jonathan Haidt, autor de The Anxious Generation, para que los teléfonos, las redes sociales y la IA no desplacen una infancia sana. Ofrece guías para familias, escuelas y legisladores. Algunos investigadores cuestionan hasta qué punto los teléfonos causan los problemas de salud mental de los adolescentes (en inglés)."
+  ],
+  [
+   "CEFE-AI: Consortium for Evaluating Faith and Ethics in AI",
+   "https://cefeai.org/",
+   "Universidades encabezadas por BYU, entre ellas Baylor, Notre Dame, Pepperdine, Yeshiva, la Universidad Jawaharlal Nehru de la India y la Universidad Aristóteles de Grecia. Su AllFaith Benchmark evalúa si la IA deja la fe fuera de los consejos cotidianos y si favorece a unas religiones sobre otras (en inglés)."
+  ],
+  [
+   "Indigenous Protocol and Artificial Intelligence",
+   "https://www.indigenous-ai.net/position-paper/",
+   "Voces indígenas sobre la IA, el conocimiento, la tierra y la responsabilidad. Especialmente relevante en Nuevo México."
+  ],
+  [
+   "Youth AI Safety Institute (Common Sense Media)",
+   "https://institute.commonsensemedia.org/",
+   "Un esfuerzo nuevo e independiente para estudiar cómo afecta la IA a niños y niñas, fijar normas de seguridad y evaluar los productos de IA que usan (en inglés)."
+  ],
+  [
+   "AI and Youth Safety Research Initiative (Berkman Klein Center, Harvard)",
+   "https://cyber.harvard.edu/story/2026-07/announcing-new-research-initiative-focused-ai-and-youth-safety",
+   "Investigadores de Harvard que estudian cómo afecta la IA al aprendizaje, el desarrollo, las decisiones y el bienestar de los jóvenes, y que crean mejores formas de evaluar la seguridad de la IA para niños. Anunciada en julio de 2026 (en inglés)."
+  ],
+  [
+   "Reconnect Movement",
+   "https://reconnectmovement.org/",
+   "Una red de clubes sin teléfonos, iniciada por estudiantes, en escuelas y comunidades, donde los jóvenes se reúnen para pasar el rato, hacer amistades y conectarse en persona (en inglés)."
+  ]
+ ],
+ "Declaraciones de grupos de fe": [
+  [
+   "Qué dicen las tradiciones de fe (en este sitio)",
+   "es-traditions.html",
+   "Nuestra lista completa de 28 documentos sobre la IA, uno al lado del otro, incluida Magnifica Humanitas del papa León XIV. Vienen de grupos católicos, presbiterianos, bautistas, evangélicos, metodistas, luteranos, adventistas, ortodoxos, Santos de los Últimos Días, judíos, musulmanes, budistas e interreligiosos. Filtra por tradición y busca las estrellas que marcan buenos lugares para empezar. Cada uno enlaza al documento original, y la mayoría está en inglés."
+  ]
+ ],
+ "Libros": [
+  [
+   "The Life We’re Looking For (Andy Crouch)",
+   "https://andy-crouch.com/books/the_life_were_looking_for",
+   "Una mirada cristiana a nuestro deseo de ser vistos, conocidos y amados en un mundo lleno de tecnología. Abril de 2022 (en inglés)."
+  ],
+  [
+   "The AI Mirror (Shannon Vallor)",
+   "https://academic.oup.com/book/56292",
+   "Una filósofa explica cómo conservar nuestro propio juicio y sabiduría cuando las máquinas piensan cada vez más por nosotros. Junio de 2024 (en inglés)."
+  ],
+  [
+   "Artificial Intimacy (Sherry Turkle)",
+   "https://www.sherryturkle.com/artificial-intimacy",
+   "Cómo hablar con chatbots puede cambiar la manera en que nos cuidamos unos a otros. Septiembre de 2026 (en inglés)."
+  ],
+  [
+   "Amusing Ourselves to Death (Neil Postman)",
+   "https://www.penguinrandomhouse.com/books/297276/amusing-ourselves-to-death-by-neil-postman/",
+   "Un clásico sobre cómo los medios moldean aquello a lo que prestamos atención y lo que podemos hacer. Escrito sobre la televisión, se lee como una advertencia sobre los feeds y los chatbots. Octubre de 1985 (en inglés)."
+  ],
+  [
+   "Human Raised (Dana Suskind)",
+   "https://humanraised.org/",
+   "Una cirujana pediátrica y autora de éxito sobre cómo proteger los primeros años y los lazos entre adultos y niños ahora que la IA entra en la vida de los niños. Escrito para madres y padres. Julio de 2026 (en inglés)."
+  ],
+  [
+   "Co-Existence (Ethan Mollick)",
+   "https://www.penguinrandomhouse.com/books/813026/co-existence-by-ethan-mollick/",
+   "El profesor de Wharton autor de Co-Intelligence explica cómo vivir y trabajar junto a una IA que a veces es más lista que nosotros, sin perder nuestro criterio ni nuestra voz. Práctico y muchas veces divertido. Octubre de 2026 (en inglés)."
+  ],
+  [
+   "I Am Not a Robot (Joanna Stern)",
+   "https://bookshop.org/p/books/i-am-not-a-robot-my-year-using-ai-to-do-almost-everything-joanna-stern/f4f2bde5f7986a39",
+   "Una periodista de tecnología pasa un año dejando que la IA maneje todo lo posible de su vida, desde autos sin conductor hasta chatbots de compañía. Divertido, honesto y claro sobre lo que funciona y lo que no. Mayo de 2026 (en inglés)."
+  ],
+  [
+   "Smart and Capable (Jennifer Keys Adair)",
+   "https://www.beacon.org/Smart-and-Capable-P2558.aspx",
+   "Una investigadora de la primera infancia muestra cómo los niños desarrollan su capacidad de actuar explorando, cuidando a otros y resolviendo conflictos con las personas que los rodean. Diciembre de 2026 (en inglés)."
+  ],
+  [
+   "Disciplines of Hope (Bob Johansen, Andy Doyle and Jeremy Kirshbaum)",
+   "https://disciplinesofhope.com/",
+   "Un futurista, un obispo y un ingeniero de IA explican cómo los líderes pueden construir una esperanza confiable en tiempos de ansiedad, con ayuda de la fe y la IA. Noviembre de 2026 (en inglés)."
+  ]
+ ],
+ "Sitios web": [
+  [
+   "Elements of AI",
+   "https://www.elementsofai.com/es/",
+   "Un curso gratuito en línea de la Universidad de Helsinki para cualquier persona con curiosidad por la IA. No requiere matemáticas ni programación. Disponible en español."
+  ],
+  [
+   "LearnFree: AI Skills & Learning",
+   "https://www.learnfree.org/explore/ai-skills-and-learning",
+   "Lecciones y videos cortos, gratuitos y sencillos, sobre lo que la IA puede hacer, dónde falla y qué riesgos trae (en inglés). Antes se llamaba GCFGlobal."
+  ],
+  [
+   "AI and Faith",
+   "https://aiandfaith.org/",
+   "Una red interreligiosa mundial de líderes de fe, académicos y tecnólogos. Artículos, un pódcast y un boletín mensual, con recursos organizados por tradición de fe (en inglés)."
+  ],
+  [
+   "Family Online Safety Institute: A Parent’s Guide to Digital Safety",
+   "https://fosi.org/a-parents-guide-to-digital-safety/",
+   "Consejos prácticos para padres y abuelos, incluido cómo hablar con los niños sobre los chatbots de IA."
+  ],
+  [
+   "AI and the Essentialness of Embodiment (Noreen Herzfeld)",
+   "https://scienceforthechurch.org/2024/01/30/ai-and-the-essentialness-of-embodiment-an-interview-with-noreen-herzfeld/",
+   "Una teóloga que también es científica de la computación explica por qué estar presentes con nuestro cuerpo importa para la fe y la amistad."
+  ],
+  [
+   "Anatomy of an AI System (Kate Crawford y Vladan Joler)",
+   "https://anatomyof.ai/",
+   "Un gran mapa visual de los trabajadores, la energía y los materiales detrás de un aparato de IA cotidiano."
+  ],
+  [
+   "Omissive Bias in Religious Representation (CEFE-AI)",
+   "https://arxiv.org/abs/2605.24319",
+   "El artículo de investigación detrás del AllFaith Benchmark. Pone a prueba 150 preguntas cotidianas sobre el duelo, el perdón, la familia y la honestidad para ver con qué frecuencia la IA incluye una perspectiva de fe (en inglés)."
+  ],
+  [
+   "When AI Takes Sides on Questions of Faith (CEFE-AI)",
+   "https://arxiv.org/abs/2605.22975",
+   "Un estudio de mayo de 2026 sobre 20 modelos de IA que aconsejan a personas que piensan cambiar de fe. Los modelos no trataron igual a todas las tradiciones. Tendían a favorecer a algunas y desanimar otras (en inglés)."
+  ],
+  [
+   "The Invisible Work of AI (Notre Dame-IBM Tech Ethics Lab)",
+   "https://ethics.nd.edu/news-and-events/news/ai-is-creating-new-forms-of-invisible-work-notre-dame-ibm-tech-ethics-lab-finds/",
+   "Un resumen de septiembre de 2026 de talleres con mandos medios y altos directivos. La IA suma trabajo que no figura en ninguna lista, como revisar lo que produce y coordinar equipos, y gran parte recae en los mandos medios. Los directivos también temen perder la mentoría que esos mandos ofrecen (en inglés)."
+  ],
+  [
+   "A Comprehensive Report on Teens, Tweens, and AI (Common Sense Media)",
+   "https://about.commonsensemedia.org/research/reports/comprehensive-report-teens-tweens-and-ai",
+   "Una encuesta de junio de 2026 a más de 1,000 niños y jóvenes de 9 a 17 años sobre cómo usan la IA. Casi la mitad nunca ha hablado con sus padres sobre la seguridad en la IA. Un buen punto de partida para conversar en familia (en inglés)."
+  ],
+  [
+   "Teens and Screens (UCLA Center for Scholars & Storytellers)",
+   "https://www.scholarsandstorytellers.com/teens-and-screens",
+   "Una encuesta anual a unos 1,500 jóvenes de 10 a 24 años sobre lo que buscan en películas, series, videojuegos, redes sociales e IA. El informe de 2026 muestra que quieren historias esperanzadoras, amistades cercanas y personajes con vidas parecidas a las suyas (en inglés)."
+  ],
+  [
+   "Faith Focused Tech",
+   "https://faithfocusedtech.com/",
+   "La investigadora de medios Heidi A. Campbell ayuda a congregaciones, seminarios y organizaciones de fe a usar la IA de acuerdo con sus creencias. Ofrece un generador gratuito de políticas de IA para iglesias y libros electrónicos gratuitos, además de consultoría pagada (en inglés)."
+  ]
+ ],
+ "Substacks y blogs": [
+  [
+   "The Human Part (Peter Levenstrong)",
+   "https://thehumanpart.substack.com/p/i-would-never-baptize-an-ai",
+   "Un sacerdote episcopal escribe casi cada semana sobre la iglesia, la fe y la IA. Quiere que las iglesias sigan siendo lugares donde la gente se encuentra cara a cara. Empieza con “I Would Never Baptize an AI” (Nunca bautizaría a una IA), sobre por qué ni siquiera una máquina muy inteligente debe tratarse como persona. En inglés."
+  ],
+  [
+   "Thinking Freely (Nita Farahany)",
+   "https://nitafarahany.substack.com/p/five-last-minute-gifts-you-can-write",
+   "Una profesora de derecho de Duke escribe sobre nuestro derecho a pensar con libertad, a mantener privada nuestra mente y a cuidar nuestra atención, ahora que la tecnología aprende a leer y moldear el cerebro. Muchas publicaciones son solo para suscriptores de pago. Empieza con “Five Last-Minute Gifts You Can Write in a Card” (Cinco regalos de último momento que puedes escribir en una tarjeta), ideas sencillas para dar a alguien toda tu atención y espacio para pensar. En inglés."
+  ],
+  [
+   "The Golden Hour (Anya Kamenetz)",
+   "https://thegoldenhour.substack.com/p/ai-is-threatening-human-agency",
+   "Una ex periodista de educación de NPR escribe sobre los niños, la salud mental, el clima y la tecnología. Empieza con “AI Is Threatening Human Agency. We Can Only Respond Together” (La IA amenaza nuestra capacidad de decidir. Solo podemos responder juntos), sobre cómo esa capacidad nace de nuestras relaciones. En inglés."
+  ],
+  [
+   "Only Dead Fish (Neil Perkin)",
+   "https://onlydeadfish.substack.com/p/fish-food-716-resilience-lives-in",
+   "Un boletín semanal sobre los negocios, el trabajo y cómo la IA los está cambiando. Empieza con “Fish Food 716: Resilience Lives in the Boring Bits” (La resiliencia vive en lo aburrido), sobre cómo dejar el trabajo de rutina a la IA puede debilitar el saber compartido que mantiene unido a un equipo. En inglés."
+  ],
+  [
+   "Old Raven’s Table (obispo Andy Doyle)",
+   "https://cadoyle.substack.com/p/the-bread-god-never-made",
+   "El obispo de Texas escribe sobre la fe, el trabajo y la justicia, incluida la IA y la economía de los trabajos por encargo. Este año comenzó una serie sobre la dignidad del trabajo. Empieza con “The Bread God Never Made” (El pan que Dios nunca hizo), el primer ensayo de esa serie. En inglés."
+  ],
+  [
+   "Living Dharma (Shoukei Matsumoto)",
+   "https://www.living-dharma.com/p/my-dharmamd",
+   "Un monje budista japonés escribe sobre el budismo en la vida diaria, incluido cómo vivir con sabiduría junto a la IA. Empieza con “my-dharma.md”, una guía breve que escribió para que sus conversaciones diarias con la IA fueran parte de su práctica. La comparte para que cada lector escriba la suya. En inglés."
+  ],
+  [
+   "The Human Delta (Meghan Sullivan)",
+   "https://aidelta.substack.com/p/whats-love-got-to-do-with-it",
+   "Un boletín del Instituto de Ética y Bien Común de la Universidad de Notre Dame, dirigido por la filósofa Meghan Sullivan. Sus autores se preguntan cómo mantener la dignidad humana y el bien común en el centro de la IA. Empieza con “What’s Love Got to Do With IT” (¿Qué tiene que ver el amor con la tecnología?), donde Adam Gustine sostiene que el amor puede hacer más por el bien común que cualquier tecnología. En inglés."
+  ],
+  [
+   "Connection Error (Julia Freeland Fisher)",
+   "https://juliafreelandfisher.substack.com/p/what-were-reaching-for-in-each-otherand",
+   "Una investigadora del Clayton Christensen Institute escribe sobre los compañeros de IA y lo que significan para amigos y familias. Empieza con “What We’re Reaching For in Each Other, and in AI” (Lo que buscamos en los demás, y en la IA), sobre por qué la gente recurre a la IA en momentos difíciles y por qué las otras personas deben ir primero. En inglés."
+  ],
+  [
+   "AI as Normal Technology (Arvind Narayanan y Sayash Kapoor)",
+   "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+   "Dos informáticos de Princeton revisan la evidencia sobre lo que la IA de verdad está haciendo al trabajo y a la sociedad, y responden a las exageraciones. Empieza con “The Missing Quadrant in Responses to AI” (El cuadrante que falta en las respuestas a la IA), sobre por qué la IA cambiará la sociedad solo tan rápido como las personas y las instituciones puedan adaptarse. En inglés."
+  ]
+ ],
+ "Industria de la IA": [
+  [
+   "Kevin Kelly",
+   "https://kk.org/",
+   "Uno de los editores fundadores de Wired, que escribe sobre hacia dónde va la tecnología, incluida la IA, a largo plazo. Su mirada es amplia y esperanzada (en inglés)."
+  ],
+  [
+   "One Useful Thing (Ethan Mollick)",
+   "https://www.oneusefulthing.org/",
+   "Un profesor de Wharton sobre lo que la IA puede y no puede hacer hoy, y lo que significa para el trabajo, la escuela y la vida diaria (en inglés)."
+  ],
+  [
+   "The Software Singularity (Boris Cherny)",
+   "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "El ingeniero que creó Claude Code en Anthropic sostiene que la IA ya escribe la mayor parte del código, así que lo difícil es decidir qué construir. Es la mirada de alguien de dentro, y las cifras son de su propia empresa (en inglés)."
+  ],
+  [
+   "Marcus on AI (Gary Marcus)",
+   "https://garymarcus.substack.com/",
+   "Un científico cognitivo y escéptico conocido que cuestiona las exageraciones de la industria y pregunta qué pueden hacer de verdad los sistemas de IA actuales (en inglés)."
+  ],
+  [
+   "Fei-Fei Li",
+   "https://hai.stanford.edu/people/fei-fei-li",
+   "Una científica de la computación de Stanford, pionera de la IA moderna, que sostiene que la tecnología debe servir a las personas, a sus comunidades y a la sociedad. Dirige el Instituto de IA Centrada en el Ser Humano de Stanford (en inglés)."
+  ],
+  [
+   "AI Breakfast",
+   "https://aibreakfast.beehiiv.com/subscribe",
+   "Un resumen breve y frecuente de nuevos proyectos, productos y noticias de IA, para mantenerse al día sin leerlo todo (en inglés)."
+  ]
+ ],
+ "Pódcasts": [
+  [
+   "Your Undivided Attention",
+   "https://www.humanetech.com/podcast/echo-chambers-of-one-companion-ai-and-the-future-of-human-connection",
+   "Empieza con el episodio “Echo Chambers of One”, sobre los compañeros de IA y la conexión humana."
+  ],
+  [
+   "Belief in the Future",
+   "https://www.beliefinthefuture.com/",
+   "David Zvi Kalman conversa sobre tecnología y religión, incluidas la IA, la muerte y el sentido de la vida, desde la tradición judía y otras."
+  ],
+  [
+   "AI and Faith",
+   "https://aiandfaith.org/aif-podcast/religious-voices-and-responsible-ai-curriculum-sharing-muslim-perspectives/",
+   "Líderes de fe, académicos y tecnólogos de muchas tradiciones religiosas conversan sobre la IA, la dignidad humana, la vida espiritual y la responsabilidad. Empieza con “Religious Voices and Responsible AI Curriculum: Sharing Muslim Perspectives” (en inglés)."
+  ],
+  [
+   "On Being with Krista Tippett",
+   "https://onbeing.org/programs/sherry-turkle-alive-enough-reflecting-on-our-technology/",
+   "Conversaciones sobre el sentido, la sabiduría y las relaciones que dejan espacio para preguntas profundas sobre lo que significa ser humanos. Empieza con Sherry Turkle en “Alive Enough? Reflecting on Our Technology” (en inglés)."
+  ],
+  [
+   "Parenting in the Screen Age",
+   "https://www.screenagersmovie.com/podcasts/how-to-talk-to-teens-about-ai",
+   "La médica y cineasta Delaney Ruston conversa con padres, jóvenes y expertos sobre la vida digital, los compañeros de IA y los límites sanos. Empieza con “How to Talk to Teens About AI”, con Lisa Damour (en inglés)."
+  ],
+  [
+   "The Good Robot",
+   "https://www.thegoodrobot.co.uk/post/live-from-the-victoria-albert-museum-disability-design",
+   "Las investigadoras Eleanor Drage y Kerry McInerney hablan sobre el cuidado, la discapacidad, la desigualdad y quién paga los costos de la IA. Empieza con “Disability & Design”, grabado en vivo en el Victoria & Albert Museum (en inglés)."
+  ],
+  [
+   "Tech Won’t Save Us",
+   "https://techwontsave.us/episode/349_brazils_data_center_boom_is_enabled_by_renewables_firms_w_lais_martins",
+   "Paris Marx analiza cómo la industria tecnológica afecta a trabajadores y comunidades, y cómo la gente responde. Empieza con Laís Martins sobre el auge de los centros de datos en Brasil (en inglés)."
+  ],
+  [
+   "Tech Policy Press",
+   "https://www.techpolicy.press/researchers-map-the-human-rights-risks-of-large-language-models/",
+   "Justin Hendrix conversa con investigadores, defensores y responsables de políticas públicas sobre la tecnología, la democracia, la igualdad y los derechos humanos en el mundo. Empieza con “Researchers Map the Human Rights Risks of Large Language Models” (en inglés)."
+  ]
+ ],
+ "Personas": [
+  [
+   "Mariann Edgar Budde",
+   "https://pcusa.org/news-storytelling/news/2026/9/8/human-courage-hour",
+   "La obispa episcopal de Washington habla sobre la valentía y la presencia fiel cuando el futuro no está claro."
+  ],
+  [
+   "Joy Buolamwini",
+   "https://www.unmasking.ai/",
+   "La autora de Unmasking AI muestra cómo el sesgo puede quedar dentro de la IA y por qué debemos preguntar a quién se deja fuera."
+  ],
+  [
+   "Jonny Baker y David Cotterill",
+   "https://jonny-baker.com/2025/12/fringe-dweller-coming-soon.html",
+   "Fringe Dweller ofrece reflexiones bíblicas y prácticas espirituales basadas en los encuentros de Jesús con personas en los márgenes."
+  ],
+  [
+   "Mackenzie Roberts",
+   "https://www.mvskokemedia.com/muskogee-residents-learn-how-to-fight-data-centers/",
+   "Activista mvskoke cuyo trabajo pregunta quién tiene voz cuando llega un centro de datos al pueblo, y quién paga los costos."
+  ],
+  [
+   "Papa León XIV",
+   "https://www.vaticannews.va/en/pope/news/2026-05/pope-leo-xiv-encyclical-magnifica-humanitas-ai.html",
+   "Una breve introducción a Magnifica Humanitas, su carta de 2026 sobre la dignidad humana, la justicia y la IA."
+  ]
+ ]
 };
 var T={all:"Todo",openAll:"Abrir todo",closeAll:"Cerrar todo",termCount:(n,t)=>`${n} de ${t} términos`,playVideo:"Ver video",filmSite:"Visitar el sitio de la película",startMinute:"Empezar un minuto",stop:"Detener",amen:"Amén",
   copied:"Copiado. Compártelo con alguien.",promptCopied:"Copiado. Pégalo en Gemini, ChatGPT o Claude.",copyBlocked:"No se pudo copiar aquí. Selecciona el texto y cópialo tú mismo.",
