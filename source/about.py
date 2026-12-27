@@ -46,5 +46,5 @@ def block(lang):
             f'    <div class="amain"><span class="kicker">{c["k"]}</span><h2 id="about-h">{c["h"]}</h2><p class="big">{c["big"]}</p>{body}'
             f'</div>\n    <div class="ameta"><dl>{facts}</dl><a class="btn ghost" href="https://bobcarlton.me"{X}>{c["btn"]}</a></div>\n  </div>\n'
             f'  <div class="wrap"><div class="aaudio" id="aaudio" hidden><div class="aaudio-t"><p class="aaudio-k">{c["audio"]["k"]}</p><h3>{c["audio"]["h"]}</h3><p>{c["audio"]["p"]}</p></div>'
-            f'<div class="aaudio-p"><audio controls controlslist="nodownload noplaybackrate" preload="none" src="audio/reclaiming-human-agency.m4a"></audio></div></div></div>\n'
+            f'<div class="aaudio-p"><audio controls controlslist="nodownload noplaybackrate" preload="none" src="reclaiming-human-agency.m4a"></audio></div></div></div>\n'
             f'  <div class="wrap afine">{fine}</div>\n</section>')
