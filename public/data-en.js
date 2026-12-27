@@ -515,9 +515,9 @@ var R={
    "Harvard researchers studying how AI affects young people’s learning, growth, choices and wellbeing. Announced in July 2026, they are also building better ways to test AI for kids’ safety."
   ],
   [
-   "Reconnect Movement",
-   "https://reconnectmovement.org/",
-   "A student-started network of phone-free clubs in schools and communities. As screens and chatbots compete for young people’s time, these clubs give them a place to make friends and connect in person."
+   "Fairplay",
+   "https://fairplayforkids.org/pf/aitoyadvisory/",
+   "A children’s advocacy nonprofit that works to protect kids from harmful marketing and Big Tech. Its campaign against AI toys warns parents about chatbot toys and asks stores to stop selling them."
   ]
  ],
  "Statements from faith groups": [

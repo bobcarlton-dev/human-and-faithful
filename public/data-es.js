@@ -516,9 +516,9 @@ var R={
    "Investigadores de Harvard que estudian cómo la IA afecta el aprendizaje, el crecimiento, las decisiones y el bienestar de los jóvenes. Anunciada en julio de 2026, la iniciativa también crea mejores formas de probar la IA para proteger a los niños. En inglés."
   ],
   [
-   "Reconnect Movement",
-   "https://reconnectmovement.org/",
-   "Una red de clubes sin teléfonos, creada por estudiantes, en escuelas y comunidades. Mientras las pantallas y los chatbots compiten por el tiempo de los jóvenes, estos clubes les dan un lugar para hacer amigos y convivir en persona."
+   "Fairplay",
+   "https://fairplayforkids.org/pf/aitoyadvisory/",
+   "Una organización sin fines de lucro que defiende a los niños del marketing dañino y de las grandes empresas tecnológicas. Su campaña contra los juguetes con IA advierte a los padres sobre los juguetes con chatbot y pide a las tiendas que dejen de venderlos. En inglés."
   ]
  ],
  "Declaraciones de grupos de fe": [
