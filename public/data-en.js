@@ -658,6 +658,11 @@ var R={
    "A weekly newsletter on business, work and how AI is changing them. Start with “Fish Food 716: Resilience Lives in the Boring Bits,” on how handing routine work to AI can weaken the shared know-how that holds a team together."
   ],
   [
+   "After Babel (Jonathan Haidt)",
+   "https://www.afterbabel.com/p/its-time-to-recall-ai-toys",
+   "Social psychologist Jonathan Haidt, author of The Anxious Generation, and his team write about how phones, social media and AI shape childhood, with guest posts from researchers. Start with “It Is Time to Recall AI Toys,” on why chatbot toys are a poor stand-in for real friends. Its opening describes some disturbing things these toys said to children."
+  ],
+  [
    "Old Raven’s Table (Bishop Andy Doyle)",
    "https://cadoyle.substack.com/p/the-bread-god-never-made",
    "The Bishop of Texas writes about faith, work and justice, including AI and the gig economy. This year he began a series on the dignity of work. Start with “The Bread God Never Made,” the first essay in that series."
@@ -673,9 +678,19 @@ var R={
    "A newsletter from the University of Notre Dame’s Institute for Ethics and the Common Good, led by philosopher Meghan Sullivan. Its writers ask how to keep human dignity and the common good at the center of AI. Start with “What’s Love Got to Do With IT,” Adam Gustine’s case that love can do more for the common good than any technology."
   ],
   [
+   "The Intrinsic Perspective (Erik Hoel)",
+   "https://www.theintrinsicperspective.com/p/on-the-day-the-riemann-hypothesis",
+   "A neuroscientist and novelist writes about the mind, consciousness and what AI means for human culture. Some posts are for paid subscribers. Start with “On the Day the Riemann Hypothesis Fell to AI, I Took My Son for a Walk,” a short essay about a walk with his young son on a day of big AI news."
+  ],
+  [
    "Connection Error (Julia Freeland Fisher)",
    "https://juliafreelandfisher.substack.com/p/what-were-reaching-for-in-each-otherand",
    "A researcher at the Clayton Christensen Institute writes about AI companions and what they mean for friends and families. Start with “What We’re Reaching For in Each Other, and in AI,” on why people turn to AI in hard moments and why other people should come first."
+  ],
+  [
+   "Sinéad Bovell",
+   "https://sineadbovell.substack.com/p/the-rise-of-systems-thinking-5f5",
+   "A futurist who looks at new technology through a human lens and what it means for daily life and work. Start with “The Rise of Systems Thinking,” on why a world changed by AI will reward people who can see how the parts connect."
   ],
   [
    "AI as Normal Technology (Arvind Narayanan and Sayash Kapoor)",

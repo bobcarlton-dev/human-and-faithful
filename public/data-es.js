@@ -659,6 +659,11 @@ var R={
    "Un boletín semanal sobre los negocios, el trabajo y cómo la IA los está cambiando. Empieza con “Fish Food 716: Resilience Lives in the Boring Bits” (La resiliencia vive en lo aburrido), sobre cómo dejar el trabajo de rutina a la IA puede debilitar el saber compartido que mantiene unido a un equipo. En inglés."
   ],
   [
+   "After Babel (Jonathan Haidt)",
+   "https://www.afterbabel.com/p/its-time-to-recall-ai-toys",
+   "El psicólogo social Jonathan Haidt, autor de La generación ansiosa, y su equipo escriben sobre cómo los teléfonos, las redes sociales y la IA moldean la infancia, con artículos de otros investigadores. Empieza con “It Is Time to Recall AI Toys” (Es hora de retirar los juguetes con IA), sobre por qué los juguetes con chatbot no reemplazan a los amigos de verdad. Al inicio describe cosas perturbadoras que estos juguetes dijeron a niños. En inglés."
+  ],
+  [
    "Old Raven’s Table (obispo Andy Doyle)",
    "https://cadoyle.substack.com/p/the-bread-god-never-made",
    "El obispo de Texas escribe sobre la fe, el trabajo y la justicia, incluida la IA y la economía de los trabajos por encargo. Este año comenzó una serie sobre la dignidad del trabajo. Empieza con “The Bread God Never Made” (El pan que Dios nunca hizo), el primer ensayo de esa serie. En inglés."
@@ -674,9 +679,19 @@ var R={
    "Un boletín del Instituto de Ética y Bien Común de la Universidad de Notre Dame, dirigido por la filósofa Meghan Sullivan. Sus autores se preguntan cómo mantener la dignidad humana y el bien común en el centro de la IA. Empieza con “What’s Love Got to Do With IT” (¿Qué tiene que ver el amor con la tecnología?), donde Adam Gustine sostiene que el amor puede hacer más por el bien común que cualquier tecnología. En inglés."
   ],
   [
+   "The Intrinsic Perspective (Erik Hoel)",
+   "https://www.theintrinsicperspective.com/p/on-the-day-the-riemann-hypothesis",
+   "Un neurocientífico y novelista escribe sobre la mente, la conciencia y lo que la IA significa para la cultura humana. Algunas publicaciones son solo para suscriptores de pago. Empieza con “On the Day the Riemann Hypothesis Fell to AI, I Took My Son for a Walk” (El día que la IA resolvió la hipótesis de Riemann, salí a caminar con mi hijo), un ensayo breve sobre un paseo con su hijo pequeño en un día de grandes noticias sobre la IA. En inglés."
+  ],
+  [
    "Connection Error (Julia Freeland Fisher)",
    "https://juliafreelandfisher.substack.com/p/what-were-reaching-for-in-each-otherand",
    "Una investigadora del Clayton Christensen Institute escribe sobre los compañeros de IA y lo que significan para amigos y familias. Empieza con “What We’re Reaching For in Each Other, and in AI” (Lo que buscamos en los demás, y en la IA), sobre por qué la gente recurre a la IA en momentos difíciles y por qué las otras personas deben ir primero. En inglés."
+  ],
+  [
+   "Sinéad Bovell",
+   "https://sineadbovell.substack.com/p/the-rise-of-systems-thinking-5f5",
+   "Una futurista que mira la nueva tecnología con una mirada humana y lo que significa para la vida diaria y el trabajo. Empieza con “The Rise of Systems Thinking” (El auge del pensamiento sistémico), sobre por qué un mundo cambiado por la IA premiará a quienes saben ver cómo se conectan las partes. En inglés."
   ],
   [
    "AI as Normal Technology (Arvind Narayanan y Sayash Kapoor)",
