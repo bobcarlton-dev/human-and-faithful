@@ -161,11 +161,12 @@
     out.className='fmsg';
     if(!live){out.textContent=T.notLive;return}
     const btn=form.querySelector('button[type=submit]');btn.disabled=true;out.textContent=T.sending;
-    try{const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...data,lang:document.documentElement.lang})});
-      if(!r.ok)throw new Error(r.status);form.reset();out.className='fmsg ok';out.textContent=url.includes('subscribe')?T.subscribed:T.suggested}
+    try{const sub=url===SUB;const r=await fetch(url,{method:'POST',headers:{'Content-Type':sub?'text/plain;charset=utf-8':'application/json'},body:JSON.stringify({...data,lang:document.documentElement.lang})});
+      if(sub){const j=await r.json().catch(()=>({}));if(!j.ok)throw new Error('signup')}
+      if(!r.ok)throw new Error(r.status);form.reset();out.className='fmsg ok';out.textContent=url===SUB?T.subscribed:T.suggested}
     catch(err){
       // No server yet: hand the message to the visitor's own email app instead.
-      const sub=url.includes('subscribe');
+      const sub=url===SUB;
       const lines=sub?[T.mailSubBody,'',data.name||'',data.email||'']:[T.mailSugBody,'',(T.mailWhat||'What')+': '+(data.title||''),(T.mailLink||'Link')+': '+(data.link||''),(T.mailWhy||'Why')+': '+(data.why||''),'',data.email||''];
       location.href='mailto:bob@humanandfaithful.ai?subject='+encodeURIComponent(sub?T.mailSubSubject:T.mailSugSubject)+'&body='+encodeURIComponent(lines.join('\n').trim());
       out.className='fmsg ok';out.textContent=T.mailOpened}
@@ -175,8 +176,10 @@
   // Cloudflare Web Analytics: cookie-free visit counts, only on the live site.
   if(/(^|\.)humanandfaithful\.ai$/.test(location.hostname)){const b=document.createElement('script');b.defer=true;b.src='https://static.cloudflareinsights.com/beacon.min.js';b.setAttribute('data-cf-beacon','{"token":"1879247ac71c46c9a501fa0b0530c69a"}');document.head.appendChild(b)}
   const API=/(^|\.)humanandfaithful\.ai$/.test(location.hostname)?'https://api.humanandfaithful.ai':'';
+  // Email signups go to a Google Apps Script that logs them in Bob's Google Sheet and sends a welcome email from his Gmail.
+  const SUB='https://script.google.com/macros/s/AKfycbzg1h5baGgkeUw7Oxv7feyzhWgiZUZhSfn1UiT1S8htXayP9LJFHKCO3GXcC1HYf5FZag/exec';
   if($('suggest'))send($('suggest'),API+'/api/suggest',$('smsg'));
-  if($('subscribe'))send($('subscribe'),API+'/api/subscribe',$('submsg'));
+  if($('subscribe'))send($('subscribe'),SUB,$('submsg'));
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-print]');if(!b)return;const g=document.getElementById(b.dataset.print);if(!g)return;
   let box=document.getElementById('printbox');if(!box){box=document.createElement('div');box.id='printbox';document.body.appendChild(box)}
