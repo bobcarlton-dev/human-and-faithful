@@ -1,7 +1,6 @@
 # "Faith communities are helping shape AI" + "Try it together" on the home page. block(lang) -> <section id="shape">.
 X = ' target="_blank" rel="noopener"'
-ROME = 'https://www.romecall.org/'
-VAT = 'https://press.vatican.va/content/salastampa/en/info/2024/07/10/240710a.html'
+SAP = 'https://stopaipersonhood.org/'
 CEFE = 'https://cefeai.org/'
 AIF = 'https://aiandfaith.org/'
 CHLOE = 'https://www.chloesl.com/'
@@ -11,9 +10,9 @@ T = {
 'en': dict(k='Faith and the future of AI', h='Faith communities are helping shape AI',
   p='People of faith aren’t only reacting to AI. Some are helping decide how it’s built, tested and held to account.',
   items=[
-   ('A pledge across traditions', f'In 2020 the Vatican’s Pontifical Academy for Life signed the <a href="{ROME}"{X}>Rome Call for AI Ethics</a> with Microsoft and IBM. In 2024, leaders of <a href="{VAT}"{X}>eleven world religions</a> added their names in Hiroshima. Signers agree that AI must not discriminate and that someone must always answer for what a machine does.'),
+   ('A pledge across traditions', f'In December 2026, Catholic, evangelical, Muslim, Jewish and Buddhist leaders signed <a href="{SAP}"{X}>Against Personhood for AI</a>. They agree AI is a made thing and should never pose as a person.'),
    ('Testing how AI treats faith', f'<a href="{CEFE}"{X}>CEFE-AI</a>, a group of universities led by BYU, built the AllFaith Benchmark. It tests whether AI leaves faith out of everyday advice or favors some faiths over others.'),
-   ('A network across traditions', f'<a href="{AIF}"{X}>AI and Faith</a> brings religious scholars, ethicists and technologists from many traditions into the public conversation about AI.'),
+   ('A network across traditions', f'<a href="{AIF}"{X}>AI and Faith</a> is a network of religious scholars, ethicists and technologists from many traditions. Together they bring faith into the public conversation about AI.'),
    ('Wisdom traditions inside AI companies', f'Some AI companies now ask religious and philosophical traditions for help. At Anthropic, <a href="{CHLOE}"{X}>Chloe S. Lubinski</a> leads research and partnerships with the world’s wisdom traditions.'),
   ],
   th='Try it together',
@@ -26,9 +25,9 @@ T = {
 'es': dict(k='La fe y el futuro de la IA', h='Las comunidades de fe ayudan a dar forma a la IA',
   p='Las personas de fe no solo reaccionan ante la IA. Algunas ayudan a decidir cómo se construye, cómo se prueba y quién responde por ella.',
   items=[
-   ('Un compromiso entre tradiciones', f'En 2020, la Pontificia Academia para la Vida del Vaticano firmó el <a href="{ROME}"{X}>Llamado de Roma por una ética de la IA</a> (en inglés) junto con Microsoft e IBM. En 2024, líderes de <a href="{VAT}"{X}>once religiones del mundo</a> (en inglés) se sumaron en Hiroshima. Quienes firman acuerdan que la IA no debe discriminar y que siempre alguien debe responder por lo que hace una máquina.'),
+   ('Un compromiso entre tradiciones', f'En diciembre de 2026, líderes católicos, evangélicos, musulmanes, judíos y budistas firmaron <a href="{SAP}"{X}>Against Personhood for AI</a> (en inglés). Coinciden en que la IA es algo hecho por personas y nunca debe hacerse pasar por una persona.'),
    ('Probar cómo trata la IA a la fe', f'<a href="{CEFE}"{X}>CEFE-AI</a> (en inglés), un grupo de universidades dirigido por BYU, creó el AllFaith Benchmark. Prueba si la IA deja fuera la fe en los consejos diarios o favorece a unas religiones sobre otras.'),
-   ('Una red entre tradiciones', f'<a href="{AIF}"{X}>AI and Faith</a> (en inglés) reúne a estudiosos de la religión, especialistas en ética y tecnólogos de muchas tradiciones en la conversación pública sobre la IA.'),
+   ('Una red entre tradiciones', f'<a href="{AIF}"{X}>AI and Faith</a> (en inglés) es una red de estudiosos de la religión, especialistas en ética y tecnólogos de muchas tradiciones. Juntos llevan la fe a la conversación pública sobre la IA.'),
    ('Tradiciones de sabiduría dentro de empresas de IA', f'Algunas empresas de IA ya piden ayuda a tradiciones religiosas y filosóficas. En Anthropic, <a href="{CHLOE}"{X}>Chloe S. Lubinski</a> (en inglés) dirige la investigación y las alianzas con las tradiciones de sabiduría del mundo.'),
   ],
   th='Pruébenlo juntos',
