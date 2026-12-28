@@ -791,3 +791,6 @@ a.move:hover .ph{filter:brightness(1.05)}
 .amedia .akey,.amedia .aaudio{margin-top:0;grid-template-columns:minmax(0,1fr);align-content:start;align-items:start;gap:18px;padding:clamp(22px,2.6vw,30px)}
 .amedia .aaudio-p{align-self:end}
 @media(max-width:860px){.amedia{grid-template-columns:minmax(0,1fr)}}
+.aimg{aspect-ratio:16/9;border-radius:12px;border:1px solid var(--line)}
+.aimg figcaption{opacity:0;transition:opacity .2s}.aimg:hover figcaption,.aimg:focus-within figcaption{opacity:1}
+@media(hover:none){.aimg figcaption{opacity:1;font-size:10.5px;padding:2px 7px}}
