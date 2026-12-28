@@ -6,7 +6,7 @@ PAIRS={'index':'es','checklist':'es-checklist','questions':'es-questions','tradi
 DESC={
  'index':"A place for anyone seeking wisdom, practical guidance and human connection as we navigate life in an age of AI. Free guides, practices and prayers from many faith traditions, curated by Bob Carlton.",
  'everyday-life':"Short reads on AI in everyday life, including friendship and loneliness, parenting, work and purpose, grief and caregiving, with questions and one thing to try.",
- 'what-would-you-do':"Ten short stories about everyday choices with AI, such as a condolence note or a borrowed prayer, with questions for reflection and no single right answer.",
+ 'what-would-you-do':"Eleven short stories about everyday choices with AI, such as a condolence note or a borrowed prayer, with questions for reflection and no single right answer.",
  'practices':"Thirteen simple practices for being human in an age of AI, like a walk without your phone or a handwritten note, each rooted in a faith tradition.",
  'conversations':"Printable conversation guides about AI for the dinner table, for grandparents and grandchildren, and for families who don't share the same beliefs.",
  'when-you-didnt-choose':"What to do when AI shapes a decision about you. Ask if AI was used, reach a person, protect your information and act with others.",
@@ -18,7 +18,7 @@ DESC={
  'library':"Trusted videos, books, websites, newsletters, podcasts and people on AI, faith and being human.",
  'es':"Un lugar para cualquiera que busque sabiduría, orientación práctica y conexión humana mientras aprendemos a vivir en la era de la IA. Guías, prácticas y oraciones gratuitas de muchas tradiciones de fe, seleccionadas por Bob Carlton.",
  'es-everyday-life':"Lecturas breves sobre la IA en la vida diaria, como la amistad y la soledad, la crianza, el trabajo, el duelo y el cuidado de otros, con preguntas y algo para probar.",
- 'es-what-would-you-do':"Diez historias breves sobre decisiones cotidianas con la IA, como una nota de pésame o una oración prestada, con preguntas y sin una sola respuesta correcta.",
+ 'es-what-would-you-do':"Once historias breves sobre decisiones cotidianas con la IA, como una nota de pésame o una oración prestada, con preguntas y sin una sola respuesta correcta.",
  'es-practices':"Trece prácticas sencillas para ser humanos en la era de la IA, como caminar sin el teléfono o escribir una nota a mano, cada una con raíces en una tradición de fe.",
  'es-conversations':"Guías para imprimir sobre la IA, para la mesa, para abuelos y nietos, y para familias que no comparten las mismas creencias.",
  'es-when-you-didnt-choose':"Qué hacer cuando la IA influye en una decisión sobre ti. Pregunta si se usó, habla con una persona, protege tu información y actúa con otros.",

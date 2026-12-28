@@ -20,6 +20,10 @@ ITEMS = {
    "Una política de testimonio social sobre justicia ambiental, consentimiento y responsabilidad de las empresas, con límites al uso de la IA en la predicación, la consejería y la dirección espiritual."],
  ],
  'baptist': [
+  ["Artificial Intelligence (resolution)", "National Association of Evangelicals", "October 2026", "resolution",
+   "https://www.nae.org/artificial-intelligence/", 0,
+   "Says every person bears God’s image and AI does not, so AI must never be treated as a person. Calls for honest design, human oversight and protection for children, families and workers.",
+   "Dice que cada persona lleva la imagen de Dios y la IA no, así que la IA nunca debe tratarse como persona. Pide un diseño honesto, supervisión humana y protección para los niños, las familias y los trabajadores."],
   ["On Artificial Intelligence and Emerging Technologies", "Southern Baptist Convention", "June 2023", "resolution",
    "https://www.sbc.net/resource-library/resolutions/on-artificial-intelligence-and-emerging-technologies/", 0,
    "Affirms that every person bears God’s image and is a moral agent, and calls for responsible, open development of AI.",
@@ -202,6 +206,7 @@ PERSON = [  # statements that take up what makes a person
  'https://www.sbc.net/resource-library/resolutions/on-artificial-intelligence-and-emerging-technologies/',
  'https://erlc.com/policy-content/artificial-intelligence-an-evangelical-statement-of-principles/',
  'https://stopaipersonhood.org/',
+ 'https://www.nae.org/artificial-intelligence/',
  'https://newsroom.churchofjesuschrist.org/article/elder-gong-faith-respect--moral-compass-artificial-intelligence',
  'https://www.oikoumene.org/news/can-machines-love-wcc-central-committee-moderator-addresses-the-question',
 ]
@@ -225,7 +230,8 @@ def section(lang):
             f'<p>{("Christian, Jewish, Muslim, Buddhist and interfaith groups have all published guidance on AI. We label each document by type, so you can tell a faith body’s official teaching from one leader’s reflection." if en else "Grupos cristianos, judíos, musulmanes, budistas e interreligiosos han publicado orientaciones sobre la IA. Indicamos el tipo de cada documento, para distinguir la enseñanza oficial de una comunidad de fe de la reflexión de un líder.")}</p></div>')
     agree_block = (f'<div class="agree"><h3>{"Questions many traditions are asking" if en else "Preguntas que muchas tradiciones se hacen"}</h3>'
                    f'<p>{("Read side by side, these documents keep returning to the same ten questions. They make good starting points for a small group." if en else "Leídos juntos, estos documentos vuelven una y otra vez a las mismas diez preguntas. Sirven bien para empezar una conversación en grupo.")}</p>'
-                   f'<ol class="agree-list">{agree}</ol></div>')
+                   f'<ol class="agree-list">{agree}</ol>'
+                   f'<p class="imago">{("Many Jewish and Christian documents root human dignity in Genesis 1:27, which says people are made in the image of God. Muslim teaching speaks of every person as honored by God (Quran 17:70)." if en else "Muchos documentos judíos y cristianos basan la dignidad humana en Génesis 1:27, que dice que las personas fueron creadas a imagen de Dios. La enseñanza musulmana habla de cada persona como honrada por Dios (Corán 17:70).")}</p></div>')
     tools = (f'<div class="ttools"><h3>{(f"{n} statements, by tradition" if en else f"{n} documentos, por tradición")}</h3>'
              f'<p class="tnote">{("A star marks eight good places to start. Most documents are in English." if en else "Una estrella marca ocho buenos lugares para empezar. La mayoría de los documentos están en inglés.")}</p>'
              f'<div class="chips" id="tchips"></div></div><div id="tgroups"></div>')

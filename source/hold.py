@@ -1,4 +1,6 @@
 # "What we hold onto" convictions section. block(lang)
+import trad
+N = sum(len(v) for v in trad.ITEMS.values())
 T = {
 'en': dict(slot='Photo', k='What we hold onto', h='Eight convictions for a fast-moving time',
   intro='However fast the news about AI changes, these help us stay steady. AI grows through choices people make about money, land and laws, so we can still shape it.',
@@ -12,7 +14,7 @@ T = {
    ('Confidences stay with people','When someone trusts us with their grief or a family worry, their story stays with us.'),
    ('Every tool has a cost','Ask who carries it, including neighbors of data centers and workers who were never asked.'),
   ],
-  trad='Christian, Jewish, Muslim, Buddhist and interfaith bodies have published 28 statements on AI, and they keep coming back to these themes. Researchers also ask whether AI treats people of faith fairly. Often it leaves faith out of its answers.',
+  trad=f'Christian, Jewish, Muslim, Buddhist and interfaith bodies have published {N} statements on AI, and they keep coming back to these themes. Researchers also ask whether AI treats people of faith fairly. Often it leaves faith out of its answers.',
   b1='See what faith traditions say →', b2='See the research ↗',
   more='See all eight convictions', less='Show fewer',
   sk='A statement across traditions', sh='Against Personhood for AI',
@@ -30,7 +32,7 @@ T = {
    ('Las confidencias se quedan entre personas','Cuando alguien nos confía su duelo o una preocupación familiar, su historia se queda con nosotros.'),
    ('Toda herramienta tiene un costo','Preguntemos quién lo paga, incluidos los vecinos de los centros de datos y los trabajadores a quienes nadie consultó.'),
   ],
-  trad='Organismos cristianos, judíos, musulmanes, budistas e interreligiosos han publicado 28 declaraciones sobre la IA, y vuelven una y otra vez a estos temas. También hay investigadores que se preguntan si la IA trata con justicia a las personas de fe. A menudo deja la fe fuera de sus respuestas.',
+  trad=f'Organismos cristianos, judíos, musulmanes, budistas e interreligiosos han publicado {N} declaraciones sobre la IA, y vuelven una y otra vez a estos temas. También hay investigadores que se preguntan si la IA trata con justicia a las personas de fe. A menudo deja la fe fuera de sus respuestas.',
   b1='Ver qué dicen las tradiciones de fe →', b2='Ver la investigación ↗',
   more='Ver las ocho convicciones', less='Ver menos',
   sk='Una declaración entre tradiciones', sh='Against Personhood for AI',
