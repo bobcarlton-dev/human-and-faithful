@@ -809,11 +809,13 @@ a.move:hover .ph{filter:brightness(1.05)}
 .sgitem{border-top:1px solid var(--line);padding:20px 0 22px}
 .sgitem h3{font:400 clamp(24px,2.3vw,29px)/1.15 var(--serif);margin:4px 0 8px}
 .sgitem p{margin:0 0 10px;font-size:17px}
-.sgtry{border-left:3px solid var(--coral);padding-left:12px}
-.sgtry b{color:var(--coral)}
-.sgtry a{white-space:nowrap}
-.sgsrc{font-size:13.5px!important;color:var(--soft)}
-.sgsrc a{color:inherit}
+.sgtry{background:var(--mist);border-radius:12px;padding:12px 16px 13px;margin:12px 0 10px}
+.sgtry span{display:block;font:700 11.5px/1 var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--coral);margin-bottom:6px}
+.sgtry p{margin:0 0 6px!important;font-size:16.5px}
+.sgtry a{font-weight:600;font-size:15px;color:var(--blue);text-decoration:none}
+.sgtry a:hover{text-decoration:underline}
+.sgsrc{font-size:13px!important;color:var(--soft);margin:0!important}
+.sgsrc a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}
 .sgextra{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:26px 0 22px}
 .sgextra>div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
 .sgstat{background:var(--navy)!important;color:#fff;border-color:var(--navy)!important}
@@ -827,6 +829,15 @@ a.move:hover .ph{filter:brightness(1.05)}
 .sgr span{font-weight:700;color:var(--coral);margin-right:4px}
 .sgprac>a{font-weight:700;color:var(--coral)}
 .sgarch ul{list-style:none;padding:0;margin:0;display:flex;gap:16px;flex-wrap:wrap}
+.sgreads{margin:26px 0 0;background:var(--mist);border-radius:var(--r);padding:clamp(20px,3vw,30px)}
+.sgreads h2{font:400 clamp(28px,3vw,36px)/1.1 var(--serif);margin:0 0 4px}
+.sgrp{margin:0 0 16px;color:var(--soft)}
+.sgrgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.sgrgrid h3{font:400 22px/1.2 var(--serif);margin:4px 0 4px}
+.sgrgrid h3 a{color:var(--ink);text-decoration:none}.sgrgrid h3 a:hover{text-decoration:underline}
+.sgby{font-size:14px!important;color:var(--soft);margin:0 0 6px!important}
+.sgrgrid p{margin:0;font-size:16px}
+@media(max-width:860px){.sgrgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:860px){.sggrid,.sgextra,.sgglance ol{grid-template-columns:minmax(0,1fr)}}
 @media print{.top,footer,.sgbtns,.sgarch,.skip,.skip-link{display:none!important}body{font-size:11.5px;line-height:1.4}.signal.sec{padding:0!important}.wrap{max-width:none!important;padding:0!important}
 .signal h1{font-size:40px}.sghead{padding-bottom:10px;margin-bottom:12px}.sghead p{font-size:12px}

@@ -3,6 +3,7 @@
 import re, html
 D = '/home/claude/human-and-faithful/'
 X = ' target="_blank" rel="noopener"'
+SITE = 'https://humanandfaithful.ai/'
 
 ISSUES = [  # newest first
 {
@@ -44,7 +45,15 @@ ISSUES = [  # newest first
     'Find out whether a data center is planned near you, and who will decide.', 'everyday-life.html#l-datacenter', 'Data centers next door',
     [('North Dakota Monitor', 'https://www.newsfromthestates.com/article/mandan-voters-adopt-ban-large-scale-data-centers', 'Dec 15')]),
   ],
-  stat=('2 million+', 'US Character.AI accounts registered to minors, out of about 21 million US accounts, by state attorneys general’s count', 'Futurism', 'https://futurism.com/artificial-intelligence/court-bankrupt-characterai-chinese-american'),
+  reads=[
+   ('AI Is Threatening Human Agency. We Can Only Respond Together.', 'Anya Kamenetz', 'The Golden Hour', 'Dec 24', 'https://thegoldenhour.substack.com/p/ai-is-threatening-human-agency',
+    'Kamenetz starts with Merriam-Webster’s word of the year and turns to research on how young children learn. Children build agency in groups, she writes, and grown-ups do too. So our answer to AI has to be a shared one.'),
+   ('It Is Time to Recall AI Toys', 'Gaia Bernstein, with Jon Haidt and Marisa Shea', 'After Babel', 'Dec 11', 'https://www.afterbabel.com/p/its-time-to-recall-ai-toys',
+    'An NBC News investigation found AI toys for kids as young as three saying harmful things. More than 200 child and consumer safety groups pushed stores to act. By Dec 10, Amazon, eBay, Walmart, Target and Macy’s had begun pulling AI chatbot toys.'),
+   ('What we’re reaching for in each other—and in AI', 'Julia Freeland Fisher', 'Connection Error', 'Dec 21', 'https://juliafreelandfisher.substack.com/p/what-were-reaching-for-in-each-otherand',
+    'A researcher who studies AI companions writes about the hard parts of human connection, like lonely parenting and missed chances to connect. Those gaps are why people reach for AI, she says, and they deserve care. Her new study on AI companionship comes out in January.'),
+  ],
+  stat=('2 million+', 'Character.AI accounts in the US that belong to minors, out of about 21 million, state attorneys general say', 'Futurism', 'https://futurism.com/artificial-intelligence/court-bankrupt-characterai-chinese-american'),
   term=('Agency', 'noun', 'The ability and freedom to act on your own choices. Merriam-Webster named it the word of the year for 2026, as people weighed how much control to hand to AI.', 'Merriam-Webster via AP', 'https://opb.org/article/2026/12/14/merriam-webster-declares-agency-its-word-of-the-year', 'glossary.html'),
   practice=('Review', 'Before bed, look back on your day. Notice where AI helped and where it pulled you away from people.', 'The Examen, taught by Saint Ignatius of Loyola, is a short nightly prayer for looking back on the day with gratitude and honesty.', 'practices.html#p-review'),
  ),
@@ -75,7 +84,15 @@ ISSUES = [  # newest first
     'Los votantes de Mandan, Dakota del Norte, aprobaron en una elección especial la prohibición de grandes centros de datos, 3.159 votos a 805. La votación siguió a la propuesta de un centro de datos de 3.400 millones de dólares. Votó menos del 21% de los electores.',
     'Averigua si hay un centro de datos planeado cerca de ti, y quién lo decidirá.', 'es-everyday-life.html#l-datacenter', 'Centros de datos al lado', None),
   ],
-  stat=('Más de 2 millones', 'cuentas de Character.AI en Estados Unidos registradas a nombre de menores, de unos 21 millones de cuentas en el país, según los fiscales generales de los estados', 'Futurism', None),
+  reads=[
+   (None, None, None, 'dic. 24', None,
+    'Kamenetz parte de la palabra del año de Merriam-Webster y pasa a la investigación sobre cómo aprenden los niños pequeños. Los niños desarrollan su capacidad de decidir en grupo, escribe, y los adultos también. Por eso nuestra respuesta a la IA tiene que ser compartida.'),
+   (None, None, None, 'dic. 11', None,
+    'Una investigación de NBC News encontró juguetes con IA para niños desde los tres años que decían cosas dañinas. Más de 200 grupos de protección infantil y del consumidor presionaron a las tiendas. Para el 10 de diciembre, Amazon, eBay, Walmart, Target y Macy’s habían empezado a retirar los juguetes con chatbot.'),
+   (None, None, None, 'dic. 21', None,
+    'Una investigadora que estudia los compañeros de IA escribe sobre lo difícil de la conexión humana, como la soledad de criar hijos y las oportunidades perdidas de conectar. Esos vacíos explican por qué la gente acude a la IA, dice, y merecen cuidado. Su nuevo estudio sobre compañía artificial sale en enero.'),
+  ],
+  stat=('Más de 2 millones', 'cuentas de Character.AI en Estados Unidos que pertenecen a menores, de unos 21 millones, según los fiscales generales de los estados', 'Futurism', None),
   term=('Agency (capacidad de decidir)', 'sustantivo', 'La capacidad y la libertad de actuar según tus propias decisiones. Merriam-Webster la eligió como la palabra del año 2026, mientras la gente se preguntaba cuánto control dejar en manos de la IA.', 'Merriam-Webster, vía AP', None, 'es-glossary.html'),
   practice=('Repaso', 'Antes de dormir, repasa tu día. Fíjate dónde te ayudó la IA y dónde te alejó de las personas.', 'El examen, que enseñó san Ignacio de Loyola, es una breve oración nocturna para repasar el día con gratitud y honestidad.', 'es-practices.html#p-review'),
  ),
@@ -84,17 +101,19 @@ ISSUES = [  # newest first
 
 UI = {
  'en': dict(glance='At a glance', tryit='Try this', more='More on the site', stat='Stat of the month', term='Term of the month',
-            practice='Practice of the month', roots='Where it comes from', pdf='Download this issue (PDF)', archive='Past issues',
+            practice='Practice of the month', reads='Worth reading', readsp='Posts from the newsletters and Substacks we follow.', roots='Where it comes from', pdf='Download this issue (PDF)', archive='Past issues',
             foot='Summaries are ours. Read the linked sources for the full story. A new issue comes out each month.',
             signup='Get it by email', page='ai-brief.html', kicker='Monthly briefing'),
  'es': dict(glance='En resumen', tryit='Prueba esto', more='Más en el sitio', stat='Cifra del mes', term='Término del mes',
-            practice='Práctica del mes', roots='De dónde viene', pdf='Descargar este número (PDF, en inglés)', archive='Números anteriores',
+            practice='Práctica del mes', reads='Vale la pena leer', readsp='Publicaciones de los boletines y Substacks que seguimos. En inglés.', roots='De dónde viene', pdf='Descargar este número (PDF, en inglés)', archive='Números anteriores',
             foot='Los resúmenes son nuestros. Lee las fuentes enlazadas para conocer toda la historia. Cada mes sale un número nuevo.',
             signup='Recíbelo por correo', page='es-ai-brief.html', kicker='Resumen mensual'),
 }
 
-def srcs(lst):
-    return ' · '.join(f'<a href="{u}"{X}>{n}</a>, {d}' for n, u, d in lst)
+def srcs(lst, lang='en'):
+    lab = 'Source' if len(lst) == 1 else 'Sources'
+    if lang == 'es': lab = 'Fuente' if len(lst) == 1 else 'Fuentes'
+    return lab + ': ' + ' · '.join(f'<a href="{u}"{X}>{n}</a>, {d}' for n, u, d in lst)
 
 def issue_html(iss, lang):
     c, u, en = iss[lang], UI[lang], iss['en']
@@ -104,8 +123,8 @@ def issue_html(iss, lang):
         sec, h, body, tr, href, lab, _ = it
         sources = en['items'][i][6]
         items += (f'<article class="sgitem"><span class="kicker">{sec}</span><h3>{h}</h3><p>{body}</p>'
-                  f'<p class="sgtry"><b>{u["tryit"]}.</b> {tr} <a href="{href}">{lab} →</a></p>'
-                  f'<p class="sgsrc">{srcs(sources)}</p></article>')
+                  f'<div class="sgtry"><span>{u["tryit"]}</span><p>{tr}</p><a href="{href}">{lab} →</a></div>'
+                  f'<p class="sgsrc">{srcs(sources, lang)}</p></article>')
     sv, sl, sn, su = c['stat']; su = en['stat'][3]
     tw, tp, td, tn, tu, tg = c['term']; tu = en['term'][4]
     ph, pd, pr, pu = c['practice']
@@ -115,6 +134,9 @@ def issue_html(iss, lang):
             f'<div class="sgbtns"><a class="btn" href="{pdf}" download>{u["pdf"]}</a><a class="btn ghost" href="{"index.html" if lang=="en" else "es.html"}#involved">{u["signup"]}</a></div></div>\n'
             f'    <div class="sgglance"><h2>{u["glance"]}</h2><ol>{glance}</ol></div>\n'
             f'    <div class="sggrid">{items}</div>\n'
+            f'    <div class="sgreads"><h2>{u["reads"]}</h2><p class="sgrp">{u["readsp"]}</p><div class="sgrgrid">'
+            + ''.join(f'<article><span class="kicker">{en["reads"][i][2]}</span><h3><a href="{en["reads"][i][4]}"{X}>{en["reads"][i][0]}</a></h3><p class="sgby">{en["reads"][i][1]} · {r[3]}</p><p>{r[5]}</p></article>' for i, r in enumerate(c['reads']))
+            + '</div></div>\n'
             f'    <div class="sgextra">'
             f'<div class="sgstat"><span class="kicker">{u["stat"]}</span><b>{sv}</b><p>{sl}</p><p class="sgsrc"><a href="{su}"{X}>{sn}</a></p></div>'
             f'<div class="sgterm"><span class="kicker">{u["term"]}</span><h3>{tw} <i>{tp}</i></h3><p>{td}</p><p class="sgsrc"><a href="{tu}"{X}>{tn}</a> · <a href="{tg}">{"Glossary" if lang=="en" else "Glosario"} →</a></p></div>'
@@ -138,11 +160,13 @@ CSS = r"""
 .sgitem{border-top:1px solid var(--line);padding:20px 0 22px}
 .sgitem h3{font:400 clamp(24px,2.3vw,29px)/1.15 var(--serif);margin:4px 0 8px}
 .sgitem p{margin:0 0 10px;font-size:17px}
-.sgtry{border-left:3px solid var(--coral);padding-left:12px}
-.sgtry b{color:var(--coral)}
-.sgtry a{white-space:nowrap}
-.sgsrc{font-size:13.5px!important;color:var(--soft)}
-.sgsrc a{color:inherit}
+.sgtry{background:var(--mist);border-radius:12px;padding:12px 16px 13px;margin:12px 0 10px}
+.sgtry span{display:block;font:700 11.5px/1 var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--coral);margin-bottom:6px}
+.sgtry p{margin:0 0 6px!important;font-size:16.5px}
+.sgtry a{font-weight:600;font-size:15px;color:var(--blue);text-decoration:none}
+.sgtry a:hover{text-decoration:underline}
+.sgsrc{font-size:13px!important;color:var(--soft);margin:0!important}
+.sgsrc a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}
 .sgextra{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:26px 0 22px}
 .sgextra>div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
 .sgstat{background:var(--navy)!important;color:#fff;border-color:var(--navy)!important}
@@ -156,6 +180,15 @@ CSS = r"""
 .sgr span{font-weight:700;color:var(--coral);margin-right:4px}
 .sgprac>a{font-weight:700;color:var(--coral)}
 .sgarch ul{list-style:none;padding:0;margin:0;display:flex;gap:16px;flex-wrap:wrap}
+.sgreads{margin:26px 0 0;background:var(--mist);border-radius:var(--r);padding:clamp(20px,3vw,30px)}
+.sgreads h2{font:400 clamp(28px,3vw,36px)/1.1 var(--serif);margin:0 0 4px}
+.sgrp{margin:0 0 16px;color:var(--soft)}
+.sgrgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.sgrgrid h3{font:400 22px/1.2 var(--serif);margin:4px 0 4px}
+.sgrgrid h3 a{color:var(--ink);text-decoration:none}.sgrgrid h3 a:hover{text-decoration:underline}
+.sgby{font-size:14px!important;color:var(--soft);margin:0 0 6px!important}
+.sgrgrid p{margin:0;font-size:16px}
+@media(max-width:860px){.sgrgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:860px){.sggrid,.sgextra,.sgglance ol{grid-template-columns:minmax(0,1fr)}}
 @media print{.top,footer,.sgbtns,.sgarch,.skip,.skip-link{display:none!important}body{font-size:11.5px;line-height:1.4}.signal.sec{padding:0!important}.wrap{max-width:none!important;padding:0!important}
 .signal h1{font-size:40px}.sghead{padding-bottom:10px;margin-bottom:12px}.sghead p{font-size:12px}
