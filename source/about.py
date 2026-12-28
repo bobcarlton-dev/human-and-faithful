@@ -48,8 +48,8 @@ def block(lang):
             f'    <figure class="ph aphoto" data-img="about" data-alt="Bob Carlton"><span class="slot">{c["slot"]}</span></figure>\n'
             f'    <div class="amain"><span class="kicker">{c["k"]}</span><h2 id="about-h">{c["h"]}</h2><p class="big">{c["big"]}</p>{body}'
             f'</div>\n    <div class="ameta"><dl>{facts}</dl><a class="btn" href="{CAL}"{X}>{c["btn"]}</a><a class="amore" href="https://bobcarlton.me"{X}>{c["btn2"]}</a></div>\n  </div>\n'
-            f'  <div class="wrap"><div class="akey"><a class="akey-img" href="files/Human-and-Faithful-keynote-December-2026.pdf" download><img src="images/keynote.jpg" alt="{c["key"]["alt"]}" width="1200" height="675" loading="lazy"></a>'
-            f'<div class="akey-t"><p class="aaudio-k">{c["key"]["k"]}</p><h3>{c["key"]["h"]}</h3><p>{c["key"]["p"]}</p><a class="btn" href="files/Human-and-Faithful-keynote-December-2026.pdf" download>{c["key"]["b"]}</a></div></div></div>\n'
-            f'  <div class="wrap"><div class="aaudio" id="aaudio" hidden><div class="aaudio-t"><p class="aaudio-k">{c["audio"]["k"]}</p><h3>{c["audio"]["h"]}</h3><p>{c["audio"]["p"]}</p></div>'
+            f'  <div class="wrap amedia"><div class="akey"><a class="akey-img" href="files/Human-and-Faithful-keynote-December-2026.pdf" download><img src="images/keynote.jpg" alt="{c["key"]["alt"]}" width="1200" height="675" loading="lazy"></a>'
+            f'<div class="akey-t"><p class="aaudio-k">{c["key"]["k"]}</p><h3>{c["key"]["h"]}</h3><p>{c["key"]["p"]}</p><a class="btn" href="files/Human-and-Faithful-keynote-December-2026.pdf" download>{c["key"]["b"]}</a></div></div>'
+            f'<div class="aaudio" id="aaudio" hidden><div class="aaudio-t"><p class="aaudio-k">{c["audio"]["k"]}</p><h3>{c["audio"]["h"]}</h3><p>{c["audio"]["p"]}</p></div>'
             f'<div class="aaudio-p"><audio controls controlslist="nodownload noplaybackrate" preload="none" src="reclaiming-human-agency.m4a"></audio></div></div></div>\n'
             f'  <div class="wrap afine">{fine}</div>\n</section>')
