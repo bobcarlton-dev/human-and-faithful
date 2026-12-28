@@ -578,10 +578,4 @@ const TRAD={"groups": [{"id": "catholic", "name": "Roman Catholic", "items": [["
 /* TRAD-END */
 
 var PICKS_H={label:"Not sure where to begin? Pick one.",clear:"Show everything"};
-var PICKS=[
- {id:"few",k:["0-0","5-1","4-3"],label:"I have a few minutes"},
- {id:"understand",k:["0-0","4-0","4-1","7-1","7-2"],label:"I want to understand AI"},
- {id:"worried",k:["0-3","1-6","1-7","5-1","8-4"],label:"I’m worried about someone I love"},
- {id:"bigger",k:["3-0","8-3","3-1","5-4","1-0"],label:"Life’s bigger questions"},
- {id:"difference",k:["1-5","1-9","1-14","5-9"],label:"I want to make a difference"}
-];
+var PICKS=[{"id":"few","k":["0-0","4-3","5-1"],"label":"I have a few minutes"},{"id":"understand","k":["0-0","4-0","4-1","6-1","4-5"],"label":"I want to understand AI"},{"id":"worried","k":["0-3","1-7","1-14","5-5","7-5"],"label":"I’m worried about someone I love"},{"id":"bigger","k":["3-0","3-1","3-2","5-1","7-1","1-0"],"label":"Life’s bigger questions"},{"id":"difference","k":["1-5","1-9","1-14","7-0"],"label":"I want to make a difference"}];

@@ -14,3 +14,9 @@
 .gstrip p{margin:0;color:var(--on-navy-soft);max-width:62ch}
 .gstrip .btn{flex:0 0 auto}
 .gstrip:hover .btn{filter:brightness(1.06)}
+.rspot{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:10px 32px;align-items:center;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--coral);border-radius:var(--r);padding:clamp(20px,3vw,30px);margin:0 0 clamp(22px,3vw,30px)}
+.rspot h3{font:400 clamp(28px,3vw,38px)/1.1 var(--serif);margin:4px 0 4px}.rspot h3 a{color:var(--ink);text-decoration:none}.rspot h3 a:hover{text-decoration:underline}
+.rspot .rby{margin:0 0 10px;color:var(--soft);font-size:15px}.rspot p{margin:0}
+.rspot blockquote{margin:0;font:italic 400 clamp(24px,2.6vw,32px)/1.2 var(--serif);color:var(--coral)}
+.rspot .btn{grid-column:1;justify-self:start}
+@media(max-width:760px){.rspot{grid-template-columns:minmax(0,1fr)}}

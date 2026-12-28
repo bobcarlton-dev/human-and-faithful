@@ -578,10 +578,4 @@ const TRAD={"groups": [{"id": "catholic", "name": "Católica romana", "items": [
 /* TRAD-END */
 
 var PICKS_H={label:"¿No sabes por dónde empezar? Elige una opción.",clear:"Mostrar todo"};
-var PICKS=[
- {id:"few",k:["0-0","5-1","4-3"],label:"Tengo unos minutos"},
- {id:"understand",k:["0-0","4-0","4-1","7-1","7-2"],label:"Quiero entender la IA"},
- {id:"worried",k:["0-3","1-6","1-7","5-1","8-4"],label:"Me preocupa alguien que quiero"},
- {id:"bigger",k:["3-0","8-3","3-1","5-4","1-0"],label:"Las grandes preguntas de la vida"},
- {id:"difference",k:["1-5","1-9","1-14","5-9"],label:"Quiero hacer algo al respecto"}
-];
+var PICKS=[{"id":"few","k":["0-0","4-3","5-1"],"label":"Tengo unos minutos"},{"id":"understand","k":["0-0","4-0","4-1","6-1","4-5"],"label":"Quiero entender la IA"},{"id":"worried","k":["0-3","1-7","1-14","5-5","7-5"],"label":"Me preocupa alguien que quiero"},{"id":"bigger","k":["3-0","3-1","3-2","5-1","7-1","1-0"],"label":"Las grandes preguntas de la vida"},{"id":"difference","k":["1-5","1-9","1-14","7-0"],"label":"Quiero hacer algo al respecto"}];
