@@ -867,5 +867,5 @@ a.move:hover .ph{filter:brightness(1.05)}
 .rspot h3{font:400 clamp(28px,3vw,38px)/1.1 var(--serif);margin:4px 0 4px}.rspot h3 a{color:var(--ink);text-decoration:none}.rspot h3 a:hover{text-decoration:underline}
 .rspot .rby{margin:0 0 10px;color:var(--soft);font-size:15px}.rspot p{margin:0}
 .rspot blockquote{margin:0;font:italic 400 clamp(24px,2.6vw,32px)/1.2 var(--serif);color:var(--coral)}
-.rspot .btn{grid-column:1;justify-self:start}
+.rspot .rbtns{grid-column:1;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin:4px 0 0}.rspot .rgl{font-weight:600;color:var(--blue);text-decoration:none}
 @media(max-width:760px){.rspot{grid-template-columns:minmax(0,1fr)}}
