@@ -10,7 +10,7 @@
   const copy=async(text,out,ok)=>{try{await navigator.clipboard.writeText(text);out.textContent=ok||T.copied}catch(e){out.textContent=T.copyBlocked}};
 
   // Paths
-  const PICON={"new": "<path d=\"M9 18h6M10 21h4\"/><path d=\"M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3z\"/>", "worried": "<path d=\"M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z\"/>", "parents": "<circle cx=\"9\" cy=\"7\" r=\"3\"/><path d=\"M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6\"/><circle cx=\"17.5\" cy=\"9.5\" r=\"2.2\"/><path d=\"M16 14.3c2.6.4 4.5 2.8 4.5 5.7\"/>", "future": "<rect x=\"3\" y=\"7\" width=\"18\" height=\"13\" rx=\"2\"/><path d=\"M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18\"/>", "curious": "<path d=\"M3 20h18M6.5 16.5a5.5 5.5 0 0 1 11 0M12 4v4M5.3 8.3l1.6 1.6M18.7 8.3l-1.6 1.6\"/>", "optout": "<path d=\"M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z\"/>", "faith": "<path d=\"M3 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H3zM21 5h-6a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h7z\"/>", "leaders": "<circle cx=\"12\" cy=\"7\" r=\"2.6\"/><circle cx=\"5.5\" cy=\"10\" r=\"2\"/><circle cx=\"18.5\" cy=\"10\" r=\"2\"/><path d=\"M7.5 20a4.5 4.5 0 0 1 9 0M2 19a3.5 3.5 0 0 1 4.5-3.4M22 19a3.5 3.5 0 0 0-4.5-3.4\"/>"};
+  const PICON={"new": "<path d=\"M9 18h6M10 21h4\"/><path d=\"M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3z\"/>", "worried": "<path d=\"M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z\"/>", "parents": "<circle cx=\"9\" cy=\"7\" r=\"3\"/><path d=\"M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6\"/><circle cx=\"17.5\" cy=\"9.5\" r=\"2.2\"/><path d=\"M16 14.3c2.6.4 4.5 2.8 4.5 5.7\"/>", "future": "<rect x=\"3\" y=\"7\" width=\"18\" height=\"13\" rx=\"2\"/><path d=\"M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18\"/>", "curious": "<path d=\"M3 20h18M6.5 16.5a5.5 5.5 0 0 1 11 0M12 4v4M5.3 8.3l1.6 1.6M18.7 8.3l-1.6 1.6\"/>", "optout": "<path d=\"M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z\"/>", "faith": "<path d=\"M3 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H3zM21 5h-6a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h7z\"/>", "teen": "<path d=\"M4 5h16v11H9l-5 4z\"/><path d=\"M8 10h8M8 13h5\"/>", "midlife": "<path d=\"M3 18h18\"/><path d=\"M7 18a5 5 0 0 1 10 0\"/><path d=\"M12 5v3M5 9l2 2M19 9l-2 2\"/>", "work": "<rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M8 15v-3M12 15V9M16 15v-5\"/>", "leaders": "<circle cx=\"12\" cy=\"7\" r=\"2.6\"/><circle cx=\"5.5\" cy=\"10\" r=\"2\"/><circle cx=\"18.5\" cy=\"10\" r=\"2\"/><path d=\"M7.5 20a4.5 4.5 0 0 1 9 0M2 19a3.5 3.5 0 0 1 4.5-3.4M22 19a3.5 3.5 0 0 0-4.5-3.4\"/>"};
   const pt=$('ptabs'),pp=$('ppanel');
   if(pt){
     pt.innerHTML=PATHS.map((p,i)=>`<button type="button" role="tab" class="pcard" id="pt-${p.id}" aria-selected="false" aria-controls="ppanel" data-i="${i}"><svg viewBox="0 0 24 24" aria-hidden="true">${PICON[p.id]||''}</svg><b>${esc(p.card||p.label)}</b><span>${esc(p.sub||p.who)}</span></button>`).join('');
@@ -52,7 +52,8 @@
     const sel=t=>tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;$(x.getAttribute('aria-controls')).hidden=!on});
     ptr.addEventListener('click',e=>{const t=e.target.closest('[role=tab]');if(t)sel(t)});
     ptr.addEventListener('keydown',e=>{if(!/Arrow(Left|Right)/.test(e.key))return;const i=tabs.indexOf(document.activeElement);if(i<0)return;const n=tabs[(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length];n.focus();sel(n)});
-    sel(tabs[0]);}
+    // Lead with a different tradition's prayer each week.
+    const wkp=Math.floor((Date.now()-Date.UTC(2026,0,5))/(7*864e5));sel(tabs[((wkp%tabs.length)+tabs.length)%tabs.length]);}
 
   // Menu
   const mb=$('menuBtn'),mn=$('menu');
@@ -230,4 +231,4 @@ a.addEventListener('contextmenu',function(e){e.preventDefault()});})();
 /* Practice of the week: one practice per week, in order */
 (function(){const box=document.querySelector('#weekly .wkbox');if(!box)return;const ws=box.querySelectorAll('.wk');if(!ws.length)return;
 const wk=Math.floor((Date.now()-Date.UTC(2026,0,5))/(7*864e5));const i=((wk%ws.length)+ws.length)%ws.length;
-ws.forEach((w,j)=>w.hidden=j!==i);const a=box.querySelector('.wk-all');if(a)a.href=a.getAttribute('href').split('#')[0]+'#p-'+['attention','presence','rest','silence','making','memory','service','wonder','gratitude','welcome'][i];})();
+ws.forEach((w,j)=>w.hidden=j!==i);const a=box.querySelector('.wk-all');if(a)a.href=a.getAttribute('href').split('#')[0]+'#p-'+['attention','presence','rest','silence','making','memory','service','wonder','gratitude','welcome','review','study','gathering'][i];})();
