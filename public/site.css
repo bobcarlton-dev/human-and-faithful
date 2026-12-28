@@ -761,3 +761,33 @@ a.move:hover .ph{filter:brightness(1.05)}
 .akey-t h3{font:400 clamp(24px,2.4vw,30px)/1.15 var(--serif);margin:0 0 8px}
 .akey-t p{margin:0 0 16px}
 @media(max-width:760px){.akey{grid-template-columns:minmax(0,1fr);padding:18px}}
+
+/* Practice photos */
+.prph{aspect-ratio:16/9;border-radius:12px;margin:0 0 14px}
+.wk:not([hidden]){display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(18px,3vw,36px);align-items:center}
+.wkph{aspect-ratio:4/3;border-radius:12px}
+.prph figcaption,.wkph figcaption{opacity:0;transition:opacity .2s}
+.prph:hover figcaption,.wkph:hover figcaption,.prph:focus-within figcaption,.wkph:focus-within figcaption{opacity:1}
+@media(hover:none){.prph figcaption,.wkph figcaption{opacity:1;font-size:10.5px;padding:2px 7px}}
+@media(max-width:700px){.wk:not([hidden]){grid-template-columns:1fr}}
+
+/* Convictions: first three, then more */
+.hold-more summary{list-style:none;cursor:pointer;display:inline-block;margin:6px 0 4px;font-weight:700;color:var(--coral);padding:10px 0;border-top:1px solid var(--line);width:100%}
+.hold-more summary::-webkit-details-marker{display:none}
+.hold-more summary .m::after{content:" ↓"}.hold-more summary .l::after{content:" ↑"}
+.hold-more summary .l,.hold-more[open] summary .m{display:none}
+.hold-more[open] summary .l{display:inline}
+.hold-more[open] summary{order:2}
+.hold-more[open]{display:flex;flex-direction:column}
+.hold-spot{margin-top:24px;padding:22px 24px;border-radius:14px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--coral)}
+.hold-spot .kicker{margin:0 0 4px}
+.hold-spot h3{font:400 clamp(24px,2.4vw,30px)/1.15 var(--serif);margin:0 0 8px}
+.hold-spot p{margin:0 0 10px;font-size:16.5px;line-height:1.55;max-width:62ch}
+.hold-spot a{font-weight:700;color:var(--coral)}
+
+/* Keynote and audio side by side */
+.amedia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch;margin-top:clamp(40px,5vw,64px)}
+.amedia:has(.aaudio[hidden]) .akey{grid-column:1/-1}
+.amedia .akey,.amedia .aaudio{margin-top:0;grid-template-columns:minmax(0,1fr);align-content:start;align-items:start;gap:18px;padding:clamp(22px,2.6vw,30px)}
+.amedia .aaudio-p{align-self:end}
+@media(max-width:860px){.amedia{grid-template-columns:minmax(0,1fr)}}

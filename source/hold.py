@@ -13,7 +13,11 @@ T = {
    ('Every tool has a cost','Ask who carries it, including neighbors of data centers and workers who were never asked.'),
   ],
   trad='Christian, Jewish, Muslim, Buddhist and interfaith bodies have published 28 statements on AI, and they keep coming back to these themes. Researchers also ask whether AI treats people of faith fairly. Often it leaves faith out of its answers.',
-  b1='See what faith traditions say →', b2='See the research ↗'),
+  b1='See what faith traditions say →', b2='See the research ↗',
+  more='See all eight convictions', less='Show fewer',
+  sk='A statement across traditions', sh='Against Personhood for AI',
+  sp='In December 2026, Catholic, evangelical, Muslim, Jewish and Buddhist leaders signed a statement together. They say AI is a made thing and should not be built to imitate a person or ask for our empathy. People who work at AI companies signed it too.',
+  sb='Read the statement ↗'),
 'es': dict(slot='Foto', k='Lo que nos sostiene', h='Ocho convicciones para un tiempo que corre',
   intro='Por más rápido que cambien las noticias sobre la IA, estas nos ayudan a mantenernos firmes. La IA crece por decisiones que toman personas sobre dinero, tierra y leyes, así que todavía podemos darle forma.',
   items=[
@@ -27,12 +31,18 @@ T = {
    ('Toda herramienta tiene un costo','Preguntemos quién lo paga, incluidos los vecinos de los centros de datos y los trabajadores a quienes nadie consultó.'),
   ],
   trad='Organismos cristianos, judíos, musulmanes, budistas e interreligiosos han publicado 28 declaraciones sobre la IA, y vuelven una y otra vez a estos temas. También hay investigadores que se preguntan si la IA trata con justicia a las personas de fe. A menudo deja la fe fuera de sus respuestas.',
-  b1='Ver qué dicen las tradiciones de fe →', b2='Ver la investigación ↗'),
+  b1='Ver qué dicen las tradiciones de fe →', b2='Ver la investigación ↗',
+  more='Ver las ocho convicciones', less='Ver menos',
+  sk='Una declaración entre tradiciones', sh='Against Personhood for AI',
+  sp='En diciembre de 2026, líderes católicos, evangélicos, musulmanes, judíos y budistas firmaron juntos una declaración. Dicen que la IA es algo hecho por personas y que no debe diseñarse para imitar a una persona ni para pedirnos empatía. También la firmaron personas que trabajan en empresas de IA.',
+  sb='Leer la declaración (en inglés) ↗'),
 }
 
 def block(lang):
     t = T[lang]
-    lis = '\n'.join(f'        <li><h3>{h}</h3><p>{p}</p></li>' for h, p in t['items'])
+    li = lambda xs: '\n'.join(f'        <li><h3>{h}</h3><p>{p}</p></li>' for h, p in xs)
+    lis = li(t['items'][:3])
+    rest = li(t['items'][3:])
     return f'''<section class="sec" aria-labelledby="hold-h">
   <div class="wrap hold">
     <figure class="ph" data-img="hold"><span class="slot">{t["slot"]}</span></figure>
@@ -43,6 +53,12 @@ def block(lang):
       <ol class="convictions">
 {lis}
       </ol>
+      <details class="hold-more"><summary><span class="m">{t["more"]}</span><span class="l">{t["less"]}</span></summary>
+      <ol class="convictions" start="4">
+{rest}
+      </ol>
+      </details>
+      <div class="hold-spot"><span class="kicker">{t["sk"]}</span><h3>{t["sh"]}</h3><p>{t["sp"]}</p><a href="https://stopaipersonhood.org/" target="_blank" rel="noopener">{t["sb"]}</a></div>
       <div class="hold-trad"><p>{t["trad"]}</p><div class="hold-btns"><a class="btn coral" href="#traditions">{t["b1"]}</a><a class="btn ghost" href="https://cefeai.org/" target="_blank" rel="noopener">{t["b2"]}</a></div></div>
     </div>
   </div>

@@ -272,6 +272,30 @@ CONV = {
   ]),
 }
 
+# Practice photos (Unsplash, hotlinked as Unsplash asks). slug -> (photo id, photographer, username, photo page slug)
+PPH = {
+ 'attention':('photo-1617543414010-212c4537604d','Yana','yana_bjorn','white-ceramic-teacup-on-white-ceramic-saucer-bhKdRjYJ1CA'),
+ 'presence':('photo-1640037984424-ac1a02cb742a','CURVD®','curvd','two-people-holding-cups-of-coffee-on-top-of-a-wooden-table-4HI77_VE1Nk'),
+ 'rest':('photo-1673901506717-8e1d76b746c7','Rachel Cromer','rachelmcromer','a-hammock-hanging-between-two-trees-in-a-park-rumqorJo2kA'),
+ 'silence':('photo-1769088508143-7f3f711877ee','Tomás Robertson','tomasrobertson','5RVD_tgylJg'),
+ 'making':('photo-1607556671927-78a6605e290b','Earl Wilcox','earl_plannerzone','iUbsw_VOkbM'),
+ 'memory':('photo-1453828423292-392a660a502f','Roman Kraft','iamromankraft','7sPg5OLfExc'),
+ 'service':('photo-1736240843906-f9e8b782112e','Symie Design','symie89','a-group-of-people-in-a-kitchen-preparing-food-RF-2okz8yVo'),
+ 'wonder':('photo-1519681393784-d120267933ba','Benjamin Voros','vorosbenisop','phIFdC6lA4E'),
+ 'gratitude':('photo-1641484565801-0a01629e63a3','Gustavo Sánchez','gustavo0351','bMuzlborr0M'),
+ 'welcome':('photo-1516496467564-9b9a60a06bbd','Luke van Zyl','lukevz','WbUcuJNkSAY'),
+ 'review':('photo-1608459729189-6355b04088bc','Cartoons Plural','asobarks','brown-wooden-handle-on-brown-wooden-table-RqHz-ZLgHbU'),
+ 'study':('photo-1585066437544-6ca9b0e5bf1f','Gunnar Ridderström','gunnarridder','srTwM4rqXcU'),
+ 'gathering':('photo-1782038523014-831222a83f32','Volodymyr Lymariev','','people-sitting-at-an-outdoor-table-with-many-pink-flowers-qSWpTzl0too'),
+}
+def pfig(slug, lang, w=720, h=405, cls='ph prph'):
+    pid, name, user, page = PPH[slug]
+    X = ' target="_blank" rel="noopener"'
+    who = f'<a href="https://unsplash.com/@{user}?utm_source=human_and_faithful&utm_medium=referral"{X}>{name}</a>' if user else name
+    lab = 'Foto' if lang == 'es' else 'Photo'
+    return (f'<figure class="{cls}"><img src="https://images.unsplash.com/{pid}?w={w}&h={h}&fit=crop&auto=format&q=70" alt="" loading="lazy" width="{w}" height="{h}">'
+            f'<figcaption>{lab}: {who} / <a href="https://unsplash.com/photos/{page}?utm_source=human_and_faithful&utm_medium=referral"{X}>Unsplash</a></figcaption></figure>')
+
 SL = ['attention', 'presence', 'rest', 'silence', 'making', 'memory', 'service', 'wonder', 'gratitude', 'welcome', 'review', 'study', 'gathering']
 LPR = {'fairness':6,'friendship':9,'parenting':5,'work':10,'grief':5,'caregiving':6,'faith':12,'scams':6,'datacenter':7}
 LPRL = {'en':'A practice for this','es':'Una práctica para esto'}
@@ -302,7 +326,7 @@ def block(lang):
                f'    <div class="sec-head"><div><span class="kicker">{D["k"]}</span><h2 id="dl-h">{D["h"]}</h2></div><p>{D["p"]}</p></div>\n'
                f'    <div class="dils">{cards}</div>\n  </div>\n</section>')
     # practices
-    cards = ''.join(f'<li id="p-{SL[n-1]}"><span class="n">{n:02d}</span><h3>{h}</h3><p>{do}</p><p class="roots"><span>{P["roots"]}</span> {r}</p></li>'
+    cards = ''.join(f'<li id="p-{SL[n-1]}">{pfig(SL[n-1],lang)}<span class="n">{n:02d}</span><h3>{h}</h3><p>{do}</p><p class="roots"><span>{P["roots"]}</span> {r}</p></li>'
                     for n, (h, do, r) in enumerate(P['items'], 1))
     out.append(f'<section class="sec" id="practices" aria-labelledby="pr-h">\n  <div class="wrap">\n'
                f'    <div class="sec-head"><div><span class="kicker">{P["k"]}</span><h2 id="pr-h">{P["h"]}</h2></div><p>{P["p"]}</p></div>\n'
