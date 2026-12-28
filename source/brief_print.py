@@ -33,7 +33,7 @@ a{color:inherit;text-decoration:none}
 .kick{font:700 7.2pt/1 'Hanken Grotesk';letter-spacing:.12em;text-transform:uppercase;color:#c0563b}
 .glance{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px 18px;align-items:start;padding:13px 0;border-bottom:1px solid #e2ddd2}
 .glance .kick{grid-column:1/-1}
-.glance div{display:flex;gap:8px;font:600 9.4pt/1.3 'Hanken Grotesk'}
+.glance a{display:flex;gap:8px;font:600 9.4pt/1.3 'Hanken Grotesk'}
 .glance b{font:400 22pt/.8 'Instrument Serif';color:#c0563b}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:0 .32in;margin-top:4px;flex:1}
 .cols3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 .22in}.cols3 .item{border-bottom:0;padding-top:4px}.cols3 .item h2{font-size:14.5pt}
@@ -72,21 +72,21 @@ a{color:inherit;text-decoration:none}
 .prac .r span{font-weight:700;color:#c0563b}
 """
 
-def item(it, src, u, lang):
+def item(it, src, u, lang, n=0):
     sec, h, body, tr, href, lab, _ = it
-    return (f'<div class="item"><span class="kick">{sec}</span><h2>{h}</h2><p>{body}</p>'
+    return (f'<div class="item" id="n{n}"><span class="kick">{sec}</span><h2><a href="{src[0][1]}">{h}</a></h2><p>{body}</p>'
             f'<div class="try"><span class="kick">{u["tryit"]}</span><p>{tr}</p><a href="{S.SITE}{href}">{lab} →</a></div>'
             f'<p class="src">{S.srcs(src, lang)}</p></div>')
 
 def build(iss, lang='en'):
     c, u, en = iss[lang], S.UI[lang], iss['en']
-    items = [item(it, en['items'][i][6], u, lang) for i, it in enumerate(c['items'])]
+    items = [item(it, en['items'][i][6], u, lang, i) for i, it in enumerate(c['items'])]
     p1, p2 = items[:4], items[4:]
-    glance = ''.join(f'<div><b>{i+1}</b><span>{g}</span></div>' for i, g in enumerate(c['glance']))
+    glance = ''.join(f'<a href="#{t}"><b>{i+1}</b><span>{g}</span></a>' for i, (g, t) in enumerate(zip(c['glance'], ['n0','n2','n4'])))
     title = c['title']
     if lang == 'en': title = 'Human and Faithful <i>AI Brief</i>'
     else: title = 'Resumen de <i>IA</i> de Humanos y fieles'
-    foot = lambda n: (f'<div class="foot"><span><b>humanandfaithful.ai/{"ai-brief.html" if lang=="en" else "es-ai-brief.html"}</b> · '
+    foot = lambda n: (f'<div class="foot"><span><a href="{S.SITE}{"ai-brief.html" if lang=="en" else "es-ai-brief.html"}"><b>humanandfaithful.ai/{"ai-brief.html" if lang=="en" else "es-ai-brief.html"}</b></a> · '
                       f'{"Get it each month by email on the site." if lang=="en" else "Recíbelo cada mes por correo desde el sitio."}</span><span>{c["month"]} · {n}/2</span></div>')
     reads = ''.join(f'<div><span class="kick">{en["reads"][i][2]}</span><h4><a href="{en["reads"][i][4]}">{en["reads"][i][0]}</a></h4>'
                     f'<p class="by">{en["reads"][i][1]} · {r[3]}</p><p>{r[5]}</p></div>' for i, r in enumerate(c['reads']))
@@ -102,7 +102,7 @@ def build(iss, lang='en'):
     ph, pd, pr, pu = c['practice']
     return f"""<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><title>{c['title']}, {c['month']}</title><style>{FACES}{CSS}</style></head><body>
 <section class="page">
- <div class="top"><span class="brand">{LOGO}Human and Faithful</span><span>{u['kicker']} · {c['month']}</span></div>
+ <div class="top"><a class="brand" href="{S.SITE}">{LOGO}Human and Faithful</a><span>{u['kicker']} · {c['month']}</span></div>
  <div class="mast"><h1>{title}</h1><p>{c['sub']}</p></div>
  <div class="glance"><span class="kick">{u['glance']}</span>{glance}</div>
  <div class="cols"><div>{p1[0]}{p1[1]}</div><div>{p1[2]}{p1[3]}</div></div>
@@ -110,13 +110,13 @@ def build(iss, lang='en'):
  {foot(1)}
 </section>
 <section class="page">
- <div class="top"><span class="brand">{LOGO}Human and Faithful</span><span>{c['title']} · {c['month']}</span></div>
+ <div class="top"><a class="brand" href="{S.SITE}">{LOGO}Human and Faithful</a><span>{c['title']} · {c['month']}</span></div>
  <div class="cols3">{''.join(p2)}</div>
  <div class="reads"><h3>{u['reads']}</h3><p class="rp">{u['readsp']}</p><div class="rgrid">{reads}</div></div>
  <div class="trio">
-  <div class="stat"><span class="kick">{u['stat']}</span><b>{sv}</b><p>{sl}</p><p class="src"><a href="{su}">{sn}</a></p></div>
-  <div><span class="kick">{u['term']}</span><h3>{tw} <i>{tp}</i></h3><p>{td}</p><p class="src"><a href="{tu}">{tn}</a></p></div>
-  <div class="prac"><span class="kick">{u['practice']}</span><h3>{ph}</h3><p>{pd}</p><p class="r"><span>{u['roots']}</span> {pr}</p></div>
+  <div class="stat"><span class="kick">{u['stat']}</span><a href="{su}"><b>{sv}</b></a><p>{sl}</p><p class="src"><a href="{su}">{sn}</a></p></div>
+  <div><span class="kick">{u['term']}</span><h3><a href="{S.SITE}{tg}">{tw}</a> <i>{tp}</i></h3><p>{td}</p><p class="src"><a href="{tu}">{tn}</a> · <a href="{S.SITE}{tg}">{'Glossary' if lang=='en' else 'Glosario'} →</a></p></div>
+  <div class="prac"><span class="kick">{u['practice']}</span><h3><a href="{S.SITE}{pu}">{ph}</a></h3><p>{pd}</p><p class="r"><span>{u['roots']}</span> {pr}</p><p class="src"><a href="{S.SITE}{pu}">{'All 13 practices' if lang=='en' else 'Las 13 prácticas'} →</a></p></div>
  </div>
  <div style="flex:1"></div>
  {foot(2)}

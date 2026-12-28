@@ -228,7 +228,7 @@ PRA = {
 }
 
 CONV = {
-'en': dict(k='Talk together', h='Conversation guides', p='Guides you can use at a kitchen table or in a library. Print one and bring it along. No preparation needed.', print='Print this guide',
+'en': dict(k='Talk together', h='Conversation guides', p='Guides you can use at a kitchen table or in a library. Print one and bring it along. No preparation needed.', print='Download this guide to print',
   guides=[
   ('g-dinner','Twelve conversations for the dinner table','One question a night. Everyone gets a turn, and nobody has to have the right answer. Phones stay in another room.',
    [('',['What’s something you did this week that a machine couldn’t have done?','When did someone really listen to you lately?','If a robot could do one chore for you forever, which would you pick?','What’s a skill you hope you never stop practicing?','Have you ever been fooled by a fake photo or video? How did you find out?','Who would you call if you had a bad day?','Is it okay to have AI write a birthday card? Why or why not?','What makes a friend a friend?','What’s one thing our family should always do without screens?','If you could ask God, or the universe, one question about AI, what would it be?','What’s something an older person taught you that you still use?','What are you grateful for today?'])],
@@ -255,7 +255,7 @@ CONV = {
     ('Decide together',['What should stay human here, such as preaching, pastoral care and praying with people?','Will we say when AI helped with something we publish?','Who will keep learning and report back to us?'])],
    'Next, work through the checklist with your board and share the Speak up together guide with your congregation.'),
   ]),
-'es': dict(k='Conversar juntos', h='Guías para conversar', p='Guías para usar en la mesa de la cocina o en una biblioteca. Imprime una y llévala. No hace falta preparar nada.', print='Imprimir esta guía',
+'es': dict(k='Conversar juntos', h='Guías para conversar', p='Guías para usar en la mesa de la cocina o en una biblioteca. Imprime una y llévala. No hace falta preparar nada.', print='Descargar esta guía para imprimir',
   guides=[
   ('g-dinner','Doce conversaciones para la mesa','Una pregunta por noche. Todos tienen su turno, y nadie tiene que dar la respuesta correcta. Los teléfonos se quedan en otro cuarto.',
    [('',['¿Qué hiciste esta semana que una máquina no habría podido hacer?','¿Cuándo fue la última vez que alguien te escuchó de verdad?','Si un robot pudiera hacer para siempre una tarea de la casa por ti, ¿cuál elegirías?','¿Qué habilidad esperas no dejar nunca de practicar?','¿Alguna vez te engañó una foto o un video falso? ¿Cómo te diste cuenta?','¿A quién llamarías si tuvieras un mal día?','¿Está bien que la IA escriba una tarjeta de cumpleaños? ¿Por qué sí o por qué no?','¿Qué hace que un amigo sea un amigo?','¿Qué cosa debería hacer siempre nuestra familia sin pantallas?','Si pudieras hacerle a Dios, o al universo, una pregunta sobre la IA, ¿cuál sería?','¿Qué te enseñó una persona mayor que todavía usas?','¿Por qué estás agradecido hoy?'])],
@@ -308,6 +308,9 @@ def pfig(slug, lang, w=720, h=405, cls='ph prph'):
     return (f'<figure class="{cls}"><img src="https://images.unsplash.com/{pid}?w={w}&h={h}&fit=crop&auto=format&q=70" alt="" loading="lazy" width="{w}" height="{h}">'
             f'<figcaption>{lab}: {who} / <a href="https://unsplash.com/photos/{page}?utm_source=human_and_faithful&utm_medium=referral"{X}>Unsplash</a></figcaption></figure>')
 
+GFILES = {'g-dinner': 'dinner-table', 'g-grand': 'grandparents-and-grandchildren', 'g-mixed': 'families-with-different-beliefs',
+          'g-youth': 'youth-group-session-on-ai', 'g-youth2': 'youth-group-session-on-prayer-and-phones', 'g-leaders': 'start-for-faith-leaders'}
+def GPDF(gid, lang): return f'files/{"es-" if lang == "es" else ""}guide-{GFILES[gid]}.pdf'
 SL = ['attention', 'presence', 'rest', 'silence', 'making', 'memory', 'service', 'wonder', 'gratitude', 'welcome', 'review', 'study', 'gathering']
 LPR = {'fairness':6,'friendship':9,'parenting':5,'work':10,'grief':5,'caregiving':6,'faith':12,'scams':6,'datacenter':7}
 LPRL = {'en':'A practice for this','es':'Una práctica para esto'}
@@ -348,7 +351,7 @@ def block(lang):
     for gid, h, intro, groups, tip in C['guides']:
         body = ''.join((f'<h4>{gh}</h4>' if gh else '') + ('<ol>' if not gh and len(qs) > 6 else '<ul>') + ''.join(f'<li>{q}</li>' for q in qs) + ('</ol>' if not gh and len(qs) > 6 else '</ul>') for gh, qs in groups)
         cards += (f'<article class="guide-c" id="{gid}"><h3>{h}</h3><p class="gi">{intro}</p>{body}<p class="gt">{tip}</p>'
-                  f'<p class="gp"><button type="button" class="btn ghost" data-print="{gid}">{C["print"]}</button></p>'
+                  f'<p class="gp"><a class="btn ghost" href="{GPDF(gid, lang)}" download>{C["print"]} (PDF)</a></p>'
                   f'<p class="gfoot">humanandfaithful.ai</p></article>')
     out.append(f'<section class="sec" id="together" aria-labelledby="tg-h">\n  <div class="wrap">\n'
                f'    <div class="sec-head"><div><span class="kicker">{C["k"]}</span><h2 id="tg-h">{C["h"]}</h2></div><p>{C["p"]}</p></div>\n'
