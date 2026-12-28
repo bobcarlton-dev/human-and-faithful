@@ -26,18 +26,18 @@ a{color:inherit;text-decoration:none}
 .page+.page{break-before:page}
 .top{display:flex;align-items:center;justify-content:space-between;font:600 8pt/1 'Hanken Grotesk';color:#525e70;letter-spacing:.02em}
 .brand{display:flex;align-items:center;gap:7px;font:400 13pt/1 'Instrument Serif';color:#18263d;letter-spacing:0}
-.mast{margin:16px 0 0;padding-bottom:14px;border-bottom:1.5px solid #18263d}
-.mast h1{font:400 50pt/.95 'Instrument Serif';margin:0;letter-spacing:-.01em}
+.mast{margin:12px 0 0;padding-bottom:11px;border-bottom:1.5px solid #18263d}
+.mast h1{font:400 44pt/.95 'Instrument Serif';margin:0;letter-spacing:-.01em}
 .mast h1 i{color:#c0563b}
 .mast p{margin:9px 0 0;font-size:10.5pt;color:#525e70;max-width:5.2in}
 .kick{font:700 7.2pt/1 'Hanken Grotesk';letter-spacing:.12em;text-transform:uppercase;color:#c0563b}
-.glance{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px 18px;align-items:start;padding:13px 0;border-bottom:1px solid #e2ddd2}
+.glance{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px 18px;align-items:start;padding:10px 0;border-bottom:1px solid #e2ddd2}
 .glance .kick{grid-column:1/-1}
 .glance a{display:flex;gap:8px;font:600 9.4pt/1.3 'Hanken Grotesk'}
 .glance b{font:400 22pt/.8 'Instrument Serif';color:#c0563b}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:0 .32in;margin-top:4px;flex:1}
 .cols3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 .22in}.cols3 .item{border-bottom:0;padding-top:4px}.cols3 .item h2{font-size:14.5pt}
-.item{padding:10px 0 9px;border-bottom:1px solid #e2ddd2;break-inside:avoid}
+.item{padding:8px 0 7px;border-bottom:1px solid #e2ddd2;break-inside:avoid}
 .item:last-child{border-bottom:0}
 .item h2{font:400 16.5pt/1.08 'Instrument Serif';margin:5px 0 5px}
 .item p{margin:0}
@@ -48,7 +48,7 @@ a{color:inherit;text-decoration:none}
 .src{font-size:7.6pt;color:#6a7486}
 .foot{display:flex;justify-content:space-between;align-items:center;margin-top:8px;padding-top:8px;border-top:1px solid #e2ddd2;font-size:7.6pt;color:#6a7486}
 .foot b{color:#18263d;font-weight:600}
-.new{background:#16243b;color:#eef2f8;border-radius:14px;padding:12px 16px 13px;margin-top:10px}.new .kick{color:#f2a48c}.new div{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:7px}.new a{font:400 12pt/1.18 'Instrument Serif';color:#eef2f8}
+.new{background:#16243b;color:#eef2f8;border-radius:14px;padding:10px 16px 11px;margin-top:8px}.new .kick{color:#f2a48c}.new{display:grid;grid-template-columns:1.15fr 1fr;gap:20px}.ng .gt{display:block;font:400 15pt/1.08 'Instrument Serif';color:#fff;margin:6px 0 4px}.ng p{margin:0 0 6px;font-size:9pt;color:#b9c6da}.ng .gdl{font:600 8.4pt 'Hanken Grotesk';color:#f2a48c}.nn{border-left:1px solid #2e4263;padding-left:18px}.nn a{display:block;font:400 10.6pt/1.18 'Instrument Serif';color:#eef2f8;margin-top:4px}
 .cols3{margin-top:12px}
 .reads{background:#e9eff6;border-radius:14px;padding:13px 16px 14px;margin:10px 0 0}
 .reads h3{font:400 19pt/1 'Instrument Serif';margin:0}
@@ -96,7 +96,11 @@ def build(iss, lang='en'):
            'es': ('Nuevo en el sitio', [('Una nueva historia de “¿Qué harías tú?” sobre una foto falsa de una adolescente', 'es-what-would-you-do.html'),
                                   ('Una segunda sesión para jóvenes, sobre la oración y el teléfono', 'es-conversations.html'),
                                   ('La resolución sobre la IA de la Asociación Nacional de Evangélicos', 'es-traditions.html')])}[lang]
-    new = (f'<div class="new"><span class="kick">{NEW[0]}</span><div>' + ''.join(f'<a href="{S.SITE}{h}">{t} →</a>' for t, h in NEW[1]) + '</div></div>')
+    import life
+    gid, gwhy = c['guide']
+    new = (f'<div class="new"><div class="ng"><span class="kick">{u["guide"]}</span><a class="gt" href="{S.SITE}{"" if lang=="en" else "es-"}conversations.html#{gid}">{life.gname(gid, lang)}</a>'
+           f'<p>{gwhy}</p><a class="gdl" href="{S.SITE}{life.GPDF(gid, lang)}">{u["gdl"]} →</a></div>'
+           f'<div class="nn"><span class="kick">{NEW[0]}</span>' + ''.join(f'<a href="{S.SITE}{h}">{t} →</a>' for t, h in NEW[1]) + '</div></div>')
     sv, sl, sn, _ = c['stat']; su = en['stat'][3]
     tw, tp, td, tn, _, tg = c['term']; tu = en['term'][4]
     ph, pd, pr, pu = c['practice']

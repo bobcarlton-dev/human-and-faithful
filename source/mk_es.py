@@ -61,8 +61,8 @@ R=[
 ('aria-label="Human and Faithful, home"','aria-label="Humanos y fieles, inicio"'),
 ('fill="#e07a5f"/></svg>Human and Faithful</a>','fill="#e07a5f"/></svg>Humanos y fieles</a>'),
 ('<nav class="menu" id="menu" aria-label="Main">','<nav class="menu" id="menu" aria-label="Principal">'),
-('<a href="#practice">Start here</a><a href="#everyday">Everyday life</a><a href="#pray">Faith and prayer</a><a href="#library">Resources</a><a href="#glossary">Glossary</a><a href="#about">About</a><a class="only-m" href="es.html" lang="es">Español</a>',
- '<a href="#practice">Empieza aquí</a><a href="#everyday">Vida diaria</a><a href="#pray">Fe y oración</a><a href="#library">Recursos</a><a href="#glossary">Glosario</a><a href="#about">Acerca de</a><a class="only-m" href="index.html" lang="en">English</a>'),
+('<a href="#practice">Start here</a><a href="#everyday">Everyday life</a><a href="#together">Conversations</a><a href="#pray">Faith and prayer</a><a href="#library">Resources</a><a href="#glossary">Glossary</a><a href="#about">About</a><a class="only-m" href="es.html" lang="es">Español</a>',
+ '<a href="#practice">Empieza aquí</a><a href="#everyday">Vida diaria</a><a href="#together">Conversar</a><a href="#pray">Fe y oración</a><a href="#library">Recursos</a><a href="#glossary">Glosario</a><a href="#about">Acerca de</a><a class="only-m" href="index.html" lang="en">English</a>'),
 ('<a class="lang" href="es.html" hreflang="es" lang="es">Español</a>','<a class="lang" href="index.html" hreflang="en" lang="en">English</a>'),
 ('<i></i>Menu</button>','<i></i>Menú</button>'),
 ('<span class="slot">Photo: neon sign reading Humanity</span>','<span class="slot">Foto: letrero de neón que dice Humanity</span>'),
@@ -184,8 +184,8 @@ R=[
 ('<blockquote>Be human. Be faithful. Go now, <em>awake, aware, and brave.</em></blockquote>\n        <p class="cred">Benediction by Rev. Dr. Winterbourne Harrison-Jones, AI &amp; the Church Summit, August 2026.</p>',
  '<blockquote>Sé humano. Sé fiel. Ve ahora, <em>despierto, atento y valiente.</em></blockquote>\n        <p class="cred">Bendición: Rev. Dr. Winterbourne Harrison-Jones, AI &amp; the Church Summit, agosto de 2026. Traducción.</p>'),
 ('<nav aria-label="Footer">','<nav aria-label="Pie de página">'),
-('<a href="#paths">Find your path</a><a href="#guides">Guides</a><a href="#practice">Start here</a><a href="#act">Speak up together</a><a href="#try">Try AI safely</a><a href="#checklist">Checklist</a><a href="#faq">Common questions</a><a href="#traditions">Faith traditions</a><a href="#pray">Pray</a><a href="#glossary">Glossary</a><a href="#library">Resources</a><a href="#about">About</a><a href="es.html" lang="es">Español</a>',
- '<a href="#paths">Encuentra tu camino</a><a href="#guides">Guías</a><a href="#practice">Empieza aquí</a><a href="#act">Alcemos la voz juntos</a><a href="#try">Prueba la IA</a><a href="#checklist">Lista</a><a href="#faq">Preguntas frecuentes</a><a href="#traditions">Tradiciones de fe</a><a href="#pray">Ora</a><a href="#glossary">Glosario</a><a href="#library">Recursos</a><a href="#about">Acerca de</a><a href="index.html" lang="en">English</a>'),
+('<a href="#paths">Find your path</a><a href="#guides">Guides</a><a href="#together">Conversation guides</a><a href="#practice">Start here</a><a href="#act">Speak up together</a><a href="#try">Try AI safely</a><a href="#checklist">Checklist</a><a href="#faq">Common questions</a><a href="#traditions">Faith traditions</a><a href="#pray">Pray</a><a href="#glossary">Glossary</a><a href="#library">Resources</a><a href="#about">About</a><a href="es.html" lang="es">Español</a>',
+ '<a href="#paths">Encuentra tu camino</a><a href="#guides">Guías</a><a href="#together">Guías para conversar</a><a href="#practice">Empieza aquí</a><a href="#act">Alcemos la voz juntos</a><a href="#try">Prueba la IA</a><a href="#checklist">Lista</a><a href="#faq">Preguntas frecuentes</a><a href="#traditions">Tradiciones de fe</a><a href="#pray">Ora</a><a href="#glossary">Glosario</a><a href="#library">Recursos</a><a href="#about">Acerca de</a><a href="index.html" lang="en">English</a>'),
 ('<span>Human and Faithful is the work of Bob Carlton · ','<span>Humanos y fieles es obra de Bob Carlton · '),
 ('<span>Photos from Pexels and Unsplash, credited on each image.</span>','<span>Fotos de Pexels y Unsplash, con el crédito en cada imagen.</span>'),
 ('<span>Photos from Pexels and Unsplash, credited on each image.</span>','<span>Fotos de Pexels y Unsplash, con el crédito en cada imagen.</span>'),
@@ -231,6 +231,8 @@ s=s.replace('<p class="tagline">Be human. Be faithful. Go now, awake, aware, and
 import guides2
 s=s.replace(guides2.EN,guides2.ES)
 s=s.replace('<p>Short PDFs for one person or a small group, plus longer reports.</p>','<p>PDF breves para una persona o un grupo pequeño, y algunos informes más largos. Por ahora están en inglés.</p>')
+assert '<a class="gstrip" href="#together"><div><span class="kicker">Conversation guides</span><h3>Six free guides for talking about AI together</h3><p>For the dinner table, grandparents and grandkids, families with different beliefs, youth groups and church leaders. Each one prints on two pages.</p></div><span class="btn coral">See the conversation guides →</span></a>' in s
+s=s.replace('<a class="gstrip" href="#together"><div><span class="kicker">Conversation guides</span><h3>Six free guides for talking about AI together</h3><p>For the dinner table, grandparents and grandkids, families with different beliefs, youth groups and church leaders. Each one prints on two pages.</p></div><span class="btn coral">See the conversation guides →</span></a>','<a class="gstrip" href="#together"><div><span class="kicker">Guías para conversar</span><h3>Seis guías gratuitas para conversar juntos sobre la IA</h3><p>Para la mesa familiar, abuelos y nietos, familias con creencias distintas, grupos de jóvenes y líderes de iglesia. Cada una se imprime en dos páginas.</p></div><span class="btn coral">Ver las guías para conversar →</span></a>')
 import life
 s=s.replace(life.block('en'),life.block('es'))
 import nochoice

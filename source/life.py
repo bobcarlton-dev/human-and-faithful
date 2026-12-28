@@ -311,6 +311,14 @@ def pfig(slug, lang, w=720, h=405, cls='ph prph'):
 GFILES = {'g-dinner': 'dinner-table', 'g-grand': 'grandparents-and-grandchildren', 'g-mixed': 'families-with-different-beliefs',
           'g-youth': 'youth-group-session-on-ai', 'g-youth2': 'youth-group-session-on-prayer-and-phones', 'g-leaders': 'start-for-faith-leaders'}
 def GPDF(gid, lang): return f'files/{"es-" if lang == "es" else ""}guide-{GFILES[gid]}.pdf'
+READ_GUIDES = {'parenting': ['g-dinner', 'g-grand'], 'friendship': ['g-youth2'], 'faith': ['g-mixed'], 'scams': ['g-grand'], 'caregiving': ['g-grand'], 'work': ['g-leaders']}
+STORY_GUIDE = {'condolence': 'g-dinner', 'voice': 'g-grand', 'checkin': 'g-mixed', 'homework': 'g-youth', 'latenight': 'g-youth', 'prayer': 'g-youth2', 'sermon': 'g-leaders'}
+GCHIP = {'en': {'g-dinner': 'Family dinner', 'g-grand': 'Grandparents and grandkids', 'g-mixed': 'Mixed beliefs', 'g-youth': 'Youth group on AI', 'g-youth2': 'Youth group on prayer', 'g-leaders': 'Church leaders'},
+         'es': {'g-dinner': 'Cena en familia', 'g-grand': 'Abuelos y nietos', 'g-mixed': 'Creencias distintas', 'g-youth': 'Jóvenes y la IA', 'g-youth2': 'Jóvenes y la oración', 'g-leaders': 'Líderes de iglesia'}}
+GUI = {'en': dict(talk='Talk about it', used='Used in', who='Who’s at the table?', guide=' guide'),
+       'es': dict(talk='Conversen sobre esto', used='Se usa en', who='¿Quiénes están en la mesa?', guide='')}
+def gname(gid, lang):
+    return [g for g in CONV[lang]['guides'] if g[0] == gid][0][1]
 SL = ['attention', 'presence', 'rest', 'silence', 'making', 'memory', 'service', 'wonder', 'gratitude', 'welcome', 'review', 'study', 'gathering']
 LPR = {'fairness':6,'friendship':9,'parenting':5,'work':10,'grief':5,'caregiving':6,'faith':12,'scams':6,'datacenter':7}
 LPRL = {'en':'A practice for this','es':'Una práctica para esto'}
@@ -328,15 +336,18 @@ def block(lang):
         cards += (f'<article class="life" id="l-{sid}"><h3>{h}</h3><div class="lmain">' + ''.join(f'<p>{x}</p>' for x in read) +
                   f'<p class="ltry"><span>{S["tryit"]}</span>{tr}</p>'
                   + (f'<p class="lpr"><span>{LPRL[lang]}</span> <a href="{pre}practices.html#p-{SL[LPR[sid]]}">{P["items"][LPR[sid]][0]} →</a></p>' if sid in LPR else '')
-                  + (f'<p class="ldl"><span>{S["dl"]}</span> {dlinks}</p>' if dls else '') + f'</div><div class="lside">'
+                  + (f'<p class="ldl"><span>{S["dl"]}</span> {dlinks}</p>' if dls else '')
+                  + (f'<p class="lgd"><span>{GUI[lang]["talk"]}</span> ' + ' '.join(f'<a href="{pre}conversations.html#{g}">{gname(g, lang)} →</a>' for g in READ_GUIDES[sid]) + '</p>' if sid in READ_GUIDES else '')
+                  + f'</div><div class="lside">'
                   f'<div class="lf"><h4>{S["faith"]}</h4><p>{faith}</p></div>'
                   f'<div class="lq"><h4>{S["ask"]}</h4>{ul(qs)}</div></div></article>')
     out.append(f'<section class="sec" id="everyday" aria-labelledby="ev-h">\n  <div class="wrap">\n'
                f'    <div class="sec-head"><div><span class="kicker">{S["k"]}</span><h2 id="ev-h">{S["h"]}</h2></div><p>{S["p"]}</p></div>\n'
                f'    <div class="lifes">{cards}</div>\n  </div>\n</section>')
     # dilemmas
-    cards = ''.join(f'<article class="dil" id="d-{i}"><h3>{h}</h3><p class="story">{st}</p>{ul(qs)}<p class="touch"><span>{D["touch"]}</span> {t}</p></article>'
-                    for i, h, st, qs, t in D['items'])
+    cards = ''.join(f'<article class="dil" id="d-{i}"><h3>{h}</h3><p class="story">{st}</p>{ul(qs)}<p class="touch"><span>{D["touch"]}</span> {t}</p>'
+                    + (f'<p class="dgd"><span>{GUI[lang]["used"]}</span> <a href="{pre}conversations.html#{STORY_GUIDE[i]}">{gname(STORY_GUIDE[i], lang)} →</a></p>' if i in STORY_GUIDE else '')
+                    + '</article>' for i, h, st, qs, t in D['items'])
     out.append(f'<section class="sec" id="dilemmas" aria-labelledby="dl-h">\n  <div class="wrap">\n'
                f'    <div class="sec-head"><div><span class="kicker">{D["k"]}</span><h2 id="dl-h">{D["h"]}</h2></div><p>{D["p"]}</p></div>\n'
                f'    <div class="dils">{cards}</div>\n  </div>\n</section>')
@@ -350,10 +361,12 @@ def block(lang):
     cards = ''
     for gid, h, intro, groups, tip in C['guides']:
         body = ''.join((f'<h4>{gh}</h4>' if gh else '') + ('<ol>' if not gh and len(qs) > 6 else '<ul>') + ''.join(f'<li>{q}</li>' for q in qs) + ('</ol>' if not gh and len(qs) > 6 else '</ul>') for gh, qs in groups)
-        cards += (f'<article class="guide-c" id="{gid}"><h3>{h}</h3><p class="gi">{intro}</p>{body}<p class="gt">{tip}</p>'
+        import guides_extra
+        cards += (f'<article class="guide-c" id="{gid}"><h3>{h}</h3><p class="gmeta">{guides_extra.X[gid][lang]["when"]}</p><p class="gi">{intro}</p>{body}<p class="gt">{tip}</p>'
                   f'<p class="gp"><a class="btn ghost" href="{GPDF(gid, lang)}" download>{C["print"]} (PDF)</a></p>'
                   f'<p class="gfoot">humanandfaithful.ai</p></article>')
     out.append(f'<section class="sec" id="together" aria-labelledby="tg-h">\n  <div class="wrap">\n'
                f'    <div class="sec-head"><div><span class="kicker">{C["k"]}</span><h2 id="tg-h">{C["h"]}</h2></div><p>{C["p"]}</p></div>\n'
+               f'    <nav class="gchoose" aria-label="{GUI[lang]["who"]}"><span>{GUI[lang]["who"]}</span>' + ''.join(f'<a href="#{g}">{t}</a>' for g, t in GCHIP[lang].items()) + '</nav>\n'
                f'    <div class="guides-c">{cards}</div>\n  </div>\n</section>')
     return '\n\n'.join(out)

@@ -829,6 +829,7 @@ a.move:hover .ph{filter:brightness(1.05)}
 .sgr span{font-weight:700;color:var(--coral);margin-right:4px}
 .sgprac>a{font-weight:700;color:var(--coral)}
 .sgarch ul{list-style:none;padding:0;margin:0;display:flex;gap:16px;flex-wrap:wrap}
+.sgguide{margin:18px 0 0;background:var(--navy);color:var(--on-navy);border-radius:var(--r);padding:clamp(20px,3vw,28px);display:grid;gap:6px}.sgguide .kicker{color:#f2a48c}.sgguide h3{font:400 clamp(26px,3vw,34px)/1.1 var(--serif);margin:0}.sgguide h3 a{color:#fff;text-decoration:none}.sgguide p{margin:0;color:var(--on-navy-soft);max-width:60ch}.sgguide .btn{justify-self:start;color:#fff;border-color:#fff;margin-top:6px}
 .sgreads{margin:26px 0 0;background:var(--mist);border-radius:var(--r);padding:clamp(20px,3vw,30px)}
 .sgreads h2{font:400 clamp(28px,3vw,36px)/1.1 var(--serif);margin:0 0 4px}
 .sgrp{margin:0 0 16px;color:var(--soft)}
@@ -845,3 +846,20 @@ a.move:hover .ph{filter:brightness(1.05)}
 .sggrid{grid-template-columns:1fr 1fr!important;gap:0 24px}.sgitem{padding:9px 0 10px;break-inside:avoid}.sgitem h3{font-size:17px;margin:2px 0 4px}.sgitem p{font-size:11.5px;margin:0 0 5px}.sgsrc{font-size:9.5px!important}
 .sgextra{grid-template-columns:repeat(3,1fr)!important;gap:10px;margin:12px 0 8px;break-inside:avoid}.sgextra>div{padding:12px}.sgextra p{font-size:11px}.sgstat b{font-size:34px;margin:4px 0}.sgterm h3,.sgprac h3{font-size:19px}
 .src{font-size:9.5px}}
+/* end AI Signal */
+
+/* Guide finding */
+.gchoose{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:0 0 clamp(22px,3vw,32px)}
+.gchoose span{font-weight:700;color:var(--coral);margin-right:4px}
+.gchoose a{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15.5px;color:var(--ink);text-decoration:none}
+.gchoose a:hover{border-color:var(--ink)}
+.gmeta{font:600 14px/1.3 var(--sans);color:var(--coral);margin:-2px 0 8px}
+.life .lgd span,.dil .dgd span{display:block;font:600 15px/1 var(--sans);color:var(--coral);margin-bottom:6px}
+.life .lgd a{margin-right:14px}
+.dil .dgd{margin:10px 0 0}
+.gstrip{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;margin-top:clamp(24px,3vw,36px);padding:clamp(20px,3vw,28px) clamp(20px,3vw,32px);background:var(--navy);color:var(--on-navy);border-radius:var(--r);text-decoration:none}
+.gstrip .kicker{color:#f2a48c}
+.gstrip h3{font:400 clamp(26px,3vw,36px)/1.1 var(--serif);margin:4px 0 8px;color:#fff}
+.gstrip p{margin:0;color:var(--on-navy-soft);max-width:62ch}
+.gstrip .btn{flex:0 0 auto}
+.gstrip:hover .btn{filter:brightness(1.06)}
