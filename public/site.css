@@ -902,3 +902,4 @@ a.move:hover .ph{filter:brightness(1.05)}
 .amedia .aaudio p:not(.aaudio-k){font-size:inherit;line-height:inherit;max-width:none}
 .amedia .aaudio h3,.amedia .akey-t h3{font:400 clamp(24px,2.4vw,30px)/1.15 var(--serif);margin:0 0 8px}
 .amedia .aaudio .aaudio-k{font-size:12px;margin:0 0 6px}
+.amain .amade{font:700 13px/1.3 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);margin:26px 0 8px}
