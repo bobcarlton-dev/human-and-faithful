@@ -139,6 +139,27 @@ for lang, c in L.items():
         b = home.index('</section>', hh) + len('</section>')
     home = home[:b] + '\n\n' + xsection(k, h, p, cards(skip='traditions'), 'mist') + home[b:]
     home = re.sub(r'<section class="sec prayline" id="praylink".*?</section>\n*', '', home, count=1, flags=re.S)
+    # ---- reorder and merge home sections (Dec 29, 2026)
+    mi2 = home.index('<main'); mi2 = home.index('>', mi2) + 1; me2 = home.index('</main>')
+    body2 = home[mi2:me2]
+    secs = re.findall(r'<section.*?</section>', body2, flags=re.S)
+    def key(t):
+        m = re.search(r'id="([^"]+)"', t[:200]) or re.search(r'aria-labelledby="([^"]+)"', t[:200])
+        return m.group(1) if m else t[:40]
+    by = {key(t): t for t in secs}
+    v = by.pop('voices-h'); vin = re.search(r'<div class="voices">.*?\n    </div>', v, flags=re.S).group(0)
+    sh = by['shape']; hd = sh.index('</div>', sh.index('<div class="sec-head">')); hd = sh.index('</div>', hd + 6) + 6
+    by['shape'] = sh[:hd] + '\n    ' + vin.replace('class="voices"', 'class="voices shvoices"') + sh[hd:]
+    order = ['h1', 'worries', 'start', 'weekly', 'hold-h', 'guides', 'ckpreview', 'shape', 'act', 'x-h', 'involved', 'about']
+    assert set(order) == set(by), (set(by) ^ set(order))
+    out2 = []
+    for i, k2 in enumerate(order):
+        t = by[k2]
+        if 0 < i:
+            want = 'mist' if i % 2 == 0 else ''
+            t = re.sub(r'<section class="sec( mist)?"', '<section class="sec' + (' mist' if want else '') + '"', t, count=1)
+        out2.append(t)
+    home = home[:mi2] + '\n' + '\n\n'.join(out2) + '\n' + home[me2:]
     home = links(home, None)
     home = re.sub(r'(<nav class="menu"[^>]*>.*?)<a href="[^"]*take-a-step\.html#try">[^<]*</a>(.*?</nav>)', r'\1\2', home, count=1, flags=re.S)
     open(D + c['home'], 'w').write(home)
