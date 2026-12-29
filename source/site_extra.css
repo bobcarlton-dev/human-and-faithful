@@ -86,3 +86,10 @@
 .shtry .shbtn{margin:18px 0 0}
 .shtry .shc{margin-top:14px}
 @media(max-width:900px){.shsteps{grid-template-columns:minmax(0,1fr)}}
+/* Spotlight with image */
+.rspot:has(.rimg){grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;gap:20px clamp(24px,3.5vw,44px)}
+.rspot .rimg{margin:0;border-radius:12px;overflow:hidden;grid-column:2;grid-row:1}
+.rspot .rimg img{display:block;width:100%;height:auto}
+.rspot:has(.rimg) blockquote{margin:16px 0 0;font-size:clamp(21px,2vw,26px);border-left:3px solid var(--coral);padding-left:16px}
+.rspot:has(.rimg) .rbtns{margin-top:16px}
+@media(max-width:760px){.rspot .rimg{grid-column:1;grid-row:auto}}
