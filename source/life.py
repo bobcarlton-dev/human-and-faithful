@@ -298,11 +298,15 @@ PPH = {
  'welcome':('photo-1516496467564-9b9a60a06bbd','Luke van Zyl','lukevz','WbUcuJNkSAY'),
  'review':('photo-1608459729189-6355b04088bc','Cartoons Plural','asobarks','brown-wooden-handle-on-brown-wooden-table-RqHz-ZLgHbU'),
  'study':('photo-1585066437544-6ca9b0e5bf1f','Gunnar Ridderström','gunnarridder','srTwM4rqXcU'),
- 'gathering':('photo-1782038523014-831222a83f32','Volodymyr Lymariev','','people-sitting-at-an-outdoor-table-with-many-pink-flowers-qSWpTzl0too'),
+ 'gathering':('local:images/practice-gathering.jpg','khezez','','https://www.pexels.com/photo/36799068/'),
 }
 def pfig(slug, lang, w=720, h=405, cls='ph prph'):
     pid, name, user, page = PPH[slug]
     X = ' target="_blank" rel="noopener"'
+    if pid.startswith('local:'):
+        lab = 'Foto' if lang == 'es' else 'Photo'
+        return (f'<figure class="{cls}"><img src="{pid[6:]}" alt="" loading="lazy" width="{w}" height="{h}">'
+                f'<figcaption>{lab}: {name} / <a href="{page}"{X}>Pexels</a></figcaption></figure>')
     who = f'<a href="https://unsplash.com/@{user}?utm_source=human_and_faithful&utm_medium=referral"{X}>{name}</a>' if user else name
     lab = 'Foto' if lang == 'es' else 'Photo'
     return (f'<figure class="{cls}"><img src="https://images.unsplash.com/{pid}?w={w}&h={h}&fit=crop&auto=format&q=70" alt="" loading="lazy" width="{w}" height="{h}">'
