@@ -138,6 +138,7 @@ for lang, c in L.items():
     if hh != -1 and home[b:hh].count('<section') == 1:
         b = home.index('</section>', hh) + len('</section>')
     home = home[:b] + '\n\n' + xsection(k, h, p, cards(skip='traditions'), 'mist') + home[b:]
+    home = re.sub(r'<section class="sec prayline" id="praylink".*?</section>\n*', '', home, count=1, flags=re.S)
     home = links(home, None)
     home = re.sub(r'(<nav class="menu"[^>]*>.*?)<a href="[^"]*take-a-step\.html#try">[^<]*</a>(.*?</nav>)', r'\1\2', home, count=1, flags=re.S)
     open(D + c['home'], 'w').write(home)
