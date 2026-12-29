@@ -71,3 +71,18 @@
 .shvoices blockquote::before{content:none}
 .shvoices figcaption b{font-size:15px}
 .shvoices figcaption span{font-size:14px;line-height:1.4;display:block;margin-top:2px}
+/* Try it together session */
+.shtry .shi{margin:0 0 18px}
+.shsteps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.shsteps>li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;background:#ffffff0d;border:1px solid #ffffff24;border-radius:14px;padding:18px 18px 16px}
+.shsteps .n{width:30px;height:30px;border-radius:50%;background:#f2a48c;color:#16243b;font:700 15px/30px var(--sans);text-align:center}
+.shsteps h4{font:600 17px/1.3 var(--sans);color:#fff;margin:4px 0 8px}
+.shsteps h4 span{font-weight:400;color:#c6d0de;font-size:14px}
+.shsteps p{font-size:15.5px;line-height:1.5;margin:0 0 8px}
+.shsteps .shp{font:italic 400 18px/1.35 var(--serif);color:#f6dccf;background:#00000026;border-left:3px solid #f2a48c;padding:8px 12px;border-radius:6px}
+.shsteps ul{margin:0;padding-left:18px;font-size:15.5px;line-height:1.5}
+.shsteps ul li{margin:0 0 6px}
+.shtry .shend{margin:18px 0 0;font-size:17px}
+.shtry .shbtn{margin:18px 0 0}
+.shtry .shc{margin-top:14px}
+@media(max-width:900px){.shsteps{grid-template-columns:minmax(0,1fr)}}

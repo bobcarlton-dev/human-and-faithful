@@ -391,7 +391,7 @@ G2 = {
     tryit='For one week, before you use AI for something, pause and ask, “Is this how I want to show up for someone?” Talk about what you noticed.',
     deeper='Many traditions teach that faithfulness in little things matters. What small practice keeps your faith close to your daily life?',
     safe=None,
-    res=[('Everyday life', 'everyday-life.html'), ('What faith traditions say', 'traditions.html'), ('A checklist for daily use', 'checklist.html')]),
+    res=[('Everyday life', 'everyday-life.html'), ('What faith traditions say', 'traditions.html'), ('A 30-minute group session (PDF)', 'files/try-it-together-session.pdf')]),
   'es': dict(title='Fieles en lo pequeño',
     intro='Para quienes quieren vivir su fe cada día. Una conversación sobre llevar lo que creemos a las pequeñas decisiones sobre la IA, las personas, el trabajo y lo que compramos.',
     when='40 minutos · Un grupo pequeño o una clase · Cualquier tradición de fe',
@@ -400,7 +400,7 @@ G2 = {
     tryit='Durante una semana, antes de usar la IA para algo, haz una pausa y pregúntate: “¿Así quiero estar presente para alguien?”. Conversen sobre lo que notaron.',
     deeper='Muchas tradiciones enseñan que ser fiel en lo pequeño importa. ¿Qué práctica pequeña mantiene tu fe cerca de tu vida diaria?',
     safe=None,
-    res=[('Vida diaria', 'everyday-life.html'), ('Qué dicen las tradiciones de fe', 'traditions.html'), ('Una lista para el uso diario', 'checklist.html')])},
+    res=[('Vida diaria', 'everyday-life.html'), ('Qué dicen las tradiciones de fe', 'traditions.html'), ('Una sesión en grupo de 30 minutos (PDF)', 'files/es-try-it-together-session.pdf')])},
 
  'g-mystery': {'practice': 'silence',
   'en': dict(title='Making Room for Mystery',

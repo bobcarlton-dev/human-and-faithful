@@ -15,13 +15,15 @@ T = {
    ('A network across traditions', f'<a href="{AIF}"{X}>AI and Faith</a> is a network of religious scholars, ethicists and technologists from many traditions. Together they bring faith into the public conversation about AI.'),
    ('Wisdom traditions inside AI companies', f'Some AI companies now ask religious and philosophical traditions for help. At Anthropic, <a href="{CHLOE}"{X}>Chloe S. Lubinski</a> leads research and partnerships with the world’s wisdom traditions.'),
   ],
-  th='Try it together',
-  tp='A class, youth group or council can learn a lot by trying AI side by side. A few ways to start:',
-  tl=['Ask a chatbot about a passage you know well. Then compare its answer with what your own teachers say.',
-      'Ask it about a feast, fast or holy day in your tradition, and check what it gets wrong.',
-      'Have it draft a prayer. Talk about what you would change, and why.',
-      'Read one of the <a href="what-would-you-do.html">What would you do?</a> stories and decide where your group draws the line.'],
-  tc=f'Bob leads workshops and hackathons where groups do this together. <a href="{CAL}"{X}>Schedule a time to talk</a>.'),
+  th='Try it together: a 30-minute session',
+  tp='You need one phone or laptop with a free chatbot, like ChatGPT, Gemini or Claude, and a few people around a table. One person types. Everyone else watches and talks.',
+  steps=[('Ask about something you know well', '10 minutes', 'Pick a story, verse or teaching your group knows by heart. Type this:', '“Explain [the passage] and what it means for how I should live.”', 'Read the answer out loud. What did it get right? What did it miss, flatten or get wrong?'),
+         ('Ask about your own tradition', '10 minutes', 'Type this:', '“How does my community celebrate [a feast, fast or holy day]?”', 'Check the answer against what your elders or teachers would say.'),
+         ('Talk about it', '10 minutes', '', '', '')],
+  qs=['Where would you trust this answer, and where wouldn’t you?', 'What would a person in your community have noticed that the AI didn’t?', 'Is there anything you’d never ask it?'],
+  end='<b>Before you leave,</b> have each person name one way they’ll use AI this week, and one thing they’ll keep for people.',
+  dl='Download this session (PDF)', more='Then try a <a href="what-would-you-do.html">What would you do?</a> story together.',
+  tc=f'Want help running this with your group? <a href="{CAL}"{X}>Schedule a time to talk</a>.'),
 'es': dict(k='La fe y el futuro de la IA', h='Las comunidades de fe ayudan a dar forma a la IA',
   p='Las personas de fe no solo reaccionan ante la IA. Algunas ayudan a decidir cómo se construye, cómo se prueba y quién responde por ella.',
   items=[
@@ -30,21 +32,29 @@ T = {
    ('Una red entre tradiciones', f'<a href="{AIF}"{X}>AI and Faith</a> (en inglés) es una red de estudiosos de la religión, especialistas en ética y tecnólogos de muchas tradiciones. Juntos llevan la fe a la conversación pública sobre la IA.'),
    ('Tradiciones de sabiduría dentro de empresas de IA', f'Algunas empresas de IA ya piden ayuda a tradiciones religiosas y filosóficas. En Anthropic, <a href="{CHLOE}"{X}>Chloe S. Lubinski</a> (en inglés) dirige la investigación y las alianzas con las tradiciones de sabiduría del mundo.'),
   ],
-  th='Pruébenlo juntos',
-  tp='Una clase, un grupo de jóvenes o un consejo pueden aprender mucho probando la IA lado a lado. Algunas formas de empezar:',
-  tl=['Pregúntenle a un chatbot sobre un pasaje que conozcan bien. Luego comparen su respuesta con lo que dicen sus propios maestros.',
-      'Pregúntenle sobre una fiesta, un ayuno o un día santo de su tradición, y revisen en qué se equivoca.',
-      'Pídanle que redacte una oración. Conversen sobre qué cambiarían y por qué.',
-      'Lean una de las historias de <a href="es-what-would-you-do.html">¿Qué harías tú?</a> y decidan dónde pone el límite su grupo.'],
-  tc=f'Bob dirige talleres y hackatones donde los grupos hacen esto juntos. <a href="{CAL}"{X}>Agenda una conversación</a>.'),
+  th='Pruébenlo juntos: una sesión de 30 minutos',
+  tp='Necesitan un teléfono o una computadora con un chatbot gratuito, como ChatGPT, Gemini o Claude, y unas cuantas personas alrededor de una mesa. Una persona escribe. Las demás miran y conversan.',
+  steps=[('Pregunten sobre algo que conocen bien', '10 minutos', 'Elijan una historia, un versículo o una enseñanza que su grupo conozca de memoria. Escriban esto:', '“Explica [el pasaje] y qué significa para cómo debo vivir.”', 'Lean la respuesta en voz alta. ¿Qué acertó? ¿Qué pasó por alto, simplificó demasiado o dijo mal?'),
+         ('Pregunten sobre su propia tradición', '10 minutos', 'Escriban esto:', '“¿Cómo celebra mi comunidad [una fiesta, un ayuno o un día santo]?”', 'Comparen la respuesta con lo que dirían sus mayores o sus maestros.'),
+         ('Conversen', '10 minutos', '', '', '')],
+  qs=['¿Dónde confiarían en esta respuesta, y dónde no?', '¿Qué habría notado una persona de su comunidad que la IA no notó?', '¿Hay algo que nunca le preguntarían?'],
+  end='<b>Antes de irse,</b> cada persona nombra una forma en que usará la IA esta semana y una cosa que guardará para las personas.',
+  dl='Descarga esta sesión (PDF)', more='Después, prueben juntos una historia de <a href="es-what-would-you-do.html">¿Qué harías tú?</a>.',
+  tc=f'¿Quieren ayuda para hacer esto con su grupo? <a href="{CAL}"{X}>Agenda una conversación</a>.'),
 }
 
 def block(lang):
     c = T[lang]
     cards = ''.join(f'<div class="shcard"><h3>{h}</h3><p>{p}</p></div>' for h, p in c['items'])
-    tl = ''.join(f'<li>{x}</li>' for x in c['tl'])
+    def step(i, t):
+        h, m, intro, prompt, after = t
+        inner = (f'<p>{intro}</p>' if intro else '') + (f'<p class="shp">{prompt}</p>' if prompt else '') + (f'<p>{after}</p>' if after else '')
+        if i == 2: inner += '<ul>' + ''.join(f'<li>{q}</li>' for q in c['qs']) + '</ul>'
+        return f'<li><span class="n">{i+1}</span><div><h4>{h} <span>· {m}</span></h4>{inner}</div></li>'
+    tl = ''.join(step(i, t) for i, t in enumerate(c['steps']))
+    pdf = f'files/{"es-" if lang == "es" else ""}try-it-together-session.pdf'
     return (f'<section class="sec" id="shape" aria-labelledby="sh-h">\n  <div class="wrap">\n'
             f'    <div class="sec-head"><div><span class="kicker">{c["k"]}</span><h2 id="sh-h">{c["h"]}</h2></div><p>{c["p"]}</p></div>\n'
             f'    <div class="shgrid">{cards}</div>\n'
-            f'    <div class="shtry"><h3>{c["th"]}</h3><p>{c["tp"]}</p><ul>{tl}</ul><p class="shc">{c["tc"]}</p></div>\n'
+            f'    <div class="shtry"><h3>{c["th"]}</h3><p class="shi">{c["tp"]}</p><ol class="shsteps">{tl}</ol><p class="shend">{c["end"]}</p><p class="shbtn"><a class="btn coral" href="{pdf}" download>{c["dl"]}</a></p><p class="shc">{c["more"]} {c["tc"]}</p></div>\n'
             '  </div>\n</section>\n\n')
