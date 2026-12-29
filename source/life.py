@@ -308,11 +308,21 @@ def pfig(slug, lang, w=720, h=405, cls='ph prph'):
     return (f'<figure class="{cls}"><img src="https://images.unsplash.com/{pid}?w={w}&h={h}&fit=crop&auto=format&q=70" alt="" loading="lazy" width="{w}" height="{h}">'
             f'<figcaption>{lab}: {who} / <a href="https://unsplash.com/photos/{page}?utm_source=human_and_faithful&utm_medium=referral"{X}>Unsplash</a></figcaption></figure>')
 
+import guides_new as GN
+for _l in ('en', 'es'):
+    if not any(g[0] == 'g-keep' for g in CONV[_l]['guides']):
+        CONV[_l]['guides'] += [(g, GN.G[g][_l]['title'], GN.G[g][_l]['intro'], [(None, GN.G[g][_l]['qs'])], GN.G[g][_l]['tryit']) for g in GN.ORDER]
+CONV['en']['p'] = 'Sixteen free guides for talking about AI with the people you love, work with and live near. Each one prints on two pages. No preparation needed.'
+CONV['es']['p'] = 'Dieciséis guías gratuitas para conversar sobre la IA con las personas que quieres, con quienes trabajas y con tus vecinos. Cada una se imprime en dos páginas. No hace falta preparar nada.'
 GFILES = {'g-dinner': 'dinner-table', 'g-grand': 'grandparents-and-grandchildren', 'g-mixed': 'families-with-different-beliefs',
-          'g-youth': 'youth-group-session-on-ai', 'g-youth2': 'youth-group-session-on-prayer-and-phones', 'g-leaders': 'start-for-faith-leaders'}
+          'g-youth': 'youth-group-session-on-ai', 'g-youth2': 'youth-group-session-on-prayer-and-phones', 'g-leaders': 'start-for-faith-leaders',
+          'g-keep': 'things-we-will-keep-human', 'g-growing': 'growing-up-human', 'g-chatfriend': 'when-a-chatbot-becomes-a-friend',
+          'g-workchange': 'who-am-i-if-my-work-changes', 'g-human': 'what-makes-us-human', 'g-real': 'whats-real-anymore',
+          'g-agreement': 'our-family-ai-agreement', 'g-wisdom': 'what-wisdom-will-we-pass-on', 'g-sayno': 'the-freedom-to-say-no',
+          'g-leading': 'leading-humans-in-an-age-of-ai'}
 def GPDF(gid, lang): return f'files/{"es-" if lang == "es" else ""}guide-{GFILES[gid]}.pdf'
-READ_GUIDES = {'parenting': ['g-dinner', 'g-grand'], 'friendship': ['g-youth2'], 'faith': ['g-mixed'], 'scams': ['g-grand'], 'caregiving': ['g-grand'], 'work': ['g-leaders']}
-STORY_GUIDE = {'condolence': 'g-dinner', 'voice': 'g-grand', 'checkin': 'g-mixed', 'homework': 'g-youth', 'latenight': 'g-youth', 'prayer': 'g-youth2', 'sermon': 'g-leaders'}
+READ_GUIDES = {'parenting': ['g-agreement', 'g-growing', 'g-dinner'], 'friendship': ['g-chatfriend', 'g-youth2'], 'faith': ['g-mixed', 'g-human'], 'scams': ['g-grand'], 'caregiving': ['g-wisdom', 'g-grand'], 'work': ['g-workchange', 'g-leading'], 'fairness': ['g-sayno']}
+STORY_GUIDE = {'fake': 'g-real', 'condolence': 'g-dinner', 'voice': 'g-grand', 'checkin': 'g-mixed', 'homework': 'g-youth', 'latenight': 'g-youth', 'prayer': 'g-youth2', 'sermon': 'g-leaders'}
 GCHIP = {'en': {'g-dinner': 'Family dinner', 'g-grand': 'Grandparents and grandkids', 'g-mixed': 'Mixed beliefs', 'g-youth': 'Youth group on AI', 'g-youth2': 'Youth group on prayer', 'g-leaders': 'Church leaders'},
          'es': {'g-dinner': 'Cena en familia', 'g-grand': 'Abuelos y nietos', 'g-mixed': 'Creencias distintas', 'g-youth': 'Jóvenes y la IA', 'g-youth2': 'Jóvenes y la oración', 'g-leaders': 'Líderes de iglesia'}}
 GUI = {'en': dict(talk='Talk about it', used='Used in', who='Who’s at the table?', guide=' guide'),
@@ -357,16 +367,36 @@ def block(lang):
     out.append(f'<section class="sec" id="practices" aria-labelledby="pr-h">\n  <div class="wrap">\n'
                f'    <div class="sec-head"><div><span class="kicker">{P["k"]}</span><h2 id="pr-h">{P["h"]}</h2></div><p>{P["p"]}</p></div>\n'
                f'    <ol class="prs">{cards}</ol>\n    <p class="prnote">{P["note"]}</p>\n  </div>\n</section>')
-    # conversations
-    cards = ''
-    for gid, h, intro, groups, tip in C['guides']:
-        body = ''.join((f'<h4>{gh}</h4>' if gh else '') + ('<ol>' if not gh and len(qs) > 6 else '<ul>') + ''.join(f'<li>{q}</li>' for q in qs) + ('</ol>' if not gh and len(qs) > 6 else '</ul>') for gh, qs in groups)
-        import guides_extra
-        cards += (f'<article class="guide-c" id="{gid}"><h3>{h}</h3><p class="gmeta">{guides_extra.X[gid][lang]["when"]}</p><p class="gi">{intro}</p>{body}<p class="gt">{tip}</p>'
-                  f'<p class="gp"><a class="btn ghost" href="{GPDF(gid, lang)}" download>{C["print"]} (PDF)</a></p>'
-                  f'<p class="gfoot">humanandfaithful.ai</p></article>')
+    # conversations, grouped by setting
+    import guides_extra
+    U = GN.UI[lang]
+    def prac_line(slug):
+        i = SL.index(slug); ph, pdo, _ = PRA[lang]['items'][i]
+        return f'<p class="gpr"><span>{U["practice"]}</span> <a href="{pre}practices.html#p-{slug}">{ph}</a>. {pdo}</p>'
+    def card(g):
+        gid, h, intro, groups, tip = g
+        dl = f'<p class="gp"><a class="btn ghost" href="{GPDF(gid, lang)}" download>{C["print"]} (PDF)</a></p>'
+        if gid in GN.G:
+            d = GN.G[gid][lang]; slug = GN.G[gid]['practice']; when = d['when']
+            inner = (f'<h4>{U["story"]}</h4><p class="gstory"><b>{d["story"][0]}.</b> {d["story"][1]}</p>'
+                     f'<h4>{U["talk"]}</h4><ol class="g5">' + ''.join(f'<li>{q}</li>' for q in d['qs']) + '</ol>'
+                     f'<h4>{U["tryit"]}</h4><p>{d["tryit"]}</p>{prac_line(slug)}'
+                     f'<h4>{U["deeper"]}</h4><p>{d["deeper"]}</p>'
+                     + (f'<div class="gsafe"><b>{U["safe"]}</b> {d["safe"]}</div>' if d['safe'] else '')
+                     + f'<h4>{U["res"]}</h4><ul class="gres">' + ''.join(f'<li><a href="{u if u.startswith("http") else (pre + u if not u.startswith("index.html") else ("" if lang=="en" else "es.html") + u[len("index.html"):] if lang=="es" else u)}"{" target=\"_blank\" rel=\"noopener\"" if u.startswith("http") else ""}>{t}</a></li>' for t, u in d['res']) + '</ul>')
+        else:
+            slug = guides_extra.X[gid]['practice']; when = guides_extra.X[gid][lang]['when']
+            inner = ''.join((f'<h4>{gh}</h4>' if gh else '') + ('<ol>' if not gh and len(qs) > 6 else '<ul>') + ''.join(f'<li>{q}</li>' for q in qs) + ('</ol>' if not gh and len(qs) > 6 else '</ul>') for gh, qs in groups) + f'<p class="gt">{tip}</p>' + prac_line(slug)
+        return (f'<article class="guide-c" id="{gid}"><h3>{h}</h3><p class="gmeta">{when}</p><p class="gi">{intro}</p>'
+                f'<details class="gdet"><summary><span class="o">{U["open"]}</span><span class="c">{U["close"]}</span></summary>{inner}</details>{dl}'
+                f'<p class="gfoot">humanandfaithful.ai</p></article>')
+    allg = {g[0]: g for g in C['guides']}
+    groups_html = ''
+    for key, name, desc in GN.SETTINGS[lang]:
+        gs = [allg[g] for g, s in GN.SETTING_OF.items() if s == key]
+        groups_html += (f'<div class="gset" id="s-{key}"><div class="gseth"><h3>{name}</h3><p>{desc}</p></div><div class="guides-c">' + ''.join(card(g) for g in gs) + '</div></div>')
     out.append(f'<section class="sec" id="together" aria-labelledby="tg-h">\n  <div class="wrap">\n'
                f'    <div class="sec-head"><div><span class="kicker">{C["k"]}</span><h2 id="tg-h">{C["h"]}</h2></div><p>{C["p"]}</p></div>\n'
-               f'    <nav class="gchoose" aria-label="{GUI[lang]["who"]}"><span>{GUI[lang]["who"]}</span>' + ''.join(f'<a href="#{g}">{t}</a>' for g, t in GCHIP[lang].items()) + '</nav>\n'
-               f'    <div class="guides-c">{cards}</div>\n  </div>\n</section>')
+               f'    <nav class="gchoose" aria-label="{U["settings"]}"><span>{U["settings"]}</span>' + ''.join(f'<a href="{pre}conversations.html#s-{k}">{n}</a>' for k, n, _ in GN.SETTINGS[lang]) + '</nav>\n'
+               f'    {groups_html}\n  </div>\n</section>')
     return '\n\n'.join(out)

@@ -1,13 +1,12 @@
 # Two-page printable conversation guides (EN and ES), matching the site's look.
 # Writes /home/claude/guide-print/<id>-<lang>.html; guides_pdf.js turns them into human-and-faithful/files/*.pdf
-import os, life, guides_extra as GX
+import os, life, guides_extra as GX, guides_new as GN
 from brief_print import FACES, LOGO, CSS as BCSS
 SITE = 'https://humanandfaithful.ai/'
 OUT = '/home/claude/guide-print/'
 os.makedirs(OUT, exist_ok=True)
 
-FILES = {'g-dinner': 'dinner-table', 'g-grand': 'grandparents-and-grandchildren', 'g-mixed': 'families-with-different-beliefs',
-         'g-youth': 'youth-group-session-on-ai', 'g-youth2': 'youth-group-session-on-prayer-and-phones', 'g-leaders': 'start-for-faith-leaders'}
+FILES = life.GFILES
 def pdf_name(gid, lang):
     return f'files/{"es-" if lang == "es" else ""}guide-{FILES[gid]}.pdf'
 
@@ -103,8 +102,60 @@ def build(gid, lang):
  {foot(2)}
 </section></body></html>"""
 
+CSS2 = """
+.story1{background:#fff;border:1px solid #e2ddd2;border-left:4px solid #c0563b;border-radius:14px;padding:13px 16px;margin-top:14px}
+.story1 h2{font:400 19pt/1.05 'Instrument Serif';margin:5px 0 5px}
+.story1 p{margin:0;font-size:11.6pt}
+.q5{flex:1;padding-top:14px}
+.q5 h2{font:400 20pt/1 'Instrument Serif';margin:0 0 10px}
+.q5 ol{margin:0;padding-left:24px}
+.q5 li{font-size:13.2pt;line-height:1.36;margin:0 0 12px}
+.q5 li::marker{font:400 15pt 'Instrument Serif';color:#c0563b}
+.deep{margin-top:16px;padding:14px 16px;border-radius:14px;background:#e9eff6}
+.deep h2{font:400 20pt/1 'Instrument Serif';margin:4px 0 6px}
+.deep p{margin:0;font-size:12pt}
+.safe{margin-top:14px;padding:11px 14px;border-radius:10px;border-left:4px solid #c0563b;background:#fff6f2;font-size:10.6pt}
+.safe b{display:block;color:#c0563b;margin-bottom:3px}
+"""
+
+def build_new(gid, lang):
+    u = L[lang]; d = GN.G[gid][lang]; U = GN.UI[lang]; slug = GN.G[gid]['practice']
+    pi = life.SL.index(slug); ph, pdo, proots = life.PRA[lang]['items'][pi]
+    def lk(h):
+        if h.startswith('http'): return h
+        if h.startswith('index.html'): return SITE + (('es.html' + h[len('index.html'):]) if lang == 'es' else h)
+        return SITE + u['pre'] + h
+    page = 'conversations.html'
+    setting = [n for k, n, _ in GN.SETTINGS[lang] if k == GN.SETTING_OF[gid]][0]
+    foot = lambda n: (f'<div class="foot"><span><a href="{SITE}{u["pre"]}{page}"><b>humanandfaithful.ai</b></a> · {u["foot"]}</span><span>{d["title"]} · {n}/2</span></div>')
+    top = f'<div class="top"><a class="brand" href="{SITE}{"" if lang=="en" else "es.html"}">{LOGO}Human and Faithful</a><span>{u["kick"]} · {setting}</span></div>'
+    qs = ''.join(f'<li>{q}</li>' for q in d['qs'])
+    res = ''.join(f'<a href="{lk(h)}">{t} →</a>' for t, h in d['res'])
+    safe = f'<div class="safe"><b>{U["safe"]}</b>{d["safe"]}</div>' if d['safe'] else ''
+    return f"""<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><title>{d['title']}</title><style>{FACES}{CSS}{CSS2}</style></head><body>
+<section class="page">
+ {top}
+ <div class="ghead"><span class="kick">{u['kick']}</span><h1>{d['title']}</h1><p>{d['intro']}</p></div>
+ <div class="meta" style="grid-template-columns:1fr"><div class="when">{d['when']}</div></div>
+ <div class="story1"><span class="kick">{U['story']}</span><h2>{d['story'][0]}</h2><p>{d['story'][1]}</p></div>
+ <div class="q5"><h2>{U['talk']}</h2><ol>{qs}</ol></div>
+ <div class="tip"><span class="kick">{U['tryit']}</span><p>{d['tryit']}</p></div>
+ {foot(1)}
+</section>
+<section class="page">
+ {top}
+ <div class="deep"><span class="kick">{U['deeper']}</span><h2>{'A question for your faith or values' if lang=='en' else 'Una pregunta para tu fe o tus valores'}</h2><p>{d['deeper']}</p></div>
+ {safe}
+ <div class="dual">
+  <div><span class="kick">{U['practice']}</span><h3><a href="{SITE}{u['practices']}#p-{slug}">{ph}</a></h3><p>{pdo}</p><p class="r" style="color:#525e70"><b style="color:#c0563b">{u['roots']}</b> {proots}</p></div>
+  <div class="links"><span class="kick">{U['res']}</span>{res}<a href="{SITE}{u['pre']}{page}">{'All the conversation guides' if lang=='en' else 'Todas las guías para conversar'} →</a></div>
+ </div>
+ <div class="notes"><span class="kick">{'Notes' if lang=='en' else 'Notas'}</span></div>
+ {foot(2)}
+</section></body></html>"""
+
 if __name__ == '__main__':
     for gid in FILES:
         for lang in ('en', 'es'):
-            open(f'{OUT}{gid}-{lang}.html', 'w').write(build(gid, lang))
+            open(f'{OUT}{gid}-{lang}.html', 'w').write(build_new(gid, lang) if gid in GN.G else build(gid, lang))
     print('guides html ok')
