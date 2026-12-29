@@ -53,7 +53,7 @@ L = {
 }
 ID2PAGE = {sid: pg for pg, sid in MOVED}
 EXTRA = {'try': 'take-a-step', 'pray': 'library'}  # sections folded into another moved page
-FIRST = {'pray'}  # extra sections that go above the page's own section
+FIRST = set()  # extra sections that go above the page's own section
 
 import json, subprocess
 def check_data(lang):
