@@ -124,7 +124,7 @@ def build_new(gid, lang):
     def lk(h):
         if h.startswith('http'): return h
         if h.startswith('index.html'): return SITE + (('es.html' + h[len('index.html'):]) if lang == 'es' else h)
-        return SITE + u['pre'] + h
+        return SITE + ('' if h.startswith('files/') else u['pre']) + h
     page = 'conversations.html'
     setting = [n for k, n, _ in GN.SETTINGS[lang] if k == GN.SETTING_OF[gid]][0]
     foot = lambda n: (f'<div class="foot"><span><a href="{SITE}{u["pre"]}{page}"><b>humanandfaithful.ai</b></a> · {u["foot"]}</span><span>{d["title"]} · {n}/2</span></div>')

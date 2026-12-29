@@ -312,16 +312,21 @@ import guides_new as GN
 for _l in ('en', 'es'):
     if not any(g[0] == 'g-keep' for g in CONV[_l]['guides']):
         CONV[_l]['guides'] += [(g, GN.G[g][_l]['title'], GN.G[g][_l]['intro'], [(None, GN.G[g][_l]['qs'])], GN.G[g][_l]['tryit']) for g in GN.ORDER]
-CONV['en']['p'] = 'Sixteen free guides for talking about AI with the people you love, work with and live near. Each one prints on two pages. No preparation needed.'
-CONV['es']['p'] = 'Dieciséis guías gratuitas para conversar sobre la IA con las personas que quieres, con quienes trabajas y con tus vecinos. Cada una se imprime en dos páginas. No hace falta preparar nada.'
+CONV['en']['p'] = 'Twenty-eight free guides for talking about AI with the people you love, work with and live near. Each one prints on two pages. No preparation needed.'
+CONV['es']['p'] = 'Veintiocho guías gratuitas para conversar sobre la IA con las personas que quieres, con quienes trabajas y con tus vecinos. Cada una se imprime en dos páginas. No hace falta preparar nada.'
 GFILES = {'g-dinner': 'dinner-table', 'g-grand': 'grandparents-and-grandchildren', 'g-mixed': 'families-with-different-beliefs',
           'g-youth': 'youth-group-session-on-ai', 'g-youth2': 'youth-group-session-on-prayer-and-phones', 'g-leaders': 'start-for-faith-leaders',
           'g-keep': 'things-we-will-keep-human', 'g-growing': 'growing-up-human', 'g-chatfriend': 'when-a-chatbot-becomes-a-friend',
           'g-workchange': 'who-am-i-if-my-work-changes', 'g-human': 'what-makes-us-human', 'g-real': 'whats-real-anymore',
           'g-agreement': 'our-family-ai-agreement', 'g-wisdom': 'what-wisdom-will-we-pass-on', 'g-sayno': 'the-freedom-to-say-no',
-          'g-leading': 'leading-humans-in-an-age-of-ai'}
+          'g-leading': 'leading-humans-in-an-age-of-ai',
+          'g-kitchen': 'ai-at-the-kitchen-table', 'g-trust': 'what-should-we-trust', 'g-lonely': 'showing-up-for-someone-who-is-lonely',
+          'g-figure': 'what-i-want-to-figure-out-for-myself', 'g-uncertain': 'making-peace-with-an-uncertain-future',
+          'g-beginner': 'becoming-a-beginner-again', 'g-goodlife': 'what-does-a-good-life-look-like-now',
+          'g-smallthings': 'faithfulness-in-the-small-things', 'g-mystery': 'making-room-for-mystery',
+          'g-leftbehind': 'who-gets-left-behind', 'g-neighbors': 'neighbors-with-a-voice', 'g-savingtime': 'what-are-we-saving-time-for'}
 def GPDF(gid, lang): return f'files/{"es-" if lang == "es" else ""}guide-{GFILES[gid]}.pdf'
-READ_GUIDES = {'parenting': ['g-agreement', 'g-growing', 'g-dinner'], 'friendship': ['g-chatfriend', 'g-youth2'], 'faith': ['g-mixed', 'g-human'], 'scams': ['g-grand'], 'caregiving': ['g-wisdom', 'g-grand'], 'work': ['g-workchange', 'g-leading'], 'fairness': ['g-sayno']}
+READ_GUIDES = {'parenting': ['g-agreement', 'g-growing', 'g-dinner'], 'friendship': ['g-chatfriend', 'g-lonely'], 'faith': ['g-mixed', 'g-human'], 'scams': ['g-trust', 'g-grand'], 'caregiving': ['g-lonely', 'g-wisdom'], 'work': ['g-workchange', 'g-leading'], 'fairness': ['g-sayno']}
 STORY_GUIDE = {'fake': 'g-real', 'condolence': 'g-dinner', 'voice': 'g-grand', 'checkin': 'g-mixed', 'homework': 'g-youth', 'latenight': 'g-youth', 'prayer': 'g-youth2', 'sermon': 'g-leaders'}
 GCHIP = {'en': {'g-dinner': 'Family dinner', 'g-grand': 'Grandparents and grandkids', 'g-mixed': 'Mixed beliefs', 'g-youth': 'Youth group on AI', 'g-youth2': 'Youth group on prayer', 'g-leaders': 'Church leaders'},
          'es': {'g-dinner': 'Cena en familia', 'g-grand': 'Abuelos y nietos', 'g-mixed': 'Creencias distintas', 'g-youth': 'Jóvenes y la IA', 'g-youth2': 'Jóvenes y la oración', 'g-leaders': 'Líderes de iglesia'}}
@@ -383,7 +388,7 @@ def block(lang):
                      f'<h4>{U["tryit"]}</h4><p>{d["tryit"]}</p>{prac_line(slug)}'
                      f'<h4>{U["deeper"]}</h4><p>{d["deeper"]}</p>'
                      + (f'<div class="gsafe"><b>{U["safe"]}</b> {d["safe"]}</div>' if d['safe'] else '')
-                     + f'<h4>{U["res"]}</h4><ul class="gres">' + ''.join(f'<li><a href="{u if u.startswith("http") else (pre + u if not u.startswith("index.html") else ("" if lang=="en" else "es.html") + u[len("index.html"):] if lang=="es" else u)}"{" target=\"_blank\" rel=\"noopener\"" if u.startswith("http") else ""}>{t}</a></li>' for t, u in d['res']) + '</ul>')
+                     + f'<h4>{U["res"]}</h4><ul class="gres">' + ''.join(f'<li><a href="{u if u.startswith("http") else (u if u.startswith("files/") else pre + u if not u.startswith("index.html") else ("" if lang=="en" else "es.html") + u[len("index.html"):] if lang=="es" else u)}"{" target=\"_blank\" rel=\"noopener\"" if u.startswith("http") else ""}>{t}</a></li>' for t, u in d['res']) + '</ul>')
         else:
             slug = guides_extra.X[gid]['practice']; when = guides_extra.X[gid][lang]['when']
             inner = ''.join((f'<h4>{gh}</h4>' if gh else '') + ('<ol>' if not gh and len(qs) > 6 else '<ul>') + ''.join(f'<li>{q}</li>' for q in qs) + ('</ol>' if not gh and len(qs) > 6 else '</ul>') for gh, qs in groups) + f'<p class="gt">{tip}</p>' + prac_line(slug)
