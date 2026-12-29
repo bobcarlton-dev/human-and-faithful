@@ -460,6 +460,10 @@ var CHECK=[
    [
     "Use AI backstage, be present frontstage",
     "Let AI help with research, scheduling and paperwork so you have more time with people. Make sure no one thinks they’re talking with you when AI is in the middle."
+   ],
+   [
+    "Think first, then ask",
+    "Before you ask AI, jot down what you already think. Then compare its answer with yours, and make the final call yourself."
    ]
   ],
   "pr": [

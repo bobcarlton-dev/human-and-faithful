@@ -460,6 +460,10 @@ var CHECK=[
    [
     "Usa la IA tras bambalinas y está presente al frente",
     "Deja que la IA ayude con la investigación, la agenda y el papeleo para tener más tiempo con la gente. Asegúrate de que nadie crea que habla contigo cuando la IA está de por medio."
+   ],
+   [
+    "Piensa primero y luego pregunta",
+    "Antes de preguntarle a la IA, anota lo que ya piensas. Luego compara su respuesta con la tuya y toma tú la decisión final."
    ]
   ],
   "pr": [

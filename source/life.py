@@ -189,7 +189,7 @@ DIL = {
 }
 
 PRA = {
-'en': dict(k='Practices', h='Practices for being human', p='Small things anyone can do, whatever you believe. Each one has deep roots in faith traditions. Pick one and try it this week.',
+'en': dict(think='<b>Think first.</b> Wisdom lives in people. It comes from years of living, from hands that have held a newborn or a dying friend, and from habits practiced until they become part of us. AI has read about these things. It hasn’t lived them. So before you ask AI anything that matters, jot down what you already think. Then use its answer to check or stretch your thinking, and make the final call yourself.', k='Practices', h='Practices for being human', p='Small things anyone can do, whatever you believe. Each one has deep roots in faith traditions. Pick one and try it this week.',
   note='These practices belong to living traditions. If you take one up, learn a little about where it comes from.',
   roots='Where it comes from',
   items=[
@@ -207,7 +207,7 @@ PRA = {
   ('Study together','Read something hard with a partner, and talk it through without asking a chatbot.','Jewish learning often happens in chavruta, two people reading a text side by side and questioning each other.'),
   ('Gathering','Go to a service, meeting or meal in person this week, and stay to talk afterward.','Many traditions treat gathering in person as part of faith itself, from Christian worship and the Jewish minyan to Friday prayers at the mosque and the Buddhist sangha.'),
   ]),
-'es': dict(k='Prácticas', h='Prácticas para ser humanos', p='Cosas pequeñas que cualquiera puede hacer, crea lo que crea. Cada una tiene raíces profundas en las tradiciones de fe. Elige una y pruébala esta semana.',
+'es': dict(think='<b>Piensa primero.</b> La sabiduría vive en las personas. Viene de años de vida, de manos que han sostenido a un recién nacido o a un amigo que muere, y de hábitos practicados hasta volverse parte de nosotros. La IA ha leído sobre estas cosas. No las ha vivido. Por eso, antes de preguntarle a la IA algo importante, anota lo que ya piensas. Luego usa su respuesta para revisar o ampliar lo que piensas, y toma tú la decisión final.', k='Prácticas', h='Prácticas para ser humanos', p='Cosas pequeñas que cualquiera puede hacer, crea lo que crea. Cada una tiene raíces profundas en las tradiciones de fe. Elige una y pruébala esta semana.',
   note='Estas prácticas pertenecen a tradiciones vivas. Si adoptas una, aprende un poco sobre su origen.',
   roots='De dónde viene',
   items=[
@@ -375,7 +375,7 @@ def block(lang):
                     for n, (h, do, r) in enumerate(P['items'], 1))
     out.append(f'<section class="sec" id="practices" aria-labelledby="pr-h">\n  <div class="wrap">\n'
                f'    <div class="sec-head"><div><span class="kicker">{P["k"]}</span><h2 id="pr-h">{P["h"]}</h2></div><p>{P["p"]}</p></div>\n'
-               f'    <ol class="prs">{cards}</ol>\n    <p class="prnote">{P["note"]}</p>\n  </div>\n</section>')
+               f'    <div class="prthink"><p>{P["think"]}</p></div>\n    <ol class="prs">{cards}</ol>\n    <p class="prnote">{P["note"]}</p>\n  </div>\n</section>')
     # conversations, grouped by setting
     import guides_extra
     U = GN.UI[lang]
