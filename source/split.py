@@ -21,12 +21,13 @@ L = {
          'questions':'Straight answers to the questions people ask most about AI and faith.',
          'traditions':'Guidance on AI from Christian, Jewish, Muslim, Buddhist and interfaith groups, side by side.',
          'glossary':'More than 100 terms you’ll run into, each explained in a sentence or two.',
-         'library':'Videos, books, podcasts and sites worth your time, in one searchable list.',
+         'library':'Prayers from many traditions, plus videos, books, podcasts and sites worth your time.',
          'everyday-life':'Short reads on friendship, parenting, work, grief, caregiving, faith, fairness, scams and data centers, with questions and one thing to try.',
          'what-would-you-do':'Eleven short stories about real choices with AI. Talk them over, alone or with others.',
          'practices':'Thirteen small practices for being human that anyone can try. Each one comes from a faith tradition.',
          'conversations':'Twenty-eight printable guides for families, friends, teens, people in transition, teams and communities.',
          'when-you-didnt-choose':'What you can do when AI shapes a decision about you, like asking for a person or acting with neighbors.'},
+   prayline=('Pray', 'Prayers for an age of AI, from many traditions'),
    home_card=('Home','Human and Faithful','Back to the start, with the paths, guides and checklist.'),
    more=('Go deeper','More to explore','Each has its own page to save or send to a friend.'),
    keep=('Keep exploring','Where to next'), open='Open',
@@ -38,19 +39,21 @@ L = {
          'questions':'Respuestas directas a lo que más pregunta la gente sobre la IA y la fe.',
          'traditions':'Orientaciones sobre la IA de grupos cristianos, judíos, musulmanes, budistas e interreligiosos, lado a lado.',
          'glossary':'Más de 100 términos que vas a encontrar, cada uno explicado en una o dos frases.',
-         'library':'Videos, libros, pódcasts y sitios que valen la pena, en una lista que puedes buscar.',
+         'library':'Oraciones de muchas tradiciones, y videos, libros, pódcasts y sitios que valen la pena.',
          'everyday-life':'Lecturas breves sobre la amistad, la crianza, el trabajo, el duelo, el cuidado de otros, la fe, la justicia, las estafas y los centros de datos, con preguntas y algo para probar.',
          'what-would-you-do':'Once historias breves sobre decisiones reales con la IA. Conversa sobre ellas, a solas o con otros.',
          'practices':'Trece prácticas pequeñas para ser humanos que cualquiera puede probar. Cada una viene de una tradición de fe.',
          'conversations':'Veintiocho guías para imprimir para familias, amigos, adolescentes, personas en cambio, equipos y comunidades.',
          'when-you-didnt-choose':'Qué puedes hacer cuando la IA influye en una decisión sobre ti, como pedir hablar con una persona o actuar con tus vecinos.'},
+   prayline=('Ora', 'Oraciones para la era de la IA, de muchas tradiciones'),
    home_card=('Inicio','Humanos y fieles','Vuelve al principio, con los caminos, las guías y la lista.'),
    more=('Para profundizar','Más para explorar','Cada una tiene su propia página para guardarla o mandársela a alguien.'),
    keep=('Sigue explorando','¿A dónde vas ahora?'), open='Abrir',
    prev=('Lista','Dieciocho hábitos cotidianos que llevan a la práctica las convicciones de este sitio. Aquí están los seis grupos. Abre la lista completa para marcarlos y llevar la cuenta.','Abrir la lista completa','hábitos')),
 }
 ID2PAGE = {sid: pg for pg, sid in MOVED}
-EXTRA = {'try': 'take-a-step'}  # sections folded into another moved page
+EXTRA = {'try': 'take-a-step', 'pray': 'library'}  # sections folded into another moved page
+FIRST = {'pray'}  # extra sections that go above the page's own section
 
 import json, subprocess
 def check_data(lang):
@@ -123,9 +126,13 @@ for lang, c in L.items():
             home = home[:a].rstrip() + '\n' + home[b:].lstrip('\n')
     for sid in EXTRA:
         a, b = section(home, sid)
-        home = home[:a].rstrip() + '\n' + home[b:].lstrip('\n')
+        if sid == 'pray':
+            pk, pt = c['prayline']
+            home = home[:a] + (f'<section class="sec prayline" id="praylink" aria-label="{pk}">\n  <div class="wrap"><a class="praygo" href="#pray"><span class="kicker">{pk}</span><span class="pt">{pt} →</span></a></div>\n</section>') + home[b:]
+        else:
+            home = home[:a].rstrip() + '\n' + home[b:].lstrip('\n')
     k, h, p = c['more']
-    a, b = re.search(r'<section class="[^"]*" id="pray"', home).start(), None
+    a, b = re.search(r'<section class="[^"]*" id="praylink"', home).start(), None
     b = home.index('</section>', a) + len('</section>')
     hh = home.find('aria-labelledby="hold-h"', b)
     if hh != -1 and home[b:hh].count('<section') == 1:
@@ -141,8 +148,8 @@ for lang, c in L.items():
     for pg, sid in MOVED:
         sec = heads[pg][0].replace('class="sec mist"', 'class="sec"')
         k, h = c['keep']
-        for ex in extra_secs.get(pg, []):
-            sec += '\n\n' + ex
+        for sid_x, ex in zip([k2 for k2, v in EXTRA.items() if v == pg], extra_secs.get(pg, [])):
+            sec = (ex + '\n\n' + sec) if sid_x in FIRST else (sec + '\n\n' + ex)
         body = '\n\n' + sec + '\n\n' + xsection(k, h, '', cards(skip=pg, home=True), 'mist') + '\n\n'
         t = head + body + tail
         # language switch goes to the matching page in the other language

@@ -120,7 +120,7 @@ X = {
           ('Budista', 'La meditación empieza muchas veces con solo fijarse en la respiración.'),
           ('Si no sigues una fe', 'Sentarse en silencio también sirve sin oración. La quietud le da a la mente espacio para calmarse.')]),
  'story': 'prayer', 'practice': 'silence',
- 'links': [('practices.html#p-silence', 'The Silence practice', 'La práctica del silencio'), ('index.html#pray', 'Prayers from many traditions', 'Oraciones de muchas tradiciones')],
+ 'links': [('practices.html#p-silence', 'The Silence practice', 'La práctica del silencio'), ('library.html#pray', 'Prayers from many traditions', 'Oraciones de muchas tradiciones')],
 },
 'g-leaders': {
  'en': dict(

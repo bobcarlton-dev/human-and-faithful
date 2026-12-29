@@ -411,7 +411,7 @@ G2 = {
     tryit='Spend ten minutes in silence each day this week, with no phone nearby. Notice what comes up.',
     deeper='Many traditions honor mystery and the limits of what we can know. What does yours teach about not knowing?',
     safe=None,
-    res=[('Prayers for an age of AI', 'index.html#pray'), ('What faith traditions say', 'traditions.html'), ('Practices for being human', 'practices.html')]),
+    res=[('Prayers for an age of AI', 'library.html#pray'), ('What faith traditions say', 'traditions.html'), ('Practices for being human', 'practices.html')]),
   'es': dict(title='Dejar espacio al misterio',
     intro='Para buscadores y personas de cualquier tradición. Una conversación sobre el silencio, la oración, la duda y las preguntas que no necesitamos que una máquina responda.',
     when='45 minutos · Un grupo pequeño · Empiecen con dos minutos de silencio',
@@ -420,7 +420,7 @@ G2 = {
     tryit='Pasa diez minutos en silencio cada día esta semana, sin el teléfono cerca. Fíjate en lo que surge.',
     deeper='Muchas tradiciones honran el misterio y los límites de lo que podemos saber. ¿Qué enseña la tuya sobre no saber?',
     safe=None,
-    res=[('Oraciones para la era de la IA', 'index.html#pray'), ('Qué dicen las tradiciones de fe', 'traditions.html'), ('Prácticas para ser humanos', 'practices.html')])},
+    res=[('Oraciones para la era de la IA', 'library.html#pray'), ('Qué dicen las tradiciones de fe', 'traditions.html'), ('Prácticas para ser humanos', 'practices.html')])},
 
  'g-leftbehind': {'practice': 'service',
   'en': dict(title='Who Gets Left Behind?',

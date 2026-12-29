@@ -892,3 +892,9 @@ a.move:hover .ph{filter:brightness(1.05)}
 .gsafe{border-left:4px solid var(--coral);background:#fff6f2;border-radius:8px;padding:10px 14px;margin:14px 0;font-size:16px}
 .gsafe b{display:block;color:var(--coral);margin-bottom:4px}
 .guide-c .gres{padding-left:20px;font-size:17px}
+/* Prayer link strip on home */
+.prayline{padding:0 0 clamp(22px,3vw,34px)}
+.praygo{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;background:var(--navy,#1b2a44);color:#fff;border-radius:18px;padding:clamp(18px,2.4vw,26px) clamp(20px,3vw,34px);text-decoration:none}
+.praygo .kicker{color:#f2a48c}
+.praygo .pt{font:400 clamp(24px,2.8vw,34px)/1.15 var(--serif)}
+.praygo:hover .pt{text-decoration:underline;text-underline-offset:4px}
