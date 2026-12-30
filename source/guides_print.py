@@ -71,7 +71,7 @@ def build(gid, lang):
     qg = ''.join(f'<div class="qgroup">' + (f'<h3 class="kick">{h}</h3>' if h else '') + '<ol>' + ''.join(f'<li>{q}</li>' for q in qs) + '</ol></div>' for h, qs in groups)
     qg += f'<div class="qgroup"><h3 class="kick">{x["moreh"]}</h3><ol>' + ''.join(f'<li>{q}</li>' for q in x['more']) + '</ol></div>'
     nq = sum(len(q) for _, q in groups) + len(x['more'])
-    dens = 'dense' if nq > 12 else ('mid' if nq > 9 else '')
+    dens = 'dense' if nq > 12 or (lang == 'es' and nq > 10) else ('mid' if nq > 8 else '')
     how = ''.join(f'<li>{h}</li>' for h in x['how'])
     wis = ''.join(f'<div><span class="kick">{t}</span><p>{w}</p></div>' for t, w in x['wisdom'])
     def lk(h):
@@ -94,6 +94,7 @@ def build(gid, lang):
  {top}
  <div class="story"><span class="kick">{u['story']}</span><h2><a href="{SITE}{u['stories']}">{dil[1]}</a></h2><p>{dil[2]}</p><ol>{''.join(f'<li>{q}</li>' for q in dil[3])}</ol></div>
  <div class="wis"><h2>{u['wis']}</h2><p class="wp">{u['wisp']}</p><div class="wgrid">{wis}</div></div>
+ <p class="ichoose" style="margin:0 0 10px">{GN.UI[lang]['choose']}</p>
  <div class="dual">
   <div><span class="kick">{u['prac']}</span><h3><a href="{SITE}{u['practices']}#p-{xx['practice']}">{ph}</a></h3><p>{pdo}</p><p class="r" style="color:#525e70"><b style="color:#c0563b">{u['roots']}</b> {proots}</p></div>
   <div class="links"><span class="kick">{u['more']}</span>{links}<a href="{SITE}{u['pre']}{page}">{'All the conversation guides' if lang=='en' else 'Todas las guías para conversar'} →</a></div>
@@ -103,6 +104,7 @@ def build(gid, lang):
 </section></body></html>"""
 
 CSS2 = """
+.ichoose{margin:8px 0 0;font-size:11.2pt;color:#16243b}.ichoose b{color:#c0563b}
 .story1{background:#fff;border:1px solid #e2ddd2;border-left:4px solid #c0563b;border-radius:14px;padding:13px 16px;margin-top:14px}
 .story1 h2{font:400 19pt/1.05 'Instrument Serif';margin:5px 0 5px}
 .story1 p{margin:0;font-size:11.6pt}
@@ -140,6 +142,7 @@ def build_new(gid, lang):
  <div class="story1"><span class="kick">{U['story']}</span><h2>{d['story'][0]}</h2><p>{d['story'][1]}</p></div>
  <div class="q5"><h2>{U['talk']}</h2><ol>{qs}</ol></div>
  <div class="tip"><span class="kick">{U['tryit']}</span><p>{d['tryit']}</p></div>
+ <p class="ichoose">{U['choose']}</p>
  {foot(1)}
 </section>
 <section class="page">

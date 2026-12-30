@@ -189,7 +189,7 @@ DIL = {
 }
 
 PRA = {
-'en': dict(think='<b>Think first.</b> Wisdom lives in people. It comes from years of living, from hands that have held a newborn or a dying friend, and from habits practiced until they become part of us. AI has read about these things. It hasn’t lived them. So before you ask AI anything that matters, jot down what you already think. Then use its answer to check or stretch your thinking, and make the final call yourself.', k='Practices', h='Practices for being human', p='Small things anyone can do, whatever you believe. Each one has deep roots in faith traditions. Pick one and try it this week.',
+'en': dict(think='<b>Think first.</b> Wisdom lives in people. It comes from years of living, from hands that have held a newborn or a dying friend, and from habits practiced until they become part of us. AI has read about these things. It hasn’t lived them. So before you ask AI anything that matters, jot down what you already think and what you actually want. Then use its answer to check or stretch your thinking, and make the final call yourself.', k='Practices', h='Practices for being human', p='Small things anyone can do, whatever you believe. Each one has deep roots in faith traditions. Pick one and try it this week.',
   note='These practices belong to living traditions. If you take one up, learn a little about where it comes from.',
   roots='Where it comes from',
   items=[
@@ -206,8 +206,9 @@ PRA = {
   ('Review','Before bed, look back on your day. Notice where AI helped and where it pulled you away from people.','The Examen, taught by Saint Ignatius of Loyola, is a short nightly prayer for looking back on the day with gratitude and honesty.'),
   ('Study together','Read something hard with a partner, and talk it through without asking a chatbot.','Jewish learning often happens in chavruta, two people reading a text side by side and questioning each other.'),
   ('Gathering','Go to a service, meeting or meal in person this week, and stay to talk afterward.','Many traditions treat gathering in person as part of faith itself, from Christian worship and the Jewish minyan to Friday prayers at the mosque and the Buddhist sangha.'),
+  ('Notice','When something about AI or the news stirs you up, pause. Notice where you feel it in your body, like a tight jaw, a knot in your stomach or shallow breathing. Take three slow breaths before you decide what to do.','Many traditions treat the body as a teacher, from the psalm’s call to be still to Buddhist attention to the body and the quiet of Quaker worship.'),
   ]),
-'es': dict(think='<b>Piensa primero.</b> La sabiduría vive en las personas. Viene de años de vida, de manos que han sostenido a un recién nacido o a un amigo que muere, y de hábitos practicados hasta volverse parte de nosotros. La IA ha leído sobre estas cosas. No las ha vivido. Por eso, antes de preguntarle a la IA algo importante, anota lo que ya piensas. Luego usa su respuesta para revisar o ampliar lo que piensas, y toma tú la decisión final.', k='Prácticas', h='Prácticas para ser humanos', p='Cosas pequeñas que cualquiera puede hacer, crea lo que crea. Cada una tiene raíces profundas en las tradiciones de fe. Elige una y pruébala esta semana.',
+'es': dict(think='<b>Piensa primero.</b> La sabiduría vive en las personas. Viene de años de vida, de manos que han sostenido a un recién nacido o a un amigo que muere, y de hábitos practicados hasta volverse parte de nosotros. La IA ha leído sobre estas cosas. No las ha vivido. Por eso, antes de preguntarle a la IA algo importante, anota lo que ya piensas y lo que de verdad quieres. Luego usa su respuesta para revisar o ampliar lo que piensas, y toma tú la decisión final.', k='Prácticas', h='Prácticas para ser humanos', p='Cosas pequeñas que cualquiera puede hacer, crea lo que crea. Cada una tiene raíces profundas en las tradiciones de fe. Elige una y pruébala esta semana.',
   note='Estas prácticas pertenecen a tradiciones vivas. Si adoptas una, aprende un poco sobre su origen.',
   roots='De dónde viene',
   items=[
@@ -224,6 +225,7 @@ PRA = {
   ('Repaso','Antes de dormir, repasa tu día. Fíjate dónde te ayudó la IA y dónde te alejó de las personas.','El examen, que enseñó san Ignacio de Loyola, es una breve oración nocturna para repasar el día con gratitud y honestidad.'),
   ('Estudiar juntos','Lee algo difícil con otra persona y conversen sobre ello sin preguntarle a un chatbot.','En la tradición judía se estudia a menudo en jevruta: dos personas leen un texto lado a lado y se hacen preguntas.'),
   ('Reunirse','Ve esta semana en persona a un servicio, una reunión o una comida, y quédate a conversar después.','Muchas tradiciones ven el reunirse en persona como parte de la fe, desde el culto cristiano y el minián judío hasta la oración del viernes en la mezquita y la sangha budista.'),
+  ('Notar','Cuando algo sobre la IA o las noticias te inquiete, haz una pausa. Fíjate en qué parte del cuerpo lo sientes, como la mandíbula tensa, un nudo en el estómago o la respiración corta. Respira lento tres veces antes de decidir qué hacer.','Muchas tradiciones ven el cuerpo como maestro, desde el llamado del salmo a estar quietos hasta la atención budista al cuerpo y el silencio del culto cuáquero.'),
   ]),
 }
 
@@ -299,12 +301,15 @@ PPH = {
  'review':('photo-1608459729189-6355b04088bc','Cartoons Plural','asobarks','brown-wooden-handle-on-brown-wooden-table-RqHz-ZLgHbU'),
  'study':('photo-1585066437544-6ca9b0e5bf1f','Gunnar Ridderström','gunnarridder','srTwM4rqXcU'),
  'gathering':('local:images/practice-gathering.jpg','khezez','','https://www.pexels.com/photo/36799068/'),
+ 'notice':('local:images/practice-notice.jpg','','',''),
 }
 def pfig(slug, lang, w=720, h=405, cls='ph prph'):
     pid, name, user, page = PPH[slug]
     X = ' target="_blank" rel="noopener"'
     if pid.startswith('local:'):
         lab = 'Foto' if lang == 'es' else 'Photo'
+        if not name:
+            return f'<figure class="{cls}"><img src="{pid[6:]}" alt="" loading="lazy" width="{w}" height="{h}"></figure>'
         return (f'<figure class="{cls}"><img src="{pid[6:]}" alt="" loading="lazy" width="{w}" height="{h}">'
                 f'<figcaption>{lab}: {name} / <a href="{page}"{X}>Pexels</a></figcaption></figure>')
     who = f'<a href="https://unsplash.com/@{user}?utm_source=human_and_faithful&utm_medium=referral"{X}>{name}</a>' if user else name
@@ -338,7 +343,7 @@ GUI = {'en': dict(talk='Talk about it', used='Used in', who='Who’s at the tabl
        'es': dict(talk='Conversen sobre esto', used='Se usa en', who='¿Quiénes están en la mesa?', guide='')}
 def gname(gid, lang):
     return [g for g in CONV[lang]['guides'] if g[0] == gid][0][1]
-SL = ['attention', 'presence', 'rest', 'silence', 'making', 'memory', 'service', 'wonder', 'gratitude', 'welcome', 'review', 'study', 'gathering']
+SL = ['attention', 'presence', 'rest', 'silence', 'making', 'memory', 'service', 'wonder', 'gratitude', 'welcome', 'review', 'study', 'gathering', 'notice']
 LPR = {'fairness':6,'friendship':9,'parenting':5,'work':10,'grief':5,'caregiving':6,'faith':12,'scams':6,'datacenter':7}
 LPRL = {'en':'A practice for this','es':'Una práctica para esto'}
 
@@ -389,13 +394,13 @@ def block(lang):
             d = GN.G[gid][lang]; slug = GN.G[gid]['practice']; when = d['when']
             inner = (f'<h4>{U["story"]}</h4><p class="gstory"><b>{d["story"][0]}.</b> {d["story"][1]}</p>'
                      f'<h4>{U["talk"]}</h4><ol class="g5">' + ''.join(f'<li>{q}</li>' for q in d['qs']) + '</ol>'
-                     f'<h4>{U["tryit"]}</h4><p>{d["tryit"]}</p>{prac_line(slug)}'
+                     f'<h4>{U["tryit"]}</h4><p>{d["tryit"]}</p>{prac_line(slug)}<p class="gchoose1">{U["choose"]}</p>'
                      f'<h4>{U["deeper"]}</h4><p>{d["deeper"]}</p>'
                      + (f'<div class="gsafe"><b>{U["safe"]}</b> {d["safe"]}</div>' if d['safe'] else '')
                      + f'<h4>{U["res"]}</h4><ul class="gres">' + ''.join(f'<li><a href="{u if u.startswith("http") else (u if u.startswith("files/") else pre + u if not u.startswith("index.html") else ("" if lang=="en" else "es.html") + u[len("index.html"):] if lang=="es" else u)}"{" target=\"_blank\" rel=\"noopener\"" if u.startswith("http") else ""}>{t}</a></li>' for t, u in d['res']) + '</ul>')
         else:
             slug = guides_extra.X[gid]['practice']; when = guides_extra.X[gid][lang]['when']
-            inner = ''.join((f'<h4>{gh}</h4>' if gh else '') + ('<ol>' if not gh and len(qs) > 6 else '<ul>') + ''.join(f'<li>{q}</li>' for q in qs) + ('</ol>' if not gh and len(qs) > 6 else '</ul>') for gh, qs in groups) + f'<p class="gt">{tip}</p>' + prac_line(slug)
+            inner = ''.join((f'<h4>{gh}</h4>' if gh else '') + ('<ol>' if not gh and len(qs) > 6 else '<ul>') + ''.join(f'<li>{q}</li>' for q in qs) + ('</ol>' if not gh and len(qs) > 6 else '</ul>') for gh, qs in groups) + f'<p class="gt">{tip}</p>' + prac_line(slug) + f'<p class="gchoose1">{U["choose"]}</p>'
         return (f'<article class="guide-c" id="{gid}"><h3>{h}</h3><p class="gmeta">{when}</p><p class="gi">{intro}</p>'
                 f'<details class="gdet"><summary><span class="o">{U["open"]}</span><span class="c">{U["close"]}</span></summary>{inner}</details>{dl}'
                 f'<p class="gfoot">humanandfaithful.ai</p></article>')

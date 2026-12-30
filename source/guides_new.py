@@ -30,10 +30,10 @@ SETTING_OF = {
 UI = {
  'en': dict(story='Begin with a story', talk='Talk together', tryit='Try something this week', practice='A practice for this',
             deeper='Go a little deeper', safe='Keep each other safe', res='For more help', open='Open the guide', close='Close the guide',
-            settings='Where will you talk?'),
+            settings='Where will you talk?', choose='<b>Before you go,</b> each person finishes the sentence “I choose…” out loud.'),
  'es': dict(story='Empieza con una historia', talk='Conversen', tryit='Prueba algo esta semana', practice='Una práctica para esto',
             deeper='Un poco más hondo', safe='Cuídense', res='Para más ayuda', open='Abrir la guía', close='Cerrar la guía',
-            settings='¿Dónde van a conversar?'),
+            settings='¿Dónde van a conversar?', choose='<b>Antes de irse,</b> cada persona termina en voz alta la frase “Yo elijo…”.'),
 }
 
 G = {
@@ -307,7 +307,7 @@ G2 = {
     intro='For teens to use with friends, no adult needed. A talk about when AI helps you learn and when it gets in the way of who you want to become.',
     when='30 minutes · Two to six friends · No adult needed',
     story=('The essay', 'A student uses AI to write an essay about her grandfather. She gets an A. When her teacher asks her to read it to the class, she can’t. It doesn’t sound like her, and it doesn’t sound like him.'),
-    qs=['What is something you’re proud you learned the hard way?', 'When does AI help you learn, and when does it just give you the answer?', 'What skill do you want to be really good at someday?', 'How would you feel if a friend used AI to write you a birthday message?', 'What is one thing you want to figure out on your own this year?'],
+    qs=['What is something you’re proud you learned the hard way?', 'When does AI help you learn, and when does it just give you the answer?', 'What skill do you want to be really good at someday? If you had it, what would that bring you?', 'How would you feel if a friend used AI to write you a birthday message?', 'What is one thing you want to figure out on your own this year?'],
     tryit='Pick one assignment or project this week and do the first draft with no AI at all. Then talk about how it felt.',
     deeper='What do you believe you were made for? Who helps you become that person?',
     safe=None,
@@ -316,7 +316,7 @@ G2 = {
     intro='Para que los adolescentes la usen con amigos, sin un adulto. Una conversación sobre cuándo la IA te ayuda a aprender y cuándo estorba en quien quieres llegar a ser.',
     when='30 minutos · De dos a seis amigos · No hace falta un adulto',
     story=('El ensayo', 'Una estudiante usa la IA para escribir un ensayo sobre su abuelo. Saca una A. Cuando la maestra le pide que lo lea en clase, no puede. No suena como ella, y tampoco suena como él.'),
-    qs=['¿Qué es algo que te enorgullece haber aprendido por el camino difícil?', '¿Cuándo te ayuda la IA a aprender, y cuándo solo te da la respuesta?', '¿Qué habilidad quieres dominar algún día?', '¿Cómo te sentirías si un amigo usara la IA para escribirte un mensaje de cumpleaños?', '¿Qué es algo que quieres descubrir por tu cuenta este año?'],
+    qs=['¿Qué es algo que te enorgullece haber aprendido por el camino difícil?', '¿Cuándo te ayuda la IA a aprender, y cuándo solo te da la respuesta?', '¿Qué habilidad quieres dominar algún día? Si la tuvieras, ¿qué te traería?', '¿Cómo te sentirías si un amigo usara la IA para escribirte un mensaje de cumpleaños?', '¿Qué es algo que quieres descubrir por tu cuenta este año?'],
     tryit='Elige una tarea o un proyecto esta semana y haz el primer borrador sin nada de IA. Luego conversen sobre cómo se sintió.',
     deeper='¿Para qué crees que fuiste hecho? ¿Quién te ayuda a llegar a ser esa persona?',
     safe=None,
@@ -467,7 +467,7 @@ G2 = {
     intro='For managers, founders, small businesses and nonprofits. A talk about who benefits when AI saves time, and what work should stay human.',
     when='40 minutes · A team · Send it out ahead of time',
     story=('The extra day', 'A small business owner finds that AI saves her team about a day of work each week. She wonders whether to take on more clients, cut hours or give people time for the work they love. Her team has ideas she never thought of.'),
-    qs=['Where has AI saved you or your team time?', 'Where did that time go?', 'Who should decide how saved time gets used?', 'Which parts of your work should always be done by a person?', 'What would you do with a few extra hours a week if it were up to you?'],
+    qs=['Where has AI saved you or your team time?', 'Where did that time go?', 'Who should decide how saved time gets used?', 'Which parts of your work should always be done by a person?', 'What would you do with a few extra hours a week if it were up to you? And if you had them, what would that bring you?'],
     tryit='Ask your team to list the one task they would most like AI to take, and the one task they never want it to touch. Compare the lists together.',
     deeper='Many traditions teach that work has dignity and that rest is a gift. How should that shape the way your team uses saved time?',
     safe=None,
@@ -476,7 +476,7 @@ G2 = {
     intro='Para gerentes, fundadores, pequeñas empresas y organizaciones sin fines de lucro. Una conversación sobre quién se beneficia cuando la IA ahorra tiempo y qué trabajo debe seguir siendo humano.',
     when='40 minutos · Un equipo · Envíala con anticipación',
     story=('El día extra', 'La dueña de un pequeño negocio descubre que la IA le ahorra a su equipo cerca de un día de trabajo cada semana. Se pregunta si debe aceptar más clientes, reducir horas o darle a la gente tiempo para el trabajo que le gusta. Su equipo tiene ideas que a ella nunca se le ocurrieron.'),
-    qs=['¿Dónde te ha ahorrado tiempo la IA a ti o a tu equipo?', '¿Adónde se fue ese tiempo?', '¿Quién debería decidir cómo se usa el tiempo ahorrado?', '¿Qué partes de su trabajo siempre debería hacerlas una persona?', '¿Qué harías con unas horas extra a la semana si dependiera de ti?'],
+    qs=['¿Dónde te ha ahorrado tiempo la IA a ti o a tu equipo?', '¿Adónde se fue ese tiempo?', '¿Quién debería decidir cómo se usa el tiempo ahorrado?', '¿Qué partes de su trabajo siempre debería hacerlas una persona?', '¿Qué harías con unas horas extra a la semana si dependiera de ti? Y si las tuvieras, ¿qué te traerían?'],
     tryit='Pídele a tu equipo que anote la tarea que más le gustaría dejarle a la IA y la que nunca quiere que toque. Comparen las listas juntos.',
     deeper='Muchas tradiciones enseñan que el trabajo tiene dignidad y que el descanso es un regalo. ¿Cómo debería eso influir en la forma en que tu equipo usa el tiempo ahorrado?',
     safe=None,

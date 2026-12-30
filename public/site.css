@@ -955,3 +955,4 @@ a.move:hover .ph{filter:brightness(1.05)}
 .wkt .kicker{margin:0 0 8px}
 .wkt .wk-all{margin-top:10px;align-self:flex-start}
 @media(max-width:700px){.wk:not([hidden]){grid-template-columns:minmax(0,1fr)}.wkbox .wkph{min-height:0;height:auto;aspect-ratio:16/9}}
+.gdet .gchoose1{margin:12px 0 0;font-size:16.5px}.gdet .gchoose1 b{color:var(--coral)}

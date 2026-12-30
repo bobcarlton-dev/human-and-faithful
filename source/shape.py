@@ -21,7 +21,7 @@ T = {
          ('Ask about your own tradition', '10 minutes', 'Type this:', '“How does my community celebrate [a feast, fast or holy day]?”', 'Check the answer against what your elders or teachers would say.'),
          ('Talk about it', '10 minutes', '', '', '')],
   qs=['Where would you trust this answer, and where wouldn’t you?', 'What would a person in your community have noticed that the AI didn’t?', 'Is there anything you’d never ask it?'],
-  end='<b>Before you leave,</b> have each person name one way they’ll use AI this week, and one thing they’ll keep for people.',
+  end='<b>Before you leave,</b> each person finishes the sentence “I choose…” out loud, with one way they’ll use AI this week or one thing they’ll keep for people.',
   dl='Download this session (PDF)', more='Then try a <a href="what-would-you-do.html">What would you do?</a> story together.',
   tc=f'Want help running this with your group? <a href="{CAL}"{X}>Schedule a time to talk</a>.'),
 'es': dict(k='La fe y el futuro de la IA', h='Las comunidades de fe ayudan a dar forma a la IA',
@@ -38,7 +38,7 @@ T = {
          ('Pregunten sobre su propia tradición', '10 minutos', 'Escriban esto:', '“¿Cómo celebra mi comunidad [una fiesta, un ayuno o un día santo]?”', 'Comparen la respuesta con lo que dirían sus mayores o sus maestros.'),
          ('Conversen', '10 minutos', '', '', '')],
   qs=['¿Dónde confiarían en esta respuesta, y dónde no?', '¿Qué habría notado una persona de su comunidad que la IA no notó?', '¿Hay algo que nunca le preguntarían?'],
-  end='<b>Antes de irse,</b> cada persona nombra una forma en que usará la IA esta semana y una cosa que guardará para las personas.',
+  end='<b>Antes de irse,</b> cada persona termina en voz alta la frase “Yo elijo…”, con una forma en que usará la IA esta semana o una cosa que guardará para las personas.',
   dl='Descarga esta sesión (PDF)', more='Después, prueben juntos una historia de <a href="es-what-would-you-do.html">¿Qué harías tú?</a>.',
   tc=f'¿Quieren ayuda para hacer esto con su grupo? <a href="{CAL}"{X}>Agenda una conversación</a>.'),
 }
