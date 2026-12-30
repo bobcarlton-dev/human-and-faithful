@@ -56,5 +56,5 @@ def block(lang):
     return (f'<section class="sec" id="shape" aria-labelledby="sh-h">\n  <div class="wrap">\n'
             f'    <div class="sec-head"><div><span class="kicker">{c["k"]}</span><h2 id="sh-h">{c["h"]}</h2></div><p>{c["p"]}</p></div>\n'
             f'    <div class="shgrid">{cards}</div>\n'
-            f'    <div class="shtry"><h3>{c["th"]}</h3><p class="shi">{c["tp"]}</p><ol class="shsteps">{tl}</ol><p class="shend">{c["end"]}</p><p class="shbtn"><a class="btn coral" href="{pdf}" download>{c["dl"]}</a></p><p class="shc">{c["more"]} {c["tc"]}</p></div>\n'
+            f'    <div class="shtry"><h3>{c["th"]}</h3><p class="shi">{c["tp"]}</p><ol class="shsteps">{tl}</ol><p class="shend">{c["end"]}</p><p class="shbtn"><a class="btn coral" href="{pdf}" download>{c["dl"]}</a></p><p class="shc">{c["more"]}</p></div>\n'
             '  </div>\n</section>\n\n')

@@ -32,7 +32,7 @@ def build(lang):
  <ol class="steps">{steps}</ol>
  <div class="endb">{c['end']}</div>
  <div class="notes"><span class="kick">{u['notes']}</span></div>
- <div class="foot"><span><a href="{home}"><b>humanandfaithful.ai</b></a> · {u['foot']} {u['help']}</span><span>{title}</span></div>
+ <div class="foot"><span><a href="{home}"><b>humanandfaithful.ai</b></a> · {u['foot']}</span><span>{title}</span></div>
 </section></body></html>"""
 if __name__ == '__main__':
     import json
