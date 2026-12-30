@@ -444,7 +444,7 @@ G2 = {
 
  'g-neighbors': {'practice': 'welcome',
   'en': dict(title='Neighbors With a Voice',
-    intro='For civic groups, libraries, nonprofits and congregations. A talk about speaking up together, with kindness, about how AI affects children, workers, privacy and the places we live.',
+    intro='For civic groups, libraries, nonprofits and congregations. A talk about speaking up together, with kindness, about how AI affects children, workers, privacy and the places we live. Some people building AI say no one can stop it. Neighbors who organize have already changed what gets built.',
     when='45 minutes · A group of neighbors · Bring a list of local contacts',
     story=('The school meeting', 'A group of parents hears that their school district plans to use AI to watch students’ online activity. They don’t agree on whether it’s a good idea. They agree on one thing. They want to understand it before it starts, so they ask for a meeting.'),
     qs=['What AI changes have you noticed in your town, schools or workplaces?', 'Which ones do you want to understand better?', 'Who makes those decisions, and how can you reach them?', 'How can your group ask hard questions and stay kind to people who disagree?', 'What is one question your group could bring to a local leader this season?'],
@@ -453,7 +453,7 @@ G2 = {
     safe=None,
     res=[('Speak up together (PDF)', 'files/Speak-Up-Together-guide.pdf'), ('Take action', 'index.html#act'), ('Common questions', 'questions.html')]),
   'es': dict(title='Vecinos con voz',
-    intro='Para grupos cívicos, bibliotecas, organizaciones sin fines de lucro y congregaciones. Una conversación sobre alzar la voz juntos, con amabilidad, sobre cómo la IA afecta a los niños, a los trabajadores, la privacidad y los lugares donde vivimos.',
+    intro='Para grupos cívicos, bibliotecas, organizaciones sin fines de lucro y congregaciones. Una conversación sobre alzar la voz juntos, con amabilidad, sobre cómo la IA afecta a los niños, a los trabajadores, la privacidad y los lugares donde vivimos. Algunas personas que construyen la IA dicen que nadie puede detenerla. Los vecinos que se organizan ya han cambiado lo que se construye.',
     when='45 minutos · Un grupo de vecinos · Traigan una lista de contactos locales',
     story=('La reunión de la escuela', 'Un grupo de padres se entera de que el distrito escolar piensa usar la IA para vigilar la actividad en línea de los estudiantes. No están de acuerdo sobre si es buena idea. Coinciden en una cosa. Quieren entenderlo antes de que empiece, así que piden una reunión.'),
     qs=['¿Qué cambios por la IA has notado en tu ciudad, tus escuelas o tus lugares de trabajo?', '¿Cuáles quieres entender mejor?', '¿Quién toma esas decisiones, y cómo pueden comunicarse con esa persona?', '¿Cómo puede tu grupo hacer preguntas difíciles y seguir siendo amable con quienes piensan distinto?', '¿Qué pregunta podría llevar tu grupo a un líder local en estos meses?'],
