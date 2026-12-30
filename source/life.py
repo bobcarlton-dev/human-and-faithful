@@ -301,11 +301,15 @@ PPH = {
  'review':('photo-1608459729189-6355b04088bc','Cartoons Plural','asobarks','brown-wooden-handle-on-brown-wooden-table-RqHz-ZLgHbU'),
  'study':('photo-1585066437544-6ca9b0e5bf1f','Gunnar Ridderström','gunnarridder','srTwM4rqXcU'),
  'gathering':('local:images/practice-gathering.jpg','khezez','','https://www.pexels.com/photo/36799068/'),
- 'notice':('local:images/practice-notice.jpg','','',''),
+ 'notice':('pexels:8795388','Anastasia Shuraeva','','https://www.pexels.com/photo/person-s-hands-on-his-chest-8795388/'),
 }
 def pfig(slug, lang, w=720, h=405, cls='ph prph'):
     pid, name, user, page = PPH[slug]
     X = ' target="_blank" rel="noopener"'
+    if pid.startswith('pexels:'):
+        n = pid[7:]; lab = 'Foto' if lang == 'es' else 'Photo'
+        return (f'<figure class="{cls}"><img src="https://images.pexels.com/photos/{n}/pexels-photo-{n}.jpeg?auto=compress&cs=tinysrgb&w={w}&h={h}&fit=crop" alt="" loading="lazy" width="{w}" height="{h}">'
+                f'<figcaption>{lab}: {name} / <a href="{page}"{X}>Pexels</a></figcaption></figure>')
     if pid.startswith('local:'):
         lab = 'Foto' if lang == 'es' else 'Photo'
         if not name:
