@@ -215,6 +215,8 @@ s=s.replace('<p class="src">Sources: <a href="https://prri.org/spotlight/faith-i
 s=s.replace(' an <a href="https://extranet.generalconvention.org/staff/files/download/33148" target="_blank" rel="noopener">early 2025 survey</a> of 1,168 people, nearly all from Episcopal congregations. It isn’t a national sample.',' una <a href="https://extranet.generalconvention.org/staff/files/download/33148" target="_blank" rel="noopener">encuesta</a> hecha a comienzos de 2025 a 1.168 personas, casi todas de congregaciones episcopales. No es una muestra nacional.')
 
 # hero quote
+import helps
+s=s.replace(helps.block('en'),helps.block('es'))
 import act
 s=s.replace(act.block('en'),act.block('es'))
 import hq

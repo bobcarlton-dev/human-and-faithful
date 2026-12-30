@@ -107,3 +107,10 @@
 .wkt .wk-all{margin-top:10px;align-self:flex-start}
 @media(max-width:700px){.wk:not([hidden]){grid-template-columns:minmax(0,1fr)}.wkbox .wkph{min-height:0;height:auto;aspect-ratio:16/9}}
 .gdet .gchoose1{margin:12px 0 0;font-size:16.5px}.gdet .gchoose1 b{color:var(--coral)}
+/* Where AI helps */
+.helps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
+.helps li{background:var(--card,#fff);border:1px solid var(--line);border-radius:var(--r);padding:20px 20px 18px;display:flex;flex-direction:column}
+.helps h3{font:400 clamp(23px,2vw,27px)/1.15 var(--serif);margin:0 0 8px}
+.helps p{margin:0 0 10px;font-size:16.5px;line-height:1.55}
+.helps .hpc{color:var(--soft);font-size:15px;flex:1}
+.helps .hps{font-size:14px;font-weight:600}
