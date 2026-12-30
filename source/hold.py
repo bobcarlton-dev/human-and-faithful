@@ -2,7 +2,7 @@
 import trad
 N = sum(len(v) for v in trad.ITEMS.values())
 T = {
-'en': dict(slot='Photo', k='What we hold onto', h='Eight convictions for a fast-moving time',
+'en': dict(slot='Photo', k='What we hold onto', h='Nine convictions for a fast-moving time',
   intro='However fast the news about AI changes, these help us stay steady. AI grows through choices people make about money, land and laws, so we can still shape it.',
   items=[
    ('People are to be known and loved','A chatbot can keep someone company. Knowing and loving them is still our work.'),
@@ -13,14 +13,15 @@ T = {
    ('People answer for what AI does','AI can sound caring and act on its own. The people who build and use it still answer for what it does.'),
    ('Confidences stay with people','When someone trusts us with their grief or a family worry, their story stays with us.'),
    ('Every tool has a cost','Ask who carries it, including neighbors of data centers and workers who were never asked.'),
+   ('We are still learning','No one knows yet what AI will become. We can listen to people who see it another way and change our minds when the evidence changes.'),
   ],
   trad=f'Christian, Jewish, Muslim, Buddhist and interfaith bodies have published {N} statements on AI, and they keep coming back to these themes. Researchers also ask whether AI treats people of faith fairly. Often it leaves faith out of its answers.',
   b1='See what faith traditions say →', b2='See the research ↗',
-  more='See all eight convictions', less='Show fewer',
+  more='See all nine convictions', less='Show fewer',
   sk='A statement across traditions', sh='Against Personhood for AI',
   sp='In December 2026, Catholic, evangelical, Muslim, Jewish and Buddhist leaders signed a statement together. They say AI is a made thing and should not be built to imitate a person or ask for our empathy. People who work at AI companies signed it too.',
   sb='Read the statement ↗'),
-'es': dict(slot='Foto', k='Lo que nos sostiene', h='Ocho convicciones para un tiempo que corre',
+'es': dict(slot='Foto', k='Lo que nos sostiene', h='Nueve convicciones para un tiempo que corre',
   intro='Por más rápido que cambien las noticias sobre la IA, estas nos ayudan a mantenernos firmes. La IA crece por decisiones que toman personas sobre dinero, tierra y leyes, así que todavía podemos darle forma.',
   items=[
    ('Las personas han de ser conocidas y amadas','Un chatbot puede acompañar a alguien. Conocerlo y amarlo sigue siendo tarea nuestra.'),
@@ -31,10 +32,11 @@ T = {
    ('Las personas responden por lo que hace la IA','La IA puede sonar cariñosa y actuar por su cuenta. Quienes la crean y la usan siguen respondiendo por lo que hace.'),
    ('Las confidencias se quedan entre personas','Cuando alguien nos confía su duelo o una preocupación familiar, su historia se queda con nosotros.'),
    ('Toda herramienta tiene un costo','Preguntemos quién lo paga, incluidos los vecinos de los centros de datos y los trabajadores a quienes nadie consultó.'),
+   ('Todavía estamos aprendiendo','Nadie sabe todavía en qué se convertirá la IA. Podemos escuchar a quienes la ven de otra manera y cambiar de opinión cuando cambien las pruebas.'),
   ],
   trad=f'Organismos cristianos, judíos, musulmanes, budistas e interreligiosos han publicado {N} declaraciones sobre la IA, y vuelven una y otra vez a estos temas. También hay investigadores que se preguntan si la IA trata con justicia a las personas de fe. A menudo deja la fe fuera de sus respuestas.',
   b1='Ver qué dicen las tradiciones de fe →', b2='Ver la investigación ↗',
-  more='Ver las ocho convicciones', less='Ver menos',
+  more='Ver las nueve convicciones', less='Ver menos',
   sk='Una declaración entre tradiciones', sh='Against Personhood for AI',
   sp='En diciembre de 2026, líderes católicos, evangélicos, musulmanes, judíos y budistas firmaron juntos una declaración. Dicen que la IA es algo hecho por personas y que no debe diseñarse para imitar a una persona ni para pedirnos empatía. También la firmaron personas que trabajan en empresas de IA.',
   sb='Leer la declaración (en inglés) ↗'),

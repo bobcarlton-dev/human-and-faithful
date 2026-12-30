@@ -325,8 +325,8 @@ import guides_new as GN
 for _l in ('en', 'es'):
     if not any(g[0] == 'g-keep' for g in CONV[_l]['guides']):
         CONV[_l]['guides'] += [(g, GN.G[g][_l]['title'], GN.G[g][_l]['intro'], [(None, GN.G[g][_l]['qs'])], GN.G[g][_l]['tryit']) for g in GN.ORDER]
-CONV['en']['p'] = 'Twenty-eight free guides for talking about AI with the people you love, work with and live near. Each one prints on two pages. No preparation needed.'
-CONV['es']['p'] = 'Veintiocho guías gratuitas para conversar sobre la IA con las personas que quieres, con quienes trabajas y con tus vecinos. Cada una se imprime en dos páginas. No hace falta preparar nada.'
+CONV['en']['p'] = 'Twenty-nine free guides for talking about AI with the people you love, work with and live near. Each one prints on two pages. No preparation needed.'
+CONV['es']['p'] = 'Veintinueve guías gratuitas para conversar sobre la IA con las personas que quieres, con quienes trabajas y con tus vecinos. Cada una se imprime en dos páginas. No hace falta preparar nada.'
 GFILES = {'g-dinner': 'dinner-table', 'g-grand': 'grandparents-and-grandchildren', 'g-mixed': 'families-with-different-beliefs',
           'g-youth': 'youth-group-session-on-ai', 'g-youth2': 'youth-group-session-on-prayer-and-phones', 'g-leaders': 'start-for-faith-leaders',
           'g-keep': 'things-we-will-keep-human', 'g-growing': 'growing-up-human', 'g-chatfriend': 'when-a-chatbot-becomes-a-friend',
@@ -337,7 +337,7 @@ GFILES = {'g-dinner': 'dinner-table', 'g-grand': 'grandparents-and-grandchildren
           'g-figure': 'what-i-want-to-figure-out-for-myself', 'g-uncertain': 'making-peace-with-an-uncertain-future',
           'g-beginner': 'becoming-a-beginner-again', 'g-goodlife': 'what-does-a-good-life-look-like-now',
           'g-smallthings': 'faithfulness-in-the-small-things', 'g-mystery': 'making-room-for-mystery',
-          'g-leftbehind': 'who-gets-left-behind', 'g-neighbors': 'neighbors-with-a-voice', 'g-savingtime': 'what-are-we-saving-time-for'}
+          'g-leftbehind': 'who-gets-left-behind', 'g-neighbors': 'neighbors-with-a-voice', 'g-savingtime': 'what-are-we-saving-time-for', 'g-differ': 'when-we-see-ai-differently'}
 def GPDF(gid, lang): return f'files/{"es-" if lang == "es" else ""}guide-{GFILES[gid]}.pdf'
 READ_GUIDES = {'parenting': ['g-agreement', 'g-growing', 'g-dinner'], 'friendship': ['g-chatfriend', 'g-lonely'], 'faith': ['g-mixed', 'g-human'], 'scams': ['g-trust', 'g-grand'], 'caregiving': ['g-lonely', 'g-wisdom'], 'work': ['g-workchange', 'g-leading'], 'fairness': ['g-sayno']}
 STORY_GUIDE = {'fake': 'g-real', 'condolence': 'g-dinner', 'voice': 'g-grand', 'checkin': 'g-mixed', 'homework': 'g-youth', 'latenight': 'g-youth', 'prayer': 'g-youth2', 'sermon': 'g-leaders'}

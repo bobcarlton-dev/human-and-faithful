@@ -494,3 +494,39 @@ _order = ['g-dinner', 'g-agreement', 'g-growing', 'g-lonely', 'g-grand', 'g-mixe
           'g-leading', 'g-savingtime',
           'g-leaders', 'g-smallthings', 'g-mystery', 'g-leftbehind', 'g-neighbors']
 SETTING_OF = {g: {**SETTING_OF, **_new_set}[g] for g in _order}
+
+# When We See AI Differently (Dec 2026)
+G['g-differ'] = {'practice': 'welcome',
+  'en': dict(title='When We See AI Differently',
+    intro='For friends, families, congregations and groups where people hold different views about AI. A talk where everyone listens first and no one has to win.',
+    when='40 minutes · Two or more people · Agree to listen before anyone answers',
+    story=('The book club', 'A book club finishes a novel about AI. One member uses AI every day at work and loves it. Another refuses to touch it. The talk gets heated fast, and the host wishes they had started by listening.'),
+    qs=['What gives you the most hope about AI? What worries you most?',
+        'What have you seen or lived through that shapes your view?',
+        'What would it take for you to change your mind?',
+        'What do people who see it differently get right?',
+        'What do all of you want to protect?',
+        'Where could AI help your community, and what would need to be true first?',
+        'What could you work toward together, even if you still disagree?'],
+    tryit='This week, before you answer someone who sees AI differently, say back what you heard. Ask if you got it right.',
+    deeper='Many traditions teach that every person has dignity, including the people we disagree with. How can you honor that in this talk?',
+    safe=None,
+    res=[('Where AI helps', 'index.html#helps'), ('Honest worries', 'index.html#worries'), ('Common questions', 'questions.html')]),
+  'es': dict(title='Cuando vemos la IA de otra manera',
+    intro='Para amigos, familias, congregaciones y grupos donde las personas piensan distinto sobre la IA. Una conversación donde todos escuchan primero y nadie tiene que ganar.',
+    when='40 minutos · Dos o más personas · Acuerden escuchar antes de responder',
+    story=('El club de lectura', 'Un club de lectura termina una novela sobre la IA. Una persona usa la IA todos los días en el trabajo y le encanta. Otra se niega a tocarla. La conversación se calienta rápido, y la anfitriona desearía haber empezado escuchando.'),
+    qs=['¿Qué te da más esperanza sobre la IA? ¿Qué te preocupa más?',
+        '¿Qué has visto o vivido que influye en tu opinión?',
+        '¿Qué haría falta para que cambiaras de opinión?',
+        '¿En qué tienen razón quienes la ven de otra manera?',
+        '¿Qué quieren proteger todos ustedes?',
+        '¿Dónde podría ayudar la IA a tu comunidad, y qué tendría que ser cierto primero?',
+        '¿Hacia qué podrían trabajar juntos, aunque sigan sin estar de acuerdo?'],
+    tryit='Esta semana, antes de responderle a alguien que ve la IA de otra manera, repite lo que escuchaste. Pregúntale si lo entendiste bien.',
+    deeper='Muchas tradiciones enseñan que toda persona tiene dignidad, también quienes piensan distinto. ¿Cómo pueden honrar eso en esta conversación?',
+    safe=None,
+    res=[('Donde la IA ayuda', 'index.html#helps'), ('Preocupaciones sinceras', 'index.html#worries'), ('Preguntas frecuentes', 'questions.html')])}
+ORDER.append('g-differ')
+_so = list(SETTING_OF.items()); _k = [k for k, _ in _so].index('g-sayno') + 1
+SETTING_OF = dict(_so[:_k] + [('g-differ', 'friends')] + _so[_k:])
