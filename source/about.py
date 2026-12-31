@@ -51,7 +51,7 @@ def block(lang):
     fine = ''.join(f'<div><h3>{h}</h3><p>{p}</p></div>' for h, p in c['fine'])
     return (f'<section class="sec" id="about" aria-labelledby="about-h">\n  <div class="wrap about">\n'
             f'    <figure class="ph aphoto" data-img="about" data-alt="Bob Carlton"><span class="slot">{c["slot"]}</span></figure>\n'
-            f'    <div class="amain"><span class="kicker">{c["k"]}</span><h2 id="about-h">{c["h"]}</h2><p class="big">{c["big"]}</p>{body}<h3 class="amade">{c["whereh"]}</h3><p>{c["where"]}</p><h3 class="amade">{c["madeh"]}</h3><p>{c["made"]}</p>'
+            f'    <div class="amain"><span class="kicker">{c["k"]}</span><h2 id="about-h">{c["h"]}</h2><p class="big">{c["big"]}</p>{body}<h3 class="amade">{c["whereh"]}</h3><p>{c["where"]}</p>'
             f'</div>\n    <div class="ameta"><dl>{facts}</dl><a class="amore" href="mailto:bob@humanandfaithful.ai">{c["btn2"]}</a></div>\n  </div>\n'
             f'  <div class="wrap amedia"><div class="akey"><a class="akey-img" href="files/Human-and-Faithful-keynote-December-2026.pdf?v=20261230b" download><img src="images/keynote.jpg" alt="{c["key"]["alt"]}" width="1200" height="675" loading="lazy"></a>'
             f'<div class="akey-t"><p class="aaudio-k">{c["key"]["k"]}</p><h3>{c["key"]["h"]}</h3><p>{c["key"]["p"]}</p><a class="btn" href="files/Human-and-Faithful-keynote-December-2026.pdf?v=20261230b" download>{c["key"]["b"]}</a> <a class="btn ghost" href="https://calendly.com/bob-carlton-ji5n" target="_blank" rel="noopener">{c["key"]["b2"]}</a></div></div>'
