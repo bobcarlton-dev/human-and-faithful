@@ -16,7 +16,7 @@ T = {
    l2=['Share your story if technology has hurt you', 'Organize with parents and teachers who share concerns', 'Change your own tech habits, then help others'],
    c3='Ideas for faith communities', c3n='Local action counts. City councils and county boards decide on data centers and on AI in public services, and their meetings are open to the public.',
    l3=['Weigh in when data centers are planned nearby', 'Set AI safeguards for your schools', 'Give young people a real seat in advocacy', 'Revisit your community’s approach to AI every few months, since the tools keep changing'],
-   orgs='Groups working on this', src='Group descriptions are our own summaries.',
+   orgs='Groups working on this', src='Group descriptions are my own summaries.',
    rm_h='Go deeper with the AI Roadmap', rm_p='The Center for Humane Technology’s 2026 report explains each principle and offers five steps you can take now, including protecting your data and calling your representatives.', rm_b='Read the AI Roadmap'),
  'es': dict(q='“La IA es el gran tema de derechos civiles y derechos humanos de nuestra vida.”', qa='Chris Hyams, ex director ejecutivo de Indeed, y Meme Styles, fundadora y presidenta de Measure, en <a href="https://fortune.com/2026/03/11/ai-civil-human-rights-issue-hbcus/" target="_blank" rel="noopener"><i>Fortune</i></a> (en inglés). Traducción nuestra.', kicker='Alcemos la voz juntos', credit='Basado en el trabajo de', h2='Lo que podemos hacer juntos',
    lede='Las decisiones personales importan, y las compartidas también. Pienses lo que pienses de la IA, puedes opinar sobre cómo se construye y se usa, y esa fuerza crece cuando las personas actúan juntas. Algunas personas que construyen la IA dicen que nadie puede detenerla. Los vecinos que se organizan ya han cambiado lo que se construye. Se puede trabajar a la vez en los daños de hoy y en los riesgos de mañana. Estas ideas se basan en el trabajo del <a href="https://www.humanetech.com/" target="_blank" rel="noopener">Center for Humane Technology</a>.',
@@ -26,7 +26,7 @@ T = {
    l2=['Comparte tu historia si la tecnología te ha dañado', 'Organízate con padres y maestros que comparten tus preocupaciones', 'Cambia tus propios hábitos con la tecnología y ayuda a otros'],
    c3='Ideas para comunidades de fe', c3n='Lo local cuenta. Los concejos municipales y los condados deciden sobre centros de datos y sobre la IA en los servicios públicos, y sus reuniones son abiertas al público.',
    l3=['Opinen cuando se planee un centro de datos cerca', 'Pongan salvaguardas de IA en sus escuelas', 'Den a los jóvenes un lugar real en la incidencia', 'Revisen el enfoque de su comunidad sobre la IA cada pocos meses, porque las herramientas siguen cambiando'],
-   orgs='Grupos que trabajan en esto', src='Las descripciones de los grupos son resúmenes nuestros.',
+   orgs='Grupos que trabajan en esto', src='Las descripciones de los grupos son resúmenes míos.',
    rm_h='Profundiza con el AI Roadmap', rm_p='El informe de 2026 del Center for Humane Technology explica cada principio y ofrece cinco pasos que puedes dar ahora, como proteger tus datos y llamar a tus representantes. Está en inglés.', rm_b='Leer el AI Roadmap'),
 }
 COM = {

@@ -103,11 +103,11 @@ ISSUES = [  # newest first
 
 UI = {
  'en': dict(glance='At a glance', tryit='Try this', more='More on the site', stat='Stat of the month', term='Term of the month',
-            practice='Practice of the month', guide='Guide to try', gdl='Download the guide (PDF)', reads='Worth reading', readsp='Posts from the newsletters and Substacks we follow.', roots='Where it comes from', pdf='Download this issue (PDF)', archive='Past issues',
+            practice='Practice of the month', guide='Guide to try', gdl='Download the guide (PDF)', reads='Worth reading', readsp='Posts from the newsletters and Substacks I follow.', roots='Where it comes from', pdf='Download this issue (PDF)', archive='Past issues',
             foot='Summaries are ours. Read the linked sources for the full story. A new issue comes out each month.',
             signup='Get it by email', page='ai-brief.html', kicker='Monthly briefing'),
  'es': dict(glance='En resumen', tryit='Prueba esto', more='Más en el sitio', stat='Cifra del mes', term='Término del mes',
-            practice='Práctica del mes', guide='Guía para probar', gdl='Descargar la guía (PDF)', reads='Vale la pena leer', readsp='Publicaciones de los boletines y Substacks que seguimos. En inglés.', roots='De dónde viene', pdf='Descargar este número (PDF, en inglés)', archive='Números anteriores',
+            practice='Práctica del mes', guide='Guía para probar', gdl='Descargar la guía (PDF)', reads='Vale la pena leer', readsp='Publicaciones de los boletines y Substacks que sigo. En inglés.', roots='De dónde viene', pdf='Descargar este número (PDF, en inglés)', archive='Números anteriores',
             foot='Los resúmenes son nuestros. Lee las fuentes enlazadas para conocer toda la historia. Cada mes sale un número nuevo.',
             signup='Recíbelo por correo', page='es-ai-brief.html', kicker='Resumen mensual'),
 }

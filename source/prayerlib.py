@@ -46,8 +46,8 @@ G = [
  ]),
 ]
 INTRO = {
- 'en': 'The links to AI are our own reflections. They make no claim about what these prayers first meant.',
- 'es': 'Las conexiones con la IA son reflexiones nuestras. No pretenden decir qué significaban estas oraciones en su origen.',
+ 'en': 'The links to AI are my own reflections. They make no claim about what these prayers first meant.',
+ 'es': 'Las conexiones con la IA son reflexiones mías. No pretenden decir qué significaban estas oraciones en su origen.',
 }
 HEAD = {'en': ('More prayers from many traditions','Open a group to read its prayers.'), 'es': ('Más oraciones de muchas tradiciones','Abre un grupo para leer sus oraciones.')}
 QS = {'en': ('Questions to carry into prayer', ['What does being human mean when machines can imitate so much of what we do?','What kinds of judgment, care and relationship should we never hand over to a machine?','Who benefits from our technologies, and who bears their costs?','When might the most faithful choice be to use less technology, or none at all?']),
