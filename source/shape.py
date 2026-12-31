@@ -10,7 +10,6 @@ T = {
 'en': dict(k='Faith and the future of AI', h='Faith communities are helping shape AI',
   p='Some people of faith are helping decide how AI is built, tested and held to account.',
   items=[
-   ('A pledge across traditions', f'In December 2026, Catholic, evangelical, Muslim, Jewish and Buddhist leaders signed <a href="{SAP}"{X}>Against Personhood for AI</a>. They agree AI is a made thing and should never pose as a person.'),
    ('Testing how AI treats faith', f'<a href="{CEFE}"{X}>CEFE-AI</a>, a group of universities led by BYU, built the AllFaith Benchmark. It tests whether AI leaves faith out of everyday advice or favors some faiths over others.'),
    ('A network across traditions', f'<a href="{AIF}"{X}>AI and Faith</a> is a network of religious scholars, ethicists and technologists from many traditions. Together they bring faith into the public conversation about AI.'),
    ('Wisdom traditions inside AI companies', f'Some AI companies now ask religious and philosophical traditions for help. At Anthropic, <a href="{CHLOE}"{X}>Chloe S. Lubinski</a> leads research and partnerships with the world’s wisdom traditions.'),
@@ -27,7 +26,6 @@ T = {
 'es': dict(k='La fe y el futuro de la IA', h='Las comunidades de fe ayudan a dar forma a la IA',
   p='Algunas personas de fe ayudan a decidir cómo se construye la IA, cómo se prueba y quién responde por ella.',
   items=[
-   ('Un compromiso entre tradiciones', f'En diciembre de 2026, líderes católicos, evangélicos, musulmanes, judíos y budistas firmaron <a href="{SAP}"{X}>Against Personhood for AI</a> (en inglés). Coinciden en que la IA es algo hecho por personas y nunca debe hacerse pasar por una persona.'),
    ('Probar cómo trata la IA a la fe', f'<a href="{CEFE}"{X}>CEFE-AI</a> (en inglés), un grupo de universidades dirigido por BYU, creó el AllFaith Benchmark. Prueba si la IA deja fuera la fe en los consejos diarios o favorece a unas religiones sobre otras.'),
    ('Una red entre tradiciones', f'<a href="{AIF}"{X}>AI and Faith</a> (en inglés) es una red de estudiosos de la religión, especialistas en ética y tecnólogos de muchas tradiciones. Juntos llevan la fe a la conversación pública sobre la IA.'),
    ('Tradiciones de sabiduría dentro de empresas de IA', f'Algunas empresas de IA ya piden ayuda a tradiciones religiosas y filosóficas. En Anthropic, <a href="{CHLOE}"{X}>Chloe S. Lubinski</a> (en inglés) dirige la investigación y las alianzas con las tradiciones de sabiduría del mundo.'),
@@ -56,5 +54,4 @@ def block(lang):
     return (f'<section class="sec" id="shape" aria-labelledby="sh-h">\n  <div class="wrap">\n'
             f'    <div class="sec-head"><div><span class="kicker">{c["k"]}</span><h2 id="sh-h">{c["h"]}</h2></div><p>{c["p"]}</p></div>\n'
             f'    <div class="shgrid">{cards}</div>\n'
-            f'    <div class="shtry"><h3>{c["th"]}</h3><p class="shi">{c["tp"]}</p><ol class="shsteps">{tl}</ol><p class="shend">{c["end"]}</p><p class="shbtn"><a class="btn coral" href="{pdf}" download>{c["dl"]}</a></p><p class="shc">{c["more"]}</p></div>\n'
             '  </div>\n</section>\n\n')
