@@ -5,6 +5,7 @@ JAMES = f'<a href="https://stjamesaustin.org/"{X}>St. James’ Episcopal Church<
 GH = f'<a href="https://github.com/bobcarlton-dev/human-and-faithful"{X}>GitHub</a>'
 ME = f'<a href="https://bobcarlton.me"{X}>bobcarlton.me</a>'
 CAL = 'https://calendly.com/bob-carlton-ji5n'
+EM = '<a href="mailto:bob@humanandfaithful.ai">bob@humanandfaithful.ai</a>'
 
 T = {
 'en': dict(slot='Photo of Bob', k='About', h='Who’s behind this',
@@ -22,8 +23,8 @@ T = {
   audio=dict(k='Audio overview · 41 min', h='Reclaiming Human Agency From AI',
     p='What will it mean to be human and faithful in an age of AI in 2027? Made with Google NotebookLM, this audio overview explores how we can hold on to our humanity, make wise choices and care for one another. It also asks what part our faith and our communities can play. Listen on a walk, or share it with your group before you meet.'),
   fine=[('Use and share',f'The site’s text and guides are shared under a <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener license">Creative Commons BY-NC-SA 4.0 license</a>. Copy, translate and adapt them for your group. Credit Human and Faithful, don’t sell them, and share what you make the same way. Photos, logos and quotes belong to their owners. The files are on {GH}.'),
-        ('Privacy',f'No ads, tracking cookies or chatbots. Visits are counted with Cloudflare Web Analytics, which uses no cookies. The sign-up and suggestion forms keep only what you send. It’s kept in a private Google Sheet in Bob’s account and never sold or shared. Welcome emails come from Bob’s Gmail. To stop getting emails, reply to any of them, or contact Bob through {ME}.'),
-        ('How facts are checked',f'Bob picks every resource and reviews every page. Facts and quotes are checked against their original sources. Faith group statements are labeled by type and dated. If you spot a mistake or a broken link, let Bob know through {ME}.')]),
+        ('Privacy',f'No ads, tracking cookies or chatbots. Visits are counted with Cloudflare Web Analytics, which uses no cookies. The sign-up and suggestion forms keep only what you send. It’s kept in a private Google Sheet in Bob’s account and never sold or shared. Welcome emails come from Bob’s Gmail. To stop getting emails, reply to any of them, or email Bob at {EM}.'),
+        ('How facts are checked',f'Bob picks every resource and reviews every page. Facts and quotes are checked against their original sources. Faith group statements are labeled by type and dated. If you spot a mistake or a broken link, email Bob at {EM}.')]),
 'es': dict(slot='Foto de Bob', k='Acerca de', h='Quién está detrás',
   big='Bob Carlton ayuda a las personas a ver venir el cambio y a usar bien la nueva tecnología. Desde que salió ChatGPT en noviembre de 2022, ha capacitado a miles de personas y cientos de organizaciones para usar la IA en talleres, hackatones y conferencias.',
   body=['También acompaña como coach a personas que quieren usar bien la IA sin dejar de ser humanas. Antes, pasó casi tres décadas lanzando productos de aprendizaje digital y 10 años acompañando a adolescentes y padres en la búsqueda de universidad. Su historia completa está en '+ME+'.'],
@@ -39,8 +40,8 @@ T = {
   audio=dict(k='Resumen en audio · 41 min · en inglés', h='Reclaiming Human Agency From AI',
     p='¿Qué significará ser humanos y fieles en la era de la IA en 2027? Creado con Google NotebookLM, este resumen en audio explora cómo conservar nuestra humanidad, tomar decisiones sabias y cuidarnos unos a otros. También pregunta qué papel pueden tener nuestra fe y nuestras comunidades. Escúchalo en una caminata o compártelo con tu grupo antes de reunirse.'),
   fine=[('Usar y compartir',f'Los textos y las guías del sitio se comparten bajo una <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="noopener license">licencia Creative Commons BY-NC-SA 4.0</a>. Cópialos, tradúcelos y adáptalos para tu grupo. Da crédito a Human and Faithful, no los vendas y comparte lo que hagas de la misma forma. Las fotos, los logos y las citas pertenecen a sus dueños. Los archivos están en {GH}.'),
-        ('Privacidad',f'Sin anuncios, cookies de rastreo ni chatbots. Las visitas se cuentan con Cloudflare Web Analytics, que no usa cookies. Los formularios de suscripción y de sugerencias guardan solo lo que envías. Se guarda en una hoja de Google privada en la cuenta de Bob y nunca se vende ni se comparte. Los correos de bienvenida salen del Gmail de Bob. Para dejar de recibir correos, responde a cualquiera de ellos o escríbele a Bob a través de {ME}.'),
-        ('Cómo se revisan los datos',f'Bob elige cada recurso y revisa cada página. Los datos y las citas se comparan con sus fuentes originales. Las declaraciones de grupos de fe se identifican por tipo y llevan fecha. Si encuentras un error o un enlace roto, avísale a Bob a través de {ME}.')]),
+        ('Privacidad',f'Sin anuncios, cookies de rastreo ni chatbots. Las visitas se cuentan con Cloudflare Web Analytics, que no usa cookies. Los formularios de suscripción y de sugerencias guardan solo lo que envías. Se guarda en una hoja de Google privada en la cuenta de Bob y nunca se vende ni se comparte. Los correos de bienvenida salen del Gmail de Bob. Para dejar de recibir correos, responde a cualquiera de ellos o escríbele a Bob a {EM}.'),
+        ('Cómo se revisan los datos',f'Bob elige cada recurso y revisa cada página. Los datos y las citas se comparan con sus fuentes originales. Las declaraciones de grupos de fe se identifican por tipo y llevan fecha. Si encuentras un error o un enlace roto, escríbele a Bob a {EM}.')]),
 }
 
 def block(lang):
