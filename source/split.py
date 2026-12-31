@@ -97,8 +97,9 @@ for lang, c in L.items():
         out = []
         if home:
             k, t, d = c['home_card']; out.append(card(c['home'], k, t, d, c['open']))
-        for pg, sid in MOVED:
-            if pg == skip: continue
+        SIX = ['everyday-life', 'what-would-you-do', 'practices', 'conversations', 'checklist', 'questions']
+        picks = [g for g in SIX if g != skip][:6 - len(out)]
+        for pg in picks:
             out.append(card(pre + pg + '.html', c['names'][pg], heads[pg][1], c['desc'][pg], c['open']))
         return '<div class="xgrid">' + ''.join(out) + '</div>'
     def xsection(kicker, h2, p, inner, cls):
