@@ -2,7 +2,7 @@
 PEW = 'https://www.pewresearch.org/science/2025/09/17/how-americans-view-ai-and-its-impact-on-people-and-society/'
 
 T = {
-'en': dict(k='What’s on people’s minds', h='Honest worries, and a first step for each',
+'en': dict(k='What’s on people’s minds', h='Honest worries, and what we hope for',
   p=f'When the <a href="{PEW}">Pew Research Center</a> asked Americans to explain their worries about AI, the answer given most often was that it could weaken our skills and our ties to each other. Pick the worry closest to yours.',
   items=[
    ('Jobs and money','Will my work still count?','everyday-life.html#l-work','Start with the work that depends on knowing people.'),
@@ -14,7 +14,7 @@ T = {
    ('Land, water and power','What does AI cost my town?','everyday-life.html#l-datacenter','Neighbors who speak up early can change plans.'),
    ('Faith','Should AI have a say in my faith?','everyday-life.html#l-faith','Bring these questions to people you trust.'),
   ], go='Start here'),
-'es': dict(k='Lo que piensa la gente', h='Preocupaciones reales, y un primer paso para cada una',
+'es': dict(k='Lo que piensa la gente', h='Preocupaciones reales, y lo que esperamos',
   p=f'Cuando el <a href="{PEW}">Pew Research Center</a> (en inglés) pidió a los estadounidenses que explicaran sus preocupaciones sobre la IA, la respuesta más común fue que podría debilitar nuestras habilidades y nuestros lazos con los demás. Elige la preocupación que más se parezca a la tuya.',
   items=[
    ('Trabajo y dinero','¿Seguirá contando mi trabajo?','es-everyday-life.html#l-work','Empieza por el trabajo que depende de conocer a la gente.'),

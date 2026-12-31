@@ -7,7 +7,7 @@ SIT = {
   faith='From faith traditions', ask='Questions to sit with', tryit='Try this', dl='What would you do?',
   items=[
   ('friendship','Friendship and loneliness',
-   ['AI companions are always awake and never tired of you. For someone who feels alone, that can be a real comfort. Some people say a chatbot helped them through a hard night, and that’s worth hearing.',
+   ['AI companions are always awake and never tired of you. For someone who feels alone, that can be a real comfort. Some people say a chatbot helped them through a hard night, and that’s worth hearing. If you’ve grown attached to one, there’s no shame in it. Notice what it gives you and what it can’t.',
     'A friend asks things of you, though. They forget your birthday and then make it up to you. They need you back. Those small costs are part of what makes a friendship real, and a program built to please you can’t share them.',
     'Psychologists who study attachment say the people we lean on shape how safe we feel reaching toward others. So it’s worth asking whether time with a chatbot leaves you more ready to call a friend, or less.'],
    'The Bible’s first story about people says it is not good for a person to be alone (Genesis 2:18). Many traditions treat friendship as a gift and as a duty we owe one another.',
@@ -16,14 +16,14 @@ SIT = {
   ('parenting','Parents and grandparents',
    ['Kids meet AI in homework apps, games and their friends’ phones. You don’t have to know more about it than they do. They need an adult who stays curious and keeps the conversation going.',
     'Many families haven’t started this talk yet. In a <a href="https://www.pewresearch.org/internet/2026/02/24/what-parents-say-about-their-teens-ai-use/">Pew Research Center survey</a>, about 4 in 10 parents of teens said they had never talked with their teen about chatbots. Teens also use them more than parents think. Nearly two in three teens said they use chatbots, while about half of parents thought their teen did.',
-    'A screen can’t notice that a child is quiet at dinner, or tell the story of the day they were born. Those jobs belong to the people who love them.',
+    'A screen can’t notice that a child is quiet at dinner, or tell the story of the day they were born. Those jobs belong to the people who love them.', 'Children become capable by doing hard things themselves, like writing a messy first draft, working out a problem with a friend or getting lost and finding the way back. AI can now do many of those things for them, so it’s worth protecting a few on purpose.',
     'Some apps are built to keep kids scrolling, and courts have started to say so. In March a jury in Santa Fe found that Meta harmed children’s <a href="https://www.npr.org/2026/03/24/g-s1-115019/new-mexico-meta-children-mental-health">mental health and safety</a>. Meta disagrees and plans to appeal. In August, Meta agreed to pay up to $18 billion to settle a case brought by states. It also agreed to add limits, such as a <a href="https://www.scientificamerican.com/article/meta-to-pay-18-billion-and-make-sweeping-app-changes-to-settle-social-media-harms-lawsuit/">two-hour daily default</a> for users under 18. In December, Google agreed to let <a href="https://www.edweek.org/technology/schools-win-google-lets-districts-disable-ai-without-losing-search/2026/12">schools turn off AI</a> in its search tool.'],
    'Many traditions give parents and grandparents the work of passing on faith and character. Jewish tradition tells parents to teach their children “when you sit at home and when you walk along the road” (Deuteronomy 6:7).',
    ['What does your child or grandchild need from you that no app can give?','Do you know which AI tools they use, and what for?','Have you asked their school which AI tools students use, and whether parents can turn them off?','What limits do you keep for yourself?'],
    'Ask a child to show you an AI tool they like. Let them be the teacher.', [('homework','The ten-minute essay'),('fake','The fake photo')]),
-  ('work','Work and purpose',
+  ('work','Work, purpose and economic dignity',
    ['AI is changing many kinds of work. For a lot of people that brings worry about money, and a quieter worry about whether their skills will still count.',
-    'Your work matters. Your worth was there before your first job, and it will still be there after your last one.'],
+    'Your work matters. Your worth was there before your first job, and it will still be there after your last one.', 'Economic dignity means people can earn a fair living, have a say in how AI changes their jobs, and keep their sense of worth when a job changes or ends. Many faith traditions speak to this. The Sabbath puts limits on work, and Catholic social teaching defends the dignity of workers.', 'Some work produces something, like a report or a meal. Some work also forms us, like learning a craft or caring for someone over years. AI can speed up the first kind. The second kind only happens when we do it ourselves.'],
    'Jewish and Christian teaching sets aside a day of rest each week as a reminder that people are more than what they produce. Many traditions also honor work done with care as a way of serving others.',
    ['What part of your work would you miss most if a machine did it?','Who would you be if your job changed tomorrow?'],
    'Write down one thing you do at work that depends on knowing people well. Do more of it this week.', [('review','The performance reviews'),('coworker','The quiet shortcut')]),
@@ -73,7 +73,7 @@ SIT = {
   faith='Desde las tradiciones de fe', ask='Preguntas para pensar', tryit='Prueba esto', dl='¿Qué harías tú?',
   items=[
   ('friendship','La amistad y la soledad',
-   ['Los compañeros de IA siempre están despiertos y nunca se cansan de ti. Para alguien que se siente solo, eso puede ser un verdadero consuelo. Hay personas que dicen que un chatbot las ayudó a pasar una noche difícil, y vale la pena escucharlas.',
+   ['Los compañeros de IA siempre están despiertos y nunca se cansan de ti. Para alguien que se siente solo, eso puede ser un verdadero consuelo. Hay personas que dicen que un chatbot las ayudó a pasar una noche difícil, y vale la pena escucharlas. Si te has encariñado con uno, no hay vergüenza en eso. Fíjate en lo que te da y en lo que no puede darte.',
     'Un amigo, en cambio, te pide cosas. Se olvida de tu cumpleaños y luego te lo compensa. Te necesita a ti también. Esos pequeños costos son parte de lo que hace real una amistad, y un programa hecho para complacerte no puede compartirlos.',
     'Los psicólogos que estudian el apego dicen que las personas en quienes nos apoyamos influyen en lo seguros que nos sentimos al acercarnos a otros. Por eso vale la pena preguntarse si el tiempo con un chatbot te deja más dispuesto a llamar a un amigo, o menos.'],
    'La primera historia de la Biblia sobre las personas dice que no es bueno que el ser humano esté solo (Génesis 2:18). Muchas tradiciones ven la amistad como un regalo y como un deber que tenemos unos con otros.',
@@ -82,14 +82,14 @@ SIT = {
   ('parenting','Padres y abuelos',
    ['Los niños se encuentran con la IA en aplicaciones de tareas, en juegos y en los teléfonos de sus amigos. No necesitas saber más que ellos. Necesitan un adulto que siga con curiosidad y mantenga viva la conversación.',
     'Muchas familias aún no han empezado esta conversación. En una <a href="https://www.pewresearch.org/internet/2026/02/24/what-parents-say-about-their-teens-ai-use/">encuesta del Pew Research Center</a> (en inglés), cerca de 4 de cada 10 padres de adolescentes dijeron que nunca habían hablado con su hijo sobre los chatbots. Además, los adolescentes los usan más de lo que creen sus padres. Casi dos de cada tres adolescentes dijeron que usan chatbots, mientras que cerca de la mitad de los padres creía que su hijo los usaba.',
-    'Una pantalla no puede notar que un niño está callado en la cena, ni contarle la historia del día en que nació. Eso les toca a las personas que lo quieren.',
+    'Una pantalla no puede notar que un niño está callado en la cena, ni contarle la historia del día en que nació. Eso les toca a las personas que lo quieren.', 'Los niños se vuelven capaces haciendo cosas difíciles por sí mismos, como escribir un primer borrador desordenado, resolver un problema con un amigo o perderse y encontrar el camino de vuelta. Ahora la IA puede hacer muchas de esas cosas por ellos, así que vale la pena proteger algunas a propósito.',
     'Algunas aplicaciones están hechas para que los niños sigan deslizando la pantalla, y los tribunales empiezan a decirlo. En marzo, un jurado en Santa Fe concluyó que Meta dañó la <a href="https://www.npr.org/2026/03/24/g-s1-115019/new-mexico-meta-children-mental-health">salud mental y la seguridad</a> de los niños. Meta no está de acuerdo y planea apelar. En agosto, Meta aceptó pagar hasta 18.000 millones de dólares para cerrar una demanda de varios estados. También aceptó añadir límites, como un <a href="https://www.scientificamerican.com/article/meta-to-pay-18-billion-and-make-sweeping-app-changes-to-settle-social-media-harms-lawsuit/">máximo diario de dos horas</a> por defecto para menores de 18 años. En diciembre, Google aceptó que las <a href="https://www.edweek.org/technology/schools-win-google-lets-districts-disable-ai-without-losing-search/2026/12">escuelas puedan apagar la IA</a> en su buscador.'],
    'Muchas tradiciones dan a padres y abuelos la tarea de transmitir la fe y el carácter. La tradición judía pide a los padres que enseñen a sus hijos «estando en tu casa, y andando por el camino» (Deuteronomio 6:7).',
    ['¿Qué necesita de ti tu hijo o tu nieto que ninguna aplicación le puede dar?','¿Sabes qué herramientas de IA usa y para qué?','¿Le has preguntado a su escuela qué herramientas de IA usan los alumnos, y si los padres pueden apagarlas?','¿Qué límites te pones a ti mismo?'],
    'Pídele a un niño que te muestre una herramienta de IA que le guste. Deja que él sea el maestro.', [('homework','El ensayo de diez minutos'),('fake','La foto falsa')]),
-  ('work','El trabajo y el propósito',
+  ('work','El trabajo, el propósito y la dignidad económica',
    ['La IA está cambiando muchos tipos de trabajo. Para mucha gente eso trae preocupación por el dinero, y otra más callada sobre si sus habilidades seguirán contando.',
-    'Tu trabajo importa. Tu valor ya estaba antes de tu primer empleo, y seguirá ahí después del último.'],
+    'Tu trabajo importa. Tu valor ya estaba antes de tu primer empleo, y seguirá ahí después del último.', 'La dignidad económica significa que las personas puedan ganarse la vida con justicia, opinar sobre cómo la IA cambia su trabajo y conservar su sentido de valor cuando un empleo cambia o termina. Muchas tradiciones de fe hablan de esto. El Shabat pone límites al trabajo, y la doctrina social católica defiende la dignidad de los trabajadores.', 'Hay trabajo que produce algo, como un informe o una comida. Hay trabajo que también nos forma, como aprender un oficio o cuidar a alguien durante años. La IA puede acelerar el primero. El segundo solo ocurre cuando lo hacemos nosotros mismos.'],
    'La enseñanza judía y cristiana aparta un día de descanso cada semana para recordar que las personas valen más que lo que producen. Muchas tradiciones también honran el trabajo bien hecho como una forma de servir a los demás.',
    ['¿Qué parte de tu trabajo extrañarías más si la hiciera una máquina?','¿Quién serías si tu trabajo cambiara mañana?'],
    'Anota una cosa que haces en el trabajo que depende de conocer bien a las personas. Hazla más esta semana.', [('review','Las evaluaciones de desempeño'),('coworker','El atajo silencioso')]),
@@ -189,7 +189,7 @@ DIL = {
 }
 
 PRA = {
-'en': dict(think='<b>Think first.</b> Wisdom lives in people. It comes from years of living, from hands that have held a newborn or a dying friend, and from habits practiced until they become part of us. AI has read about these things. It hasn’t lived them. So before you ask AI anything that matters, jot down what you already think and what you actually want. Then use its answer to check or stretch your thinking, and make the final call yourself.', k='Practices', h='Practices for being human', p='Small things anyone can do, whatever you believe. Each one has deep roots in faith traditions. Pick one and try it this week.',
+'en': dict(think='<b>Think first.</b> Wisdom lives in people. It comes from years of living, from hands that have held a newborn or a dying friend, and from habits practiced until they become part of us. AI has read about these things. It hasn’t lived them. So before you ask AI anything that matters, jot down what you already think and what you actually want. Then use its answer to check or stretch your thinking, and make the final call yourself.', k='Practices', h='Practices for being human', p='Our habits shape who we become. These are small things anyone can do, whatever you believe. Many of them add a little friction on purpose, because the slow and effortful parts of life are often where we grow. Each one has deep roots in faith traditions. Pick one and try it this week.',
   note='These practices belong to living traditions. If you take one up, learn a little about where it comes from.',
   roots='Where it comes from',
   items=[
@@ -207,8 +207,9 @@ PRA = {
   ('Study together','Read something hard with a partner, and talk it through without asking a chatbot.','Jewish learning often happens in chavruta, two people reading a text side by side and questioning each other.'),
   ('Gathering','Go to a service, meeting or meal in person this week, and stay to talk afterward.','Many traditions treat gathering in person as part of faith itself. Christians gather for worship, Jews pray in a minyan, Muslims meet for Friday prayers and Buddhists practice together in a sangha.'),
   ('Notice','When something about AI or the news stirs you up, pause. Notice where you feel it in your body, like a tight jaw, a knot in your stomach or shallow breathing. Take three slow breaths before you decide what to do.','Many traditions treat the body as a teacher. A psalm calls us to be still, Buddhists pay close attention to the body, and Quakers worship in shared quiet.'),
+  ('Imagine','Spend ten minutes picturing something you hope to make, fix or change, in as much detail as you can, before you search or ask a chatbot.','In Ignatian prayer, people imagine themselves inside a Gospel story, using all five senses.'),
   ]),
-'es': dict(think='<b>Piensa primero.</b> La sabiduría vive en las personas. Viene de años de vida, de manos que han sostenido a un recién nacido o a un amigo que muere, y de hábitos practicados hasta volverse parte de nosotros. La IA ha leído sobre estas cosas. No las ha vivido. Por eso, antes de preguntarle a la IA algo importante, anota lo que ya piensas y lo que de verdad quieres. Luego usa su respuesta para revisar o ampliar lo que piensas, y toma tú la decisión final.', k='Prácticas', h='Prácticas para ser humanos', p='Cosas pequeñas que cualquiera puede hacer, crea lo que crea. Cada una tiene raíces profundas en las tradiciones de fe. Elige una y pruébala esta semana.',
+'es': dict(think='<b>Piensa primero.</b> La sabiduría vive en las personas. Viene de años de vida, de manos que han sostenido a un recién nacido o a un amigo que muere, y de hábitos practicados hasta volverse parte de nosotros. La IA ha leído sobre estas cosas. No las ha vivido. Por eso, antes de preguntarle a la IA algo importante, anota lo que ya piensas y lo que de verdad quieres. Luego usa su respuesta para revisar o ampliar lo que piensas, y toma tú la decisión final.', k='Prácticas', h='Prácticas para ser humanos', p='Nuestros hábitos forman a la persona en que nos convertimos. Estas son cosas pequeñas que cualquiera puede hacer, crea lo que crea. Muchas añaden un poco de fricción a propósito, porque las partes lentas y costosas de la vida suelen ser donde crecemos. Cada una tiene raíces profundas en las tradiciones de fe. Elige una y pruébala esta semana.',
   note='Estas prácticas pertenecen a tradiciones vivas. Si adoptas una, aprende un poco sobre su origen.',
   roots='De dónde viene',
   items=[
@@ -226,6 +227,7 @@ PRA = {
   ('Estudiar juntos','Lee algo difícil con otra persona y conversen sobre ello sin preguntarle a un chatbot.','En la tradición judía se estudia a menudo en jevruta: dos personas leen un texto lado a lado y se hacen preguntas.'),
   ('Reunirse','Ve esta semana en persona a un servicio, una reunión o una comida, y quédate a conversar después.','Muchas tradiciones ven el reunirse en persona como parte de la fe. Los cristianos se reúnen para el culto, los judíos rezan en un minián, los musulmanes se juntan para la oración del viernes y los budistas practican juntos en una sangha.'),
   ('Notar','Cuando algo sobre la IA o las noticias te inquiete, haz una pausa. Fíjate en qué parte del cuerpo lo sientes, como la mandíbula tensa, un nudo en el estómago o la respiración corta. Respira lento tres veces antes de decidir qué hacer.','Muchas tradiciones ven el cuerpo como maestro. Un salmo nos llama a estar quietos, los budistas prestan mucha atención al cuerpo y los cuáqueros celebran su culto en silencio compartido.'),
+  ('Imaginar','Dedica diez minutos a imaginar algo que quieres hacer, arreglar o cambiar, con todo el detalle que puedas, antes de buscar o de preguntarle a un chatbot.','En la oración ignaciana, las personas se imaginan dentro de una historia del Evangelio, con los cinco sentidos.'),
   ]),
 }
 
@@ -301,6 +303,7 @@ PPH = {
  'review':('photo-1608459729189-6355b04088bc','Cartoons Plural','asobarks','brown-wooden-handle-on-brown-wooden-table-RqHz-ZLgHbU'),
  'study':('photo-1585066437544-6ca9b0e5bf1f','Gunnar Ridderström','gunnarridder','srTwM4rqXcU'),
  'gathering':('local:images/practice-gathering.jpg','khezez','','https://www.pexels.com/photo/36799068/'),
+ 'imagine':('local:images/practice-imagine.jpg','','','https://www.pexels.com/photo/3769013/'),
  'notice':('pexels:8795388','Anastasia Shuraeva','','https://www.pexels.com/photo/person-s-hands-on-his-chest-8795388/'),
 }
 def pfig(slug, lang, w=720, h=405, cls='ph prph'):
@@ -312,8 +315,11 @@ def pfig(slug, lang, w=720, h=405, cls='ph prph'):
                 f'<figcaption>{lab}: {name} / <a href="{page}"{X}>Pexels</a></figcaption></figure>')
     if pid.startswith('local:'):
         lab = 'Foto' if lang == 'es' else 'Photo'
-        if not name:
+        if not name and not page:
             return f'<figure class="{cls}"><img src="{pid[6:]}" alt="" loading="lazy" width="{w}" height="{h}"></figure>'
+        if not name:
+            return (f'<figure class="{cls}"><img src="{pid[6:]}" alt="" loading="lazy" width="{w}" height="{h}">'
+                    f'<figcaption>{lab}: <a href="{page}"{X}>Pexels</a></figcaption></figure>')
         return (f'<figure class="{cls}"><img src="{pid[6:]}" alt="" loading="lazy" width="{w}" height="{h}">'
                 f'<figcaption>{lab}: {name} / <a href="{page}"{X}>Pexels</a></figcaption></figure>')
     who = f'<a href="https://unsplash.com/@{user}?utm_source=human_and_faithful&utm_medium=referral"{X}>{name}</a>' if user else name
@@ -347,7 +353,7 @@ GUI = {'en': dict(talk='Talk about it', used='Used in', who='Who’s at the tabl
        'es': dict(talk='Conversen sobre esto', used='Se usa en', who='¿Quiénes están en la mesa?', guide='')}
 def gname(gid, lang):
     return [g for g in CONV[lang]['guides'] if g[0] == gid][0][1]
-SL = ['attention', 'presence', 'rest', 'silence', 'making', 'memory', 'service', 'wonder', 'gratitude', 'welcome', 'review', 'study', 'gathering', 'notice']
+SL = ['attention', 'presence', 'rest', 'silence', 'making', 'memory', 'service', 'wonder', 'gratitude', 'welcome', 'review', 'study', 'gathering', 'notice', 'imagine']
 LPR = {'fairness':6,'friendship':9,'parenting':5,'work':10,'grief':5,'caregiving':6,'faith':12,'scams':6,'datacenter':7}
 LPRL = {'en':'A practice for this','es':'Una práctica para esto'}
 

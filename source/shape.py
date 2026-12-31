@@ -8,7 +8,7 @@ CAL = 'https://calendly.com/bob-carlton-ji5n'
 
 T = {
 'en': dict(k='Faith and the future of AI', h='Faith communities are helping shape AI',
-  p='Some people of faith are helping decide how AI is built, tested and held to account.',
+  p='Some people of faith are helping decide how AI is built, tested and held to account. They also ask what wisdom traditions can teach AI builders, and what is worth building at all.',
   items=[
    ('Testing how AI treats faith', f'<a href="{CEFE}"{X}>CEFE-AI</a>, a group of universities led by BYU, built the AllFaith Benchmark. It tests whether AI leaves faith out of everyday advice or favors some faiths over others.'),
    ('A network across traditions', f'<a href="{AIF}"{X}>AI and Faith</a> is a network of religious scholars, ethicists and technologists from many traditions. Together they bring faith into the public conversation about AI.'),
@@ -24,7 +24,7 @@ T = {
   dl='Download this session (PDF)', more='Then try a <a href="what-would-you-do.html">What would you do?</a> story together.',
   tc=f'Want help running this with your group? <a href="{CAL}"{X}>Schedule a time to talk</a>.'),
 'es': dict(k='La fe y el futuro de la IA', h='Las comunidades de fe ayudan a dar forma a la IA',
-  p='Algunas personas de fe ayudan a decidir cómo se construye la IA, cómo se prueba y quién responde por ella.',
+  p='Algunas personas de fe ayudan a decidir cómo se construye la IA, cómo se prueba y quién responde por ella. También preguntan qué pueden enseñar las tradiciones de sabiduría a quienes construyen la IA, y qué vale la pena construir.',
   items=[
    ('Probar cómo trata la IA a la fe', f'<a href="{CEFE}"{X}>CEFE-AI</a> (en inglés), un grupo de universidades dirigido por BYU, creó el AllFaith Benchmark. Prueba si la IA deja fuera la fe en los consejos diarios o favorece a unas religiones sobre otras.'),
    ('Una red entre tradiciones', f'<a href="{AIF}"{X}>AI and Faith</a> (en inglés) es una red de estudiosos de la religión, especialistas en ética y tecnólogos de muchas tradiciones. Juntos llevan la fe a la conversación pública sobre la IA.'),

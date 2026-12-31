@@ -15,7 +15,7 @@ T = {
    c2='Ways to speak up', c2n='',
    l2=['Share your story if technology has hurt you', 'Organize with parents and teachers who share concerns', 'Change your own tech habits, then help others'],
    c3='Ideas for faith communities', c3n='Local action counts. City councils and county boards decide on data centers and on AI in public services, and their meetings are open to the public.',
-   l3=['Weigh in when data centers are planned nearby', 'Set AI safeguards for your schools', 'Give young people a real seat in advocacy'],
+   l3=['Weigh in when data centers are planned nearby', 'Set AI safeguards for your schools', 'Give young people a real seat in advocacy', 'Revisit your community’s approach to AI every few months, since the tools keep changing'],
    orgs='Groups working on this', src='Group descriptions are our own summaries.',
    rm_h='Go deeper with the AI Roadmap', rm_p='The Center for Humane Technology’s 2026 report explains each principle and offers five steps you can take now, including protecting your data and calling your representatives.', rm_b='Read the AI Roadmap'),
  'es': dict(q='“La IA es el gran tema de derechos civiles y derechos humanos de nuestra vida.”', qa='Chris Hyams, ex director ejecutivo de Indeed, y Meme Styles, fundadora y presidenta de Measure, en <a href="https://fortune.com/2026/03/11/ai-civil-human-rights-issue-hbcus/" target="_blank" rel="noopener"><i>Fortune</i></a> (en inglés). Traducción nuestra.', kicker='Alcemos la voz juntos', credit='Basado en el trabajo de', h2='Lo que podemos hacer juntos',
@@ -25,10 +25,24 @@ T = {
    c2='Formas de alzar la voz', c2n='',
    l2=['Comparte tu historia si la tecnología te ha dañado', 'Organízate con padres y maestros que comparten tus preocupaciones', 'Cambia tus propios hábitos con la tecnología y ayuda a otros'],
    c3='Ideas para comunidades de fe', c3n='Lo local cuenta. Los concejos municipales y los condados deciden sobre centros de datos y sobre la IA en los servicios públicos, y sus reuniones son abiertas al público.',
-   l3=['Opinen cuando se planee un centro de datos cerca', 'Pongan salvaguardas de IA en sus escuelas', 'Den a los jóvenes un lugar real en la incidencia'],
+   l3=['Opinen cuando se planee un centro de datos cerca', 'Pongan salvaguardas de IA en sus escuelas', 'Den a los jóvenes un lugar real en la incidencia', 'Revisen el enfoque de su comunidad sobre la IA cada pocos meses, porque las herramientas siguen cambiando'],
    orgs='Grupos que trabajan en esto', src='Las descripciones de los grupos son resúmenes nuestros.',
    rm_h='Profundiza con el AI Roadmap', rm_p='El informe de 2026 del Center for Humane Technology explica cada principio y ofrece cinco pasos que puedes dar ahora, como proteger tus datos y llamar a tus representantes. Está en inglés.', rm_b='Leer el AI Roadmap'),
 }
+COM = {
+ 'en': dict(h='The future belongs to all of us', p='Help your community become a place where people meet face to face.', photo='Photo', items=[
+   ('Families', 'Create rituals where children experience the full attention of adults and contribute meaningfully to family life.', 'images/community-families.jpg', 'Kampus Production', 'https://www.pexels.com/photo/8507673/'),
+   ('Schools', 'Protect opportunities for curiosity, disagreement, collaboration and the satisfaction of figuring something out.', 'images/community-schools.jpg', 'Yan Krukau', 'https://www.pexels.com/photo/8617984/'),
+   ('Neighborhoods', 'Create more opportunities for people to know one another, share skills and become people their neighbors can count on.', 'images/community-neighborhoods.jpg', '', 'https://www.pexels.com/photo/5029923/')]),
+ 'es': dict(h='El futuro nos pertenece a todos', p='Ayuda a que tu comunidad sea un lugar donde las personas se encuentran cara a cara.', photo='Foto', items=[
+   ('Familias', 'Crea rituales en los que los niños reciban toda la atención de los adultos y aporten algo real a la vida familiar.', 'images/community-families.jpg', 'Kampus Production', 'https://www.pexels.com/photo/8507673/'),
+   ('Escuelas', 'Protege los espacios para la curiosidad, el desacuerdo, la colaboración y la satisfacción de descubrir algo por uno mismo.', 'images/community-schools.jpg', 'Yan Krukau', 'https://www.pexels.com/photo/8617984/'),
+   ('Barrios', 'Crea más oportunidades para que las personas se conozcan, compartan habilidades y se vuelvan alguien con quien sus vecinos pueden contar.', 'images/community-neighborhoods.jpg', '', 'https://www.pexels.com/photo/5029923/')]),
+}
+def comrow(lang):
+    c = COM[lang]; X = ' target="_blank" rel="noopener"'
+    it = ''.join(f'<li><figure><img src="{img}" alt="" loading="lazy" width="1200" height="800"><figcaption>{c["photo"]}: {(who + " / ") if who else ""}<a href="{u}"{X}>Pexels</a></figcaption></figure><h4>{h}</h4><p>{t}</p></li>' for h, t, img, who, u in c['items'])
+    return f'<div class="comrow"><h3>{c["h"]}</h3><p class="comp">{c["p"]}</p><ul>{it}</ul></div>'
 ALT={'en':'Meme Styles and Chris Hyams','es':'Meme Styles y Chris Hyams'}
 K={'en':'What’s at stake','es':'Lo que está en juego'}
 def block(lang):
@@ -38,11 +52,23 @@ def block(lang):
     return (f'<section class="sec" id="act" aria-labelledby="act-h">\n  <div class="wrap">\n'
             f'    <div class="sec-head"><div><span class="kicker">{t["kicker"]}</span><h2 id="act-h">{t["h2"]}</h2></div><div><p>{t["lede"]}</p></div></div>\n'
             f'    <div class="act-harris act-harris-q">{hq.block(lang)}</div>\n'
+            f'    {comrow(lang)}\n'
             f'    <div class="actgrid">{col(t["c1"],t["c1n"],t["l1"])}{col(t["c2"],t["c2n"],t["l2"])}{col(t["c3"],t["c3n"],t["l3"])}</div>\n'
             f'    <div class="roadmap"><div><h3>{t["rm_h"]}</h3><p>{t["rm_p"]}</p></div><a class="btn" href="{ROAD}" target="_blank" rel="noopener">{t["rm_b"]}</a></div>\n'
             f'    <h3 class="orgs-h">{t["orgs"]}</h3><div class="orgs">{orgs}</div>\n'
             '  </div>\n</section>\n\n')
 CSS = """
+.comrow{margin:28px 0 30px}
+.comrow h3{font:400 clamp(26px,2.6vw,34px)/1.15 var(--serif);margin:0 0 6px}
+.comrow .comp{margin:0 0 18px;color:var(--soft)}
+.comrow ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.comrow figure{margin:0 0 12px;position:relative}
+.comrow img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:14px;display:block}
+.comrow figcaption{font-size:12px;color:var(--soft);margin-top:6px}
+.comrow figcaption a{color:inherit}
+.comrow h4{font:600 18px/1.3 var(--sans);margin:0 0 6px}
+.comrow p{margin:0;font-size:16.5px;line-height:1.55}
+@media(max-width:760px){.comrow ul{grid-template-columns:minmax(0,1fr)}}
 .act-quote{margin:4px 0 18px;padding:2px 0 2px 18px;border-left:3px solid var(--coral-fill)}
 .act-quote blockquote{margin:0;font:italic 400 clamp(22px,2.2vw,28px)/1.25 var(--serif);color:var(--ink)}
 .act-quote figcaption{margin-top:6px;font-size:14px;color:#525e70}

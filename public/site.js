@@ -98,10 +98,10 @@
   // Library
   if($('rgroups')){
   const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return''}};
-  const vid=([t,who,d,id,url])=>{
+  const vid=([t,who,d,id,url,lab])=>{
     const watch=id?`https://www.youtube.com/watch?v=${id}`:url;
     const frame=id&&live?`<iframe src="https://www.youtube-nocookie.com/embed/${id}" title="${esc(t)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`
-      :`<a class="play" href="${esc(watch)}" target="_blank" rel="noopener"><i></i>${id?T.playVideo:T.filmSite}<span>${esc(who)}</span></a>`;
+      :`<a class="play" href="${esc(watch)}" target="_blank" rel="noopener"><i></i>${id?T.playVideo:(lab||T.filmSite)}<span>${esc(who)}</span></a>`;
     return `<div data-s="${esc((t+' '+who+' '+d).toLowerCase())}"><div class="vframe">${frame}</div><h4><a href="${esc(watch)}" target="_blank" rel="noopener">${esc(t)}</a></h4><p>${esc(d)}</p></div>`;
   };
   const item=([t,u,d])=>{const ext=/^https?:/.test(u);return `<a href="${esc(u)}"${ext?' target="_blank" rel="noopener"':' class="internal"'} data-s="${esc((t+' '+d).toLowerCase())}"><b>${esc(t)}</b><span>${esc(d)}</span><em>${ext?esc(host(u)):esc(T.openListing||'Open the full listing')+' →'}</em></a>`};
@@ -231,7 +231,7 @@ a.addEventListener('contextmenu',function(e){e.preventDefault()});})();
 /* Practice of the week: one practice per week, in order */
 (function(){const box=document.querySelector('#weekly .wkbox');if(!box)return;const ws=box.querySelectorAll('.wk');if(!ws.length)return;
 const wk=Math.floor((Date.now()-Date.UTC(2026,0,5))/(7*864e5));const i=((wk%ws.length)+ws.length)%ws.length;
-ws.forEach((w,j)=>w.hidden=j!==i);const a=box.querySelector('.wk-all');if(a)a.href=a.getAttribute('href').split('#')[0]+'#p-'+['attention','presence','rest','silence','making','memory','service','wonder','gratitude','welcome','review','study','gathering'][i];})();
+ws.forEach((w,j)=>w.hidden=j!==i);const a=box.querySelector('.wk-all');if(a)a.href=a.getAttribute('href').split('#')[0]+'#p-'+['attention','presence','rest','silence','making','memory','service','wonder','gratitude','welcome','review','study','gathering','notice','imagine'][i];})();
 
 /* Open every link in a new tab, except jumps within the same page */
 (function(){function nt(a){var h=a.getAttribute('href');if(!h||h.charAt(0)==='#'||/^(mailto|tel|javascript):/i.test(h))return;var u;try{u=new URL(h,location.href)}catch(e){return}
