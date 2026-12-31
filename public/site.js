@@ -233,7 +233,9 @@ a.addEventListener('contextmenu',function(e){e.preventDefault()});})();
 const wk=Math.floor((Date.now()-Date.UTC(2026,0,5))/(7*864e5));const i=((wk%ws.length)+ws.length)%ws.length;
 ws.forEach((w,j)=>w.hidden=j!==i);const a=box.querySelector('.wk-all');if(a)a.href=a.getAttribute('href').split('#')[0]+'#p-'+['attention','presence','rest','silence','making','memory','service','wonder','gratitude','welcome','review','study','gathering','notice','imagine'][i];})();
 
-/* Open every link in a new tab, except jumps within the same page */
+/* Links to other sites open in a new tab; links within Human and Faithful stay in the same tab */
 (function(){function nt(a){var h=a.getAttribute('href');if(!h||h.charAt(0)==='#'||/^(mailto|tel|javascript):/i.test(h))return;var u;try{u=new URL(h,location.href)}catch(e){return}
-if(u.pathname===location.pathname&&u.hash&&u.origin===location.origin)return;a.target='_blank';var r=(a.getAttribute('rel')||'').split(/\s+/);if(r.indexOf('noopener')<0)r.push('noopener');a.setAttribute('rel',r.join(' ').trim())}
+var own=u.origin===location.origin||/(^|\.)humanandfaithful\.ai$/i.test(u.hostname);
+if(own){if(a.target==='_blank')a.removeAttribute('target');return}
+a.target='_blank';var r=(a.getAttribute('rel')||'').split(/\s+/);if(r.indexOf('noopener')<0)r.push('noopener');a.setAttribute('rel',r.join(' ').trim())}
 document.querySelectorAll('a[href]').forEach(nt);document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(a)nt(a)},true)})();
