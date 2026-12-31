@@ -119,3 +119,16 @@
 @media(min-width:901px){.hero .hero-body{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(32px,4vw,64px)}}
 .ptabs button.pcard:last-child:nth-child(odd){grid-column:auto}
 @media(min-width:1000px){.chooser .hq-pair .hq-who{align-items:flex-start}}
+/* Hero third paragraph as a wide block on desktop */
+@media(min-width:901px){.hero .hero-body{align-items:start;grid-template-rows:auto 1fr auto}
+.hero .ledes{display:contents}
+.hero .ledes .lede:nth-child(1){grid-column:1;grid-row:1}
+.hero .ledes .lede:nth-child(2){grid-column:1;grid-row:2;align-self:start;margin-top:0}
+.hero .chooser{grid-column:2;grid-row:1/span 2}
+.hero .ledes .lede:nth-child(3){grid-column:1/-1;grid-row:3;margin-top:clamp(28px,3vw,40px);padding-top:clamp(24px,2.6vw,32px);border-top:1px solid rgba(255,255,255,.18);column-count:2;column-gap:clamp(32px,4vw,64px)}}
+@media(min-width:901px){.hero .hero-body>.hq-pair{grid-column:1/-1;grid-row:4;margin-top:clamp(28px,3vw,40px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(32px,4vw,64px)}
+.hero .hero-body>.hq-pair .hq-k{grid-column:1/-1}
+.hero .hero-body>.hq-pair .hq-pope+.hq-pope{margin-top:0}
+.hero .hero-body>.hq-pair .hq-who{align-items:flex-start}
+.hero .ledes .lede:nth-child(3){column-count:1;font-size:clamp(19px,1.7vw,23px);max-width:none}}
+.hero .hero-body>.hq-pair{margin-top:32px}
