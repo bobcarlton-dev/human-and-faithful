@@ -1021,6 +1021,7 @@ a.move:hover .ph{filter:brightness(1.05)}
 .ow .own{color:var(--soft);margin:0 0 10px}
 .ow ol{max-width:62ch;padding-left:22px}.ow ol li{margin:0 0 10px;font-size:17px;line-height:1.55}
 .ow .owb{margin-top:18px}
+footer .fine,footer .fine span{max-width:none}
 /* Sacred Algorithm */
 .sa-strip{display:block;background:#f2a48c;color:#16243b;text-decoration:none;font-size:14px}
 .sa-sw{display:flex;align-items:center;gap:12px;min-height:40px;padding-block:8px}
