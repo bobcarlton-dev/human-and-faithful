@@ -132,3 +132,8 @@
 .hero .hero-body>.hq-pair .hq-who{align-items:flex-start}
 .hero .ledes .lede:nth-child(3){column-count:1;font-size:clamp(19px,1.7vw,23px);max-width:none}}
 .hero .hero-body>.hq-pair{margin-top:32px}
+@media(min-width:901px){.hero .ptabs{gap:8px}.hero .ptabs button.pcard{padding:10px 14px 9px;min-height:64px}}
+@media(min-width:901px){.hero .chooser{display:flex;flex-direction:column;align-self:stretch}
+.hero .ptabs{flex:1 0 auto;grid-auto-rows:1fr}
+.hero .ledes .lede:nth-child(3){font-size:19px}}
+@media(min-width:901px){html[lang=es] .hero .ledes .lede:nth-child(3){font-size:17.5px}}
