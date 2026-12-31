@@ -10,6 +10,8 @@ T = {
 'en': dict(slot='Photo of Bob', k='About', h='Who’s behind this',
   big='Bob Carlton helps people spot change early and use new technology well. Since ChatGPT came out in November 2022, he has trained thousands of people and hundreds of organizations to use AI through workshops, hackathons and keynotes.',
   body=['He also coaches people who want to use AI well and stay human. Before that, he spent nearly three decades launching digital learning products and 10 years helping teenagers and parents through the college search. His full story is at '+ME+'.'],
+  whereh='Where I’m coming from',
+  where='The last four companies I helped grow relied heavily on AI. In January 2023, I started urging faith leaders of every background to join the conversation about what it means to be human and faithful with AI. For two and a half years I’ve tracked how Gen Z and Gen Alpha live with AI, and how different that is from older generations. I helped both of my adult daughters learn to use AI responsibly in their work. It has served them well, even as their worries about AI have grown over the last two years.',
   name='Bob Carlton', role='AI trainer and coach',
   facts=[('Lives in','Santa Fe, New Mexico, and Austin, Texas'),
          ('Is a member of',f'{BEDE} in Santa Fe and {JAMES} in Austin')],
@@ -25,6 +27,8 @@ T = {
 'es': dict(slot='Foto de Bob', k='Acerca de', h='Quién está detrás',
   big='Bob Carlton ayuda a las personas a ver venir el cambio y a usar bien la nueva tecnología. Desde que salió ChatGPT en noviembre de 2022, ha capacitado a miles de personas y cientos de organizaciones para usar la IA en talleres, hackatones y conferencias.',
   body=['También acompaña como coach a personas que quieren usar bien la IA sin dejar de ser humanas. Antes, pasó casi tres décadas lanzando productos de aprendizaje digital y 10 años acompañando a adolescentes y padres en la búsqueda de universidad. Su historia completa está en '+ME+'.'],
+  whereh='De dónde vengo',
+  where='Las últimas cuatro empresas que ayudé a crecer dependían mucho de la IA. En enero de 2023 empecé a animar a líderes de fe de todas las tradiciones a unirse a la conversación sobre lo que significa ser humanos y fieles con la IA. Desde hace dos años y medio sigo cómo la generación Z y la generación Alfa viven con la IA, y lo distinto que es de las generaciones mayores. Ayudé a mis dos hijas adultas a aprender a usar la IA con responsabilidad en su trabajo. Les ha servido mucho, aunque sus preocupaciones sobre la IA han crecido en los últimos dos años.',
   name='Bob Carlton', role='Formador y coach en IA',
   facts=[('Vive en','Santa Fe, Nuevo México, y Austin, Texas'),
          ('Es miembro de',f'{BEDE} en Santa Fe y {JAMES} en Austin')],
@@ -46,7 +50,7 @@ def block(lang):
     fine = ''.join(f'<div><h3>{h}</h3><p>{p}</p></div>' for h, p in c['fine'])
     return (f'<section class="sec" id="about" aria-labelledby="about-h">\n  <div class="wrap about">\n'
             f'    <figure class="ph aphoto" data-img="about" data-alt="Bob Carlton"><span class="slot">{c["slot"]}</span></figure>\n'
-            f'    <div class="amain"><span class="kicker">{c["k"]}</span><h2 id="about-h">{c["h"]}</h2><p class="big">{c["big"]}</p>{body}<h3 class="amade">{c["madeh"]}</h3><p>{c["made"]}</p>'
+            f'    <div class="amain"><span class="kicker">{c["k"]}</span><h2 id="about-h">{c["h"]}</h2><p class="big">{c["big"]}</p>{body}<h3 class="amade">{c["whereh"]}</h3><p>{c["where"]}</p><h3 class="amade">{c["madeh"]}</h3><p>{c["made"]}</p>'
             f'</div>\n    <div class="ameta"><dl>{facts}</dl><a class="amore" href="https://bobcarlton.me"{X}>{c["btn2"]}</a></div>\n  </div>\n'
             f'  <div class="wrap amedia"><div class="akey"><a class="akey-img" href="files/Human-and-Faithful-keynote-December-2026.pdf?v=20261230b" download><img src="images/keynote.jpg" alt="{c["key"]["alt"]}" width="1200" height="675" loading="lazy"></a>'
             f'<div class="akey-t"><p class="aaudio-k">{c["key"]["k"]}</p><h3>{c["key"]["h"]}</h3><p>{c["key"]["p"]}</p><a class="btn" href="files/Human-and-Faithful-keynote-December-2026.pdf?v=20261230b" download>{c["key"]["b"]}</a> <a class="btn ghost" href="https://calendly.com/bob-carlton-ji5n" target="_blank" rel="noopener">{c["key"]["b2"]}</a></div></div>'
