@@ -173,3 +173,12 @@
 .ow ol{max-width:62ch;padding-left:22px}.ow ol li{margin:0 0 10px;font-size:17px;line-height:1.55}
 .ow .owb{margin-top:18px}
 footer .fine,footer .fine span{max-width:none}
+
+/* faith statements callout at the bottom of Resources */
+.rtrad{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 32px;align-items:center;background:var(--navy);color:#eaeff6;border-radius:var(--r);border-top:4px solid var(--coral);padding:clamp(22px,3vw,32px);margin:clamp(28px,4vw,44px) 0 0}
+.rtrad .kicker{color:#f2a48c}
+.rtrad h3{font:400 clamp(26px,2.8vw,34px)/1.15 var(--serif);margin:4px 0 8px;color:#fff}
+.rtrad p{margin:0;color:#d5dde9;max-width:72ch}
+.rtrad .btn{white-space:nowrap;background:#f2a48c;color:#16243b;border-color:#f2a48c}
+.rtrad .btn:hover{background:#fff;border-color:#fff}
+@media (max-width:760px){.rtrad{grid-template-columns:1fr}.rtrad .btn{justify-self:start}}
