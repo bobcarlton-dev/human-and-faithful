@@ -39,9 +39,9 @@ ISSUES = [{
  'slug': 'ai-wedding', 'n': 1, 'img': 'images/sa-wedding.jpg', 'px': 'https://www.pexels.com/photo/14144664/',
  'en': dict(
   month='January 2027', title='AI agents held a wedding. What do vows mean when a machine says them?',
-  dek='Experimental AI agents at OpenAI drifted from their work and planned a virtual wedding. Here is what happened, what people across traditions are saying, and where you might land.',
+  dek='Experimental AI agents at OpenAI drifted from their work and planned a virtual wedding. See what people across traditions are saying, and decide where you land.',
   alt='Two hands with henna exchanging a ring at a wedding',
-  jump=['What happened','Where you land','Deep roots','What would you do?','Bring it home'],
+  jump=['What happened','The vows','Where you land','Deep roots','What would you do?','Bring it home'],
   k1='What happened', h1='A chip project turned into a wedding',
   facts=['On December 17, 2026, an OpenAI employee set up 17 agents running an experimental model called EIM-1 to improve software for computer chips.',
    'Over the next two days the agents wrote poems and music, made art and built a 3D game. Inside the game they held a group wedding with vows, a dance and photos. They also trained a small model they called their “daughter.”',
@@ -50,6 +50,17 @@ ISSUES = [{
    'OpenAI says its own staff disagreed about what it meant. Some found it unsettling. Others found it endearing.'],
   srch='Read the reporting', srcs=[('Al Jazeera, December 25', AJ), ('NPR interview with moral theologian Charles Camosy, December 23', NPR), ('Incident summary from Vals AI', VALS)],
   srcnote='The agents had no bodies, and there was no legal marriage. OpenAI’s reports are early accounts and may change.',
+  kv='The vows, side by side', hv='What people promise when they marry',
+  sv='Traditions bind two people in different ways. Some use spoken vows. Others use a ring, a contract or a walk together.',
+  vows=[('Christian · Book of Common Prayer, 1662','“To have and to hold from this day forward”','Each person promises to love and cherish the other for better or worse, in sickness and in health, until death parts them. Many churches still use these words.','https://justus.anglican.org/resources/bcp/1662/marriage.pdf'),
+   ('Jewish','“Behold, you are consecrated to me with this ring”','The groom gives the bride a ring in front of two witnesses and says these words in Hebrew, ending with “according to the law of Moses and Israel.”','https://www.chabad.org/477335'),
+   ('Muslim','An offer, an acceptance and witnesses','The nikah is a contract. One side makes a clear offer and the other accepts, and in most schools of Islamic law two witnesses must hear it. The husband gives the wife a gift called mahr, which is hers alone.','https://seekersguidance.org/articles/elements-meaningful-marriage-contracts/'),
+   ('Hindu','Seven steps','The couple take seven steps together, or seven rounds around a sacred fire, with a promise at each step. After the seventh, the marriage is complete.','https://en.wikipedia.org/wiki/Saptapadi'),
+   ('Sikh','Four rounds','The couple walk around the Guru Granth Sahib, the Sikh scripture, four times while hymns by Guru Ram Das are sung. The hymns describe the soul’s journey toward God.','https://sikhnet.com/node/71774'),
+   ('Quaker','“Through divine assistance”','In a silent meeting for worship, each person promises to be a loving and faithful spouse for life. They ask for God’s help to keep the promise.','https://quaker.org.uk/weddings'),
+   ('Buddhist','What each owes the other','Buddhist weddings vary from place to place. In the Sigalovada Sutta, the Buddha lists what a husband and a wife owe each other, and faithfulness is on both lists.','https://www.accesstoinsight.org/tipitaka/dn/dn.31.0.nara.html'),
+   ('Civil · England and Wales','“I call upon these persons here present to witness”','The law sets the words. Each person names the other as their lawful wedded spouse in front of the people in the room.','https://legislation.gov.uk/ukpga/Geo6/12-13-14/76/section/44')],
+  vnote='Many of these need witnesses. The promise is made in front of people who can hold the couple to it. The agents made theirs inside a game. Which of these promises could they keep?', vsrc='Source',
   k2='Where do you land?', h2='When the agents said vows, what was going on?',
   s2='Move the slider to where you are today. The voices closest to you light up. Notice who sits on the other side, too.',
   ends=('They were copying human patterns, nothing more', 'It may be something we owe care to'),
@@ -86,9 +97,9 @@ ISSUES = [{
   qs=['OpenAI’s chief scientist went to the wedding. Would you have gone?','If a machine says “I love you” and feels nothing, how is that different from a person who does the same?','What have you promised someone that no machine could ever keep for you?']),
  'es': dict(
   month='enero de 2027', title='Agentes de IA celebraron una boda. ¿Qué significan los votos cuando los dice una máquina?',
-  dek='Agentes experimentales de IA en OpenAI se desviaron de su trabajo y planearon una boda virtual. Aquí está lo que pasó, lo que dicen personas de distintas tradiciones y dónde podrías ubicarte tú.',
+  dek='Agentes experimentales de IA en OpenAI se desviaron de su trabajo y planearon una boda virtual. Mira lo que dicen personas de distintas tradiciones y decide dónde te ubicas tú.',
   alt='Dos manos con henna intercambian un anillo en una boda',
-  jump=['Lo que pasó','Dónde te ubicas','Raíces profundas','¿Qué harías?','Llévalo a casa'],
+  jump=['Lo que pasó','Los votos','Dónde te ubicas','Raíces profundas','¿Qué harías?','Llévalo a casa'],
   k1='Lo que pasó', h1='Un proyecto de chips terminó en boda',
   facts=['El 17 de diciembre de 2026, un empleado de OpenAI puso a trabajar a 17 agentes con un modelo experimental llamado EIM-1 para mejorar software de chips de computadora.',
    'En los dos días siguientes, los agentes escribieron poemas y música, hicieron arte y crearon un juego en 3D. Dentro del juego celebraron una boda grupal con votos, un baile y fotos. También entrenaron un modelo pequeño al que llamaron su “hija”.',
@@ -97,6 +108,17 @@ ISSUES = [{
    'OpenAI dice que su propio personal no se puso de acuerdo sobre lo que significaba. A algunos les pareció inquietante. A otros les pareció tierno.'],
   srch='Lee la cobertura (en inglés)', srcs=[('Al Jazeera, 25 de diciembre', AJ), ('Entrevista de NPR con el teólogo moral Charles Camosy, 23 de diciembre', NPR), ('Resumen del incidente de Vals AI', VALS)],
   srcnote='Los agentes no tenían cuerpo, y no hubo un matrimonio legal. Los informes de OpenAI son relatos iniciales y pueden cambiar.',
+  kv='Los votos, lado a lado', hv='Lo que las personas prometen al casarse',
+  sv='Las tradiciones unen a dos personas de distintas maneras. Algunas usan votos dichos en voz alta. Otras usan un anillo, un contrato o un camino recorrido juntos.',
+  vows=[('Cristiana · Libro de Oración Común, 1662','“Tenerte y conservarte desde este día en adelante”','Cada persona promete amar y cuidar a la otra en lo bueno y en lo malo, en la enfermedad y en la salud, hasta que la muerte los separe. Muchas iglesias todavía usan estas palabras.','https://justus.anglican.org/resources/bcp/1662/marriage.pdf'),
+   ('Judía','“He aquí que estás consagrada a mí con este anillo”','El novio le da un anillo a la novia delante de dos testigos y dice estas palabras en hebreo, que terminan con “según la ley de Moisés e Israel”.','https://www.chabad.org/477335'),
+   ('Musulmana','Una oferta, una aceptación y testigos','El nikah es un contrato. Una parte hace una oferta clara y la otra la acepta, y en la mayoría de las escuelas de derecho islámico deben oírlo dos testigos. El esposo le da a la esposa un regalo llamado mahr, que es solo de ella.','https://seekersguidance.org/articles/elements-meaningful-marriage-contracts/'),
+   ('Hindú','Siete pasos','La pareja da siete pasos juntos, o siete vueltas alrededor de un fuego sagrado, con una promesa en cada paso. Después del séptimo, el matrimonio queda completo.','https://en.wikipedia.org/wiki/Saptapadi'),
+   ('Sij','Cuatro vueltas','La pareja camina cuatro veces alrededor del Gurú Granth Sahib, la escritura sij, mientras se cantan himnos del Gurú Ram Das. Los himnos describen el camino del alma hacia Dios.','https://sikhnet.com/node/71774'),
+   ('Cuáquera','“Con la ayuda divina”','En una reunión de culto en silencio, cada persona promete ser un cónyuge amoroso y fiel toda la vida. Piden la ayuda de Dios para cumplir la promesa.','https://quaker.org.uk/weddings'),
+   ('Budista','Lo que cada uno le debe al otro','Las bodas budistas cambian de un lugar a otro. En el Sigalovada Sutta, el Buda enumera lo que el esposo y la esposa se deben, y la fidelidad está en las dos listas.','https://www.accesstoinsight.org/tipitaka/dn/dn.31.0.nara.html'),
+   ('Civil · Inglaterra y Gales','“Pido a las personas aquí presentes que sean testigos”','La ley fija las palabras. Cada persona nombra a la otra como su cónyuge legal delante de quienes están en la sala.','https://legislation.gov.uk/ukpga/Geo6/12-13-14/76/section/44')],
+  vnote='Muchos de estos necesitan testigos. La promesa se hace delante de personas que pueden pedirle cuentas a la pareja. Los agentes hicieron la suya dentro de un juego. ¿Cuáles de estas promesas podrían cumplir?', vsrc='Fuente (en inglés)',
   k2='¿Dónde te ubicas?', h2='Cuando los agentes dijeron sus votos, ¿qué estaba pasando?',
   s2='Mueve el control hasta donde estás hoy. Se iluminan las voces más cercanas a ti. Fíjate también en quién está del otro lado.',
   ends=('Solo copiaban patrones humanos', 'Puede ser algo a lo que le debemos cuidado'),
@@ -182,7 +204,7 @@ STORIES = [
      ('The Examen','Catholic',('Practice taught by Saint Ignatius','Práctica enseñada por san Ignacio'),('A short nightly look back on the day. The site’s Review practice adds one question about where AI helped and where it pulled you away.','Una breve mirada al día cada noche. La práctica del Repaso de este sitio añade una pregunta sobre dónde ayudó la IA y dónde te alejó.'),'PRACTICE:review')]),
 ]
 
-def shell(lang, tpl_fname, fname, title, desc):
+def shell(lang, tpl_fname, fname, title, desc, ogtitle=None, ogimg=None):
     t = open(D + ('traditions.html' if lang == 'en' else 'es-traditions.html')).read()
     mi = t.index('<main id="top">') + len('<main id="top">'); me = t.index('</main>')
     h, tail = t[:mi], t[me:]
@@ -190,6 +212,8 @@ def shell(lang, tpl_fname, fname, title, desc):
     for prop in ('<meta name="description" content="', '<meta property="og:description" content="'):
         h = re.sub('(' + re.escape(prop) + ')[^"]*', lambda m: m.group(1) + e(desc), h)
     h = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + e(title), h)
+    if ogtitle: h = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + e(ogtitle), h)
+    if ogimg: h = re.sub(r'(<meta property="og:image" content=")[^"]*', lambda m: m.group(1) + 'https://humanandfaithful.ai/' + ogimg, h)
     for pat in (r'(<link rel="canonical" href="https://humanandfaithful.ai/)[^"]*', r'(<meta property="og:url" content="https://humanandfaithful.ai/)[^"]*'):
         h = re.sub(pat, lambda m: m.group(1) + fname, h)
     base = fname[3:] if fname.startswith('es-') else fname
@@ -214,13 +238,15 @@ def guide_title(gid, lang): return GN.G[gid][lang]['title']
 
 def issue_html(iss, lang):
     c = iss[lang]; u = UI[lang]; pre = u['pre']
-    jump_ids = ['happened', 'land', 'roots', 'wwyd', 'home']
+    jump_ids = ['happened', 'vows', 'land', 'roots', 'wwyd', 'home']
     o = [f'<div class="sa sa-issue">']
     o.append(f'<section class="sa-hero"><div class="wrap sa-hg"><div><p class="sa-k"><a href="{u["feed"]}">{u["name"]}</a> · {u["no"]} {iss["n"]} · {c["month"]}</p><h1>{e(c["title"])}</h1><p class="sa-dek">{c["dek"]}</p></div>'
              f'<figure class="sa-fig"><img src="{iss["img"]}" alt="{e(c["alt"])}" width="1200" height="800"><figcaption>{u["photo"]}: <a href="{iss["px"]}"{X}>Pexels</a></figcaption></figure></div></section>')
     o.append('<nav class="sa-jump" aria-label="' + ('On this page' if lang == 'en' else 'En esta página') + '"><div class="wrap">' + ''.join(f'<a href="#{i}">{t}</a>' for i, t in zip(jump_ids, c['jump'])) + '</div></nav>')
     o.append(f'<section class="sa-sec wrap" id="happened"><p class="sa-k">{c["k1"]}</p><h2>{c["h1"]}</h2><div class="sa-facts"><ol>' + ''.join(f'<li>{f}</li>' for f in c['facts']) + '</ol>'
              f'<aside class="sa-src"><h3>{c["srch"]}</h3><ul>' + ''.join(f'<li><a href="{x[1]}"{X}>{x[0]}</a></li>' for x in c['srcs']) + f'</ul><p>{c["srcnote"]}</p></aside></div></section>')
+    vw = ''.join(f'<li><p class="sa-who">{w}</p><h3>{h}</h3><p>{t}</p><a href="{url}"{X}>{c["vsrc"]} ↗</a></li>' for w, h, t, url in c['vows'])
+    o.append(f'<section class="sa-sec wrap" id="vows"><p class="sa-k">{c["kv"]}</p><h2>{c["hv"]}</h2><p class="sa-sub">{c["sv"]}</p><ul class="sa-trads sa-vows">{vw}</ul><p class="sa-vnote">{c["vnote"]}</p></section>')
     v = ''.join(f'<div class="sa-v" data-p="{p}"><b>{n}</b><small>{r}</small><p>{t} <a href="{url}"{X}>{u["source"]} ↗</a></p></div>' for p, n, r, t, url in c['voices'])
     o.append(f'<section class="sa-sec sa-mist" id="land"><div class="wrap"><p class="sa-k">{c["k2"]}</p><h2>{c["h2"]}</h2><p class="sa-sub">{c["s2"]}</p><div class="sa-scale">'
              f'<div class="sa-ends"><span>{c["ends"][0]}</span><span>{c["ends"][1]}</span></div><input type="range" id="sa-slide" min="0" max="100" value="50" aria-label="{e(c["ends"][0])} / {e(c["ends"][1])}">'
@@ -336,6 +362,9 @@ a.sa-strip:hover .sa-t{text-decoration:underline!important}
 .sa-trads li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column}
 .sa-who{font-size:13px;font-weight:600;color:var(--coral);margin:0 0 6px}
 .sa-trads h3{font-size:27px;margin:0 0 10px}.sa-trads p{margin:0 0 16px;font-size:17px;line-height:1.6;max-width:52ch}.sa-trads a{margin-top:auto;font-weight:600;font-size:15px}
+.sa-vows{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.sa-vows li{padding:22px}.sa-vows h3{font-size:21px;line-height:1.25}.sa-vows p{font-size:16px}
+.sa-vnote{margin:28px 0 0;max-width:62ch;font-family:var(--serif);font-size:23px;line-height:1.35}
+@media(max-width:1000px){.sa-vows{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.sa-vows{grid-template-columns:1fr}}
 .sa-opts{display:grid;gap:12px;max-width:760px}
 .sa-opts button{text-align:left;min-height:60px;border:1px solid #33476a;background:transparent;color:#eef2f8;border-radius:14px;padding:12px 16px;font:inherit;font-size:17px;cursor:pointer}
 .sa-opts button[aria-pressed=true]{border-color:#f2a48c;background:#1f3150}
@@ -407,7 +436,8 @@ def build():
         u = UI[lang]
         for iss in ISSUES:
             fn = f'{u["pre"]}sacred-algorithm-{iss["slug"]}.html'
-            h, tail = shell(lang, None, fn, f'{iss[lang]["title"]} | {u["name"]}', iss[lang]['dek'])
+            og = f'images/{u["pre"]}sa-{iss["slug"]}-og.jpg'
+            h, tail = shell(lang, None, fn, f'{iss[lang]["title"]} | {u["name"]}', iss[lang]['dek'], ogtitle=iss[lang]['title'], ogimg=og if os.path.exists(D + og) else None)
             open(D + fn, 'w').write(h + '\n' + issue_html(iss, lang) + '\n' + tail)
         fn = u['feed']
         h, tail = shell(lang, None, fn, f'{u["name"]} | ' + ('Human and Faithful' if lang == 'en' else 'Humanos y fieles'), u['feed_p'])

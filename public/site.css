@@ -1019,6 +1019,9 @@ a.sa-strip:hover .sa-t{text-decoration:underline!important}
 .sa-trads li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column}
 .sa-who{font-size:13px;font-weight:600;color:var(--coral);margin:0 0 6px}
 .sa-trads h3{font-size:27px;margin:0 0 10px}.sa-trads p{margin:0 0 16px;font-size:17px;line-height:1.6;max-width:52ch}.sa-trads a{margin-top:auto;font-weight:600;font-size:15px}
+.sa-vows{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.sa-vows li{padding:22px}.sa-vows h3{font-size:21px;line-height:1.25}.sa-vows p{font-size:16px}
+.sa-vnote{margin:28px 0 0;max-width:62ch;font-family:var(--serif);font-size:23px;line-height:1.35}
+@media(max-width:1000px){.sa-vows{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.sa-vows{grid-template-columns:1fr}}
 .sa-opts{display:grid;gap:12px;max-width:760px}
 .sa-opts button{text-align:left;min-height:60px;border:1px solid #33476a;background:transparent;color:#eef2f8;border-radius:14px;padding:12px 16px;font:inherit;font-size:17px;cursor:pointer}
 .sa-opts button[aria-pressed=true]{border-color:#f2a48c;background:#1f3150}
