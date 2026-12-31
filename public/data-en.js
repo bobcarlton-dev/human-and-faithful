@@ -38,7 +38,7 @@ var CHECK=[
   ]
  },
  {
-  "h": "A helper, not a stand-in",
+  "h": "Keep AI a helper",
   "items": [
    [
     "Decide what stays human",

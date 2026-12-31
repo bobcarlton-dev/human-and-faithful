@@ -38,7 +38,7 @@ var CHECK=[
   ]
  },
  {
-  "h": "Ayuda, no reemplazo",
+  "h": "Que la IA sea una ayuda",
   "items": [
    [
     "Decide qué sigue siendo humano",

@@ -8,7 +8,7 @@ CAL = 'https://calendly.com/bob-carlton-ji5n'
 
 T = {
 'en': dict(k='Faith and the future of AI', h='Faith communities are helping shape AI',
-  p='People of faith aren’t only reacting to AI. Some are helping decide how it’s built, tested and held to account.',
+  p='Some people of faith are helping decide how AI is built, tested and held to account.',
   items=[
    ('A pledge across traditions', f'In December 2026, Catholic, evangelical, Muslim, Jewish and Buddhist leaders signed <a href="{SAP}"{X}>Against Personhood for AI</a>. They agree AI is a made thing and should never pose as a person.'),
    ('Testing how AI treats faith', f'<a href="{CEFE}"{X}>CEFE-AI</a>, a group of universities led by BYU, built the AllFaith Benchmark. It tests whether AI leaves faith out of everyday advice or favors some faiths over others.'),
@@ -25,7 +25,7 @@ T = {
   dl='Download this session (PDF)', more='Then try a <a href="what-would-you-do.html">What would you do?</a> story together.',
   tc=f'Want help running this with your group? <a href="{CAL}"{X}>Schedule a time to talk</a>.'),
 'es': dict(k='La fe y el futuro de la IA', h='Las comunidades de fe ayudan a dar forma a la IA',
-  p='Las personas de fe no solo reaccionan ante la IA. Algunas ayudan a decidir cómo se construye, cómo se prueba y quién responde por ella.',
+  p='Algunas personas de fe ayudan a decidir cómo se construye la IA, cómo se prueba y quién responde por ella.',
   items=[
    ('Un compromiso entre tradiciones', f'En diciembre de 2026, líderes católicos, evangélicos, musulmanes, judíos y budistas firmaron <a href="{SAP}"{X}>Against Personhood for AI</a> (en inglés). Coinciden en que la IA es algo hecho por personas y nunca debe hacerse pasar por una persona.'),
    ('Probar cómo trata la IA a la fe', f'<a href="{CEFE}"{X}>CEFE-AI</a> (en inglés), un grupo de universidades dirigido por BYU, creó el AllFaith Benchmark. Prueba si la IA deja fuera la fe en los consejos diarios o favorece a unas religiones sobre otras.'),

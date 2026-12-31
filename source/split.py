@@ -31,7 +31,7 @@ L = {
    home_card=('Home','Human and Faithful','Back to the start, with the paths, guides and checklist.'),
    more=('Go deeper','More to explore','Each has its own page to save or send to a friend.'),
    keep=('Keep exploring','Where to next'), open='Open',
-   prev=('Checklist','Nineteen everyday habits that put this site’s convictions into practice. Here are the six groups. Open the full checklist to tick them off and keep track as you go.','Open the full checklist','habits')),
+   prev=('Checklist','Nineteen everyday habits that put this site’s convictions into practice. Open the full checklist to tick them off and keep track as you go.','Open the full checklist','habits')),
  'es': dict(src='/home/claude/es.full.html', pre='es-', home='es.html', other_pre='', other_home='index.html', other_lang_href='index.html',
    names={'checklist':'Lista','questions':'Preguntas frecuentes','traditions':'Tradiciones de fe','glossary':'Glosario','library':'Recursos','take-a-step':'Empieza aquí','everyday-life':'Vida diaria','what-would-you-do':'¿Qué harías tú?','practices':'Prácticas','conversations':'Guías para conversar','when-you-didnt-choose':'Cuando no lo elegiste'},
    desc={'checklist':'Diecinueve hábitos cotidianos para seguir siendo humanos y fieles con la IA. Márcalos a medida que avanzas.',
@@ -49,7 +49,7 @@ L = {
    home_card=('Inicio','Humanos y fieles','Vuelve al principio, con los caminos, las guías y la lista.'),
    more=('Para profundizar','Más para explorar','Cada una tiene su propia página para guardarla o mandársela a alguien.'),
    keep=('Sigue explorando','¿A dónde vas ahora?'), open='Abrir',
-   prev=('Lista','Diecinueve hábitos cotidianos que llevan a la práctica las convicciones de este sitio. Aquí están los seis grupos. Abre la lista completa para marcarlos y llevar la cuenta.','Abrir la lista completa','hábitos')),
+   prev=('Lista','Diecinueve hábitos cotidianos que llevan a la práctica las convicciones de este sitio. Abre la lista completa para marcarlos y llevar la cuenta.','Abrir la lista completa','hábitos')),
 }
 ID2PAGE = {sid: pg for pg, sid in MOVED}
 EXTRA = {'try': 'take-a-step', 'pray': 'library'}  # sections folded into another moved page

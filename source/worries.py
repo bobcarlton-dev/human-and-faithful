@@ -3,7 +3,7 @@ PEW = 'https://www.pewresearch.org/science/2025/09/17/how-americans-view-ai-and-
 
 T = {
 'en': dict(k='What’s on people’s minds', h='Honest worries, and a first step for each',
-  p=f'You’re not alone. When the <a href="{PEW}">Pew Research Center</a> asked Americans to explain their worries about AI, the answer given most often was that it could weaken our skills and our ties to each other. Pick the worry closest to yours.',
+  p=f'When the <a href="{PEW}">Pew Research Center</a> asked Americans to explain their worries about AI, the answer given most often was that it could weaken our skills and our ties to each other. Pick the worry closest to yours.',
   items=[
    ('Jobs and money','Will my work still count?','everyday-life.html#l-work','Start with the work that depends on knowing people.'),
    ('Kids and screens','Are apps built to hook my children?','everyday-life.html#l-parenting','You don’t have to be an expert to stay close.'),
@@ -15,7 +15,7 @@ T = {
    ('Faith','Should AI have a say in my faith?','everyday-life.html#l-faith','Bring these questions to people you trust.'),
   ], go='Start here'),
 'es': dict(k='Lo que piensa la gente', h='Preocupaciones reales, y un primer paso para cada una',
-  p=f'No estás solo. Cuando el <a href="{PEW}">Pew Research Center</a> (en inglés) pidió a los estadounidenses que explicaran sus preocupaciones sobre la IA, la respuesta más común fue que podría debilitar nuestras habilidades y nuestros lazos con los demás. Elige la preocupación que más se parezca a la tuya.',
+  p=f'Cuando el <a href="{PEW}">Pew Research Center</a> (en inglés) pidió a los estadounidenses que explicaran sus preocupaciones sobre la IA, la respuesta más común fue que podría debilitar nuestras habilidades y nuestros lazos con los demás. Elige la preocupación que más se parezca a la tuya.',
   items=[
    ('Trabajo y dinero','¿Seguirá contando mi trabajo?','es-everyday-life.html#l-work','Empieza por el trabajo que depende de conocer a la gente.'),
    ('Niños y pantallas','¿Están hechas las aplicaciones para enganchar a mis hijos?','es-everyday-life.html#l-parenting','No necesitas ser experto para seguir cerca.'),
