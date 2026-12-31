@@ -16,7 +16,7 @@ T = {
   name='Bob Carlton', role='AI trainer and coach',
   facts=[('Lives in','Santa Fe, New Mexico, and Austin, Texas'),
          ('Is a member of',f'{BEDE} in Santa Fe and {JAMES} in Austin')],
-  btn='Schedule a time to talk', btn2='More about Bob at bobcarlton.me',
+  btn='Schedule a time to talk', btn2='bob@humanandfaithful.ai',
   madeh='How this site was made',
   made='Bob built and wrote this site from scratch, using AI to help research, translate and check it. He chose what belongs here and reviewed every page before it went up. Every statistic links to its source.',
   key=dict(k='Keynote slides · 27 slides · December 2026', h='Human and Faithful in an Age of AI', p='How do we stay human and faithful when AI is in our phones, our schools and our work? In this talk, Bob helps a room look honestly at what AI is changing, ask what matters most and choose how they want to live. It works as a keynote or a hands-on session, and Bob has trained thousands of people on AI since 2022.', b='Download the slides (PDF)', b2='Invite Bob to speak', alt='First slide of the keynote, Human and Faithful in an Age of AI'),
@@ -33,7 +33,7 @@ T = {
   name='Bob Carlton', role='Formador y coach en IA',
   facts=[('Vive en','Santa Fe, Nuevo México, y Austin, Texas'),
          ('Es miembro de',f'{BEDE} en Santa Fe y {JAMES} en Austin')],
-  btn='Agenda una conversación', btn2='Más sobre Bob en bobcarlton.me',
+  btn='Agenda una conversación', btn2='bob@humanandfaithful.ai',
   madeh='Cómo se hizo este sitio',
   made='Bob creó y escribió este sitio desde cero, con ayuda de la IA para investigar, traducir y revisarlo. Él eligió qué incluir y revisó cada página antes de publicarla. Cada estadística enlaza a su fuente.',
   key=dict(k='Diapositivas · 27 diapositivas · diciembre de 2026 · en inglés', h='Human and Faithful in an Age of AI', p='¿Cómo seguimos siendo humanos y fieles cuando la IA está en nuestros teléfonos, nuestras escuelas y nuestro trabajo? En esta charla, Bob ayuda a un grupo a mirar con honestidad lo que la IA está cambiando, preguntarse qué importa más y elegir cómo quiere vivir. Funciona como conferencia principal o como taller práctico, y Bob ha capacitado en IA a miles de personas desde 2022.', b2='Invita a Bob a tu grupo', b='Descarga las diapositivas (PDF)', alt='Primera diapositiva de la charla, Human and Faithful in an Age of AI'),
@@ -52,7 +52,7 @@ def block(lang):
     return (f'<section class="sec" id="about" aria-labelledby="about-h">\n  <div class="wrap about">\n'
             f'    <figure class="ph aphoto" data-img="about" data-alt="Bob Carlton"><span class="slot">{c["slot"]}</span></figure>\n'
             f'    <div class="amain"><span class="kicker">{c["k"]}</span><h2 id="about-h">{c["h"]}</h2><p class="big">{c["big"]}</p>{body}<h3 class="amade">{c["whereh"]}</h3><p>{c["where"]}</p><h3 class="amade">{c["madeh"]}</h3><p>{c["made"]}</p>'
-            f'</div>\n    <div class="ameta"><dl>{facts}</dl><a class="amore" href="https://bobcarlton.me"{X}>{c["btn2"]}</a></div>\n  </div>\n'
+            f'</div>\n    <div class="ameta"><dl>{facts}</dl><a class="amore" href="mailto:bob@humanandfaithful.ai">{c["btn2"]}</a></div>\n  </div>\n'
             f'  <div class="wrap amedia"><div class="akey"><a class="akey-img" href="files/Human-and-Faithful-keynote-December-2026.pdf?v=20261230b" download><img src="images/keynote.jpg" alt="{c["key"]["alt"]}" width="1200" height="675" loading="lazy"></a>'
             f'<div class="akey-t"><p class="aaudio-k">{c["key"]["k"]}</p><h3>{c["key"]["h"]}</h3><p>{c["key"]["p"]}</p><a class="btn" href="files/Human-and-Faithful-keynote-December-2026.pdf?v=20261230b" download>{c["key"]["b"]}</a> <a class="btn ghost" href="https://calendly.com/bob-carlton-ji5n" target="_blank" rel="noopener">{c["key"]["b2"]}</a></div></div>'
             f'<div class="aaudio" id="aaudio" hidden><figure class="ph aimg"><img src="images/audio.jpg" alt="" loading="lazy" width="1200" height="675"><figcaption>{"Foto" if lang=="es" else "Photo"}: Jehyun Sung / <a href="https://unsplash.com/photos/6U5AEmQIajg?utm_source=human_and_faithful&utm_medium=referral" target="_blank" rel="noopener">Unsplash</a></figcaption></figure><div class="aaudio-t"><p class="aaudio-k">{c["audio"]["k"]}</p><h3>{c["audio"]["h"]}</h3><p>{c["audio"]["p"]}</p></div>'
