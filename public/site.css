@@ -963,6 +963,11 @@ a.move:hover .ph{filter:brightness(1.05)}
 .helps p{margin:0 0 10px;font-size:16.5px;line-height:1.55}
 .helps .hpc{color:var(--soft);font-size:15px;flex:1}
 .helps .hps{font-size:14px;font-weight:600}
+
+/* Hero desktop balance, Dec 31 2026 */
+@media(min-width:901px){.hero .hero-body{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(32px,4vw,64px)}}
+.ptabs button.pcard:last-child:nth-child(odd){grid-column:auto}
+@media(min-width:1000px){.chooser .hq-pair .hq-who{align-items:flex-start}}
 /* Sacred Algorithm */
 .sa-strip{display:block;background:#f2a48c;color:#16243b;text-decoration:none;font-size:14px}
 .sa-sw{display:flex;align-items:center;gap:12px;min-height:40px;padding-block:8px}
