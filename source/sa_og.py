@@ -11,7 +11,7 @@ for iss in sacred.ISSUES:
         page = f'''<html><body style="margin:0"><div style="width:1200px;height:630px;position:relative;font-family:Georgia,serif;overflow:hidden">
 <img src="file://{D}{iss['img']}" style="width:1200px;height:630px;object-fit:cover;position:absolute">
 <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,20,30,.82) 0%,rgba(20,20,30,.55) 55%,rgba(20,20,30,.1) 100%)"></div>
-<div style="position:absolute;left:0;right:0;top:0;height:64px;background:#f2a48c;display:flex;align-items:center;padding:0 56px;font:700 26px/1 Helvetica,Arial,sans-serif;color:#2a1a14">{html.escape(u['name'])}<span style="font-weight:400;margin-left:18px">{no} {iss['n']}</span></div>
+<div style="position:absolute;left:0;right:0;top:0;height:64px;background:#f2a48c;display:flex;align-items:center;padding:0 56px;font:700 26px/1 Helvetica,Arial,sans-serif;color:#2a1a14">{html.escape(u['name'])}<span style="font-weight:400;margin-left:18px">{no}{iss['n']}</span></div>
 <div style="position:absolute;left:56px;top:140px;width:740px;color:#fff;font-size:{58 if lang=='en' else 52}px;line-height:1.12">{html.escape(iss[lang]['title'])}</div>
 <div style="position:absolute;left:56px;bottom:44px;color:#f2d6cc;font:400 26px Helvetica,Arial,sans-serif">humanandfaithful.ai</div></div></body></html>'''
         hp = f'/tmp/og-{iss["slug"]}-{lang}.html'; open(hp, 'w').write(page); jobs.append([hp, out])
