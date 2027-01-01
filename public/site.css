@@ -1047,6 +1047,13 @@ footer .fine,footer .fine span{max-width:none}
 .bring-ph figcaption a{color:inherit}
 .bring p{flex:1}
 @media (max-width:760px){.bring-ph,.bring-ph img{width:100%}.bring-ph img{height:150px}}
+
+/* Photos above each conversation guide group */
+.gsetph{position:relative;margin:0 0 14px;border-radius:14px;overflow:hidden}
+.gsetph img{display:block;width:100%;height:260px;object-fit:cover}
+.gsetph figcaption{position:absolute;right:10px;bottom:10px;font-size:12px;line-height:1.3;color:#fff;background:#0b1220a8;padding:4px 9px;border-radius:999px}
+.gsetph figcaption a{color:#fff}
+@media (max-width:760px){.gsetph img{height:180px}}
 /* Sacred Algorithm */
 .sa-strip{display:block;background:#f2a48c;color:#16243b;text-decoration:none;font-size:14px}
 .sa-sw{display:flex;align-items:center;gap:12px;min-height:40px;padding-block:8px}

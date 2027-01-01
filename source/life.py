@@ -359,6 +359,21 @@ LPRL = {'en':'A practice for this','es':'Una práctica para esto'}
 
 def ul(xs): return '<ul>' + ''.join(f'<li>{x}</li>' for x in xs) + '</ul>'
 
+
+# Pexels photos for the conversation guide groups (Jan 2027)
+SETPH = {
+ 'home': ('conv-home.jpg', 'khezez', 'https://www.pexels.com/photo/family-dinner-discussion-around-a-table-36799061/', '50% 30%'),
+ 'friends': ('conv-friends.jpg', 'Ron Lach', 'https://www.pexels.com/photo/people-sitting-on-the-living-room-talking-8275699/', '50% 55%'),
+ 'young': ('conv-young.jpg', 'mickael ange konan', 'https://www.pexels.com/photo/teen-students-socializing-on-school-lawn-34526426/', '50% 55%'),
+ 'transitions': ('conv-transitions.jpg', 'Gaspar Zaldo', 'https://www.pexels.com/photo/elderly-men-talking-to-each-other-8420415/', '50% 30%'),
+ 'work': ('conv-work.jpg', 'Ninthgrid', 'https://www.pexels.com/photo/diverse-team-in-business-meeting-at-lagos-office-30677714/', '50% 40%'),
+ 'community': ('conv-community.jpg', 'Gustavo Fring', 'https://www.pexels.com/photo/close-up-photo-of-group-of-volunteers-7156161/', '50% 35%'),
+}
+def setph(key, lang):
+    f, who, url, pos = SETPH[key]
+    cap = ('Foto' if lang == 'es' else 'Photo') + f': {who} / <a href="{url}" target="_blank" rel="noopener">Pexels</a>'
+    return f'<figure class="gsetph"><img src="images/{f}" alt="" loading="lazy" width="1200" height="800" style="object-position:{pos}"><figcaption>{cap}</figcaption></figure>'
+
 def block(lang):
     pre = '' if lang == 'en' else 'es-'
     S, D, P, C = SIT[lang], DIL[lang], PRA[lang], CONV[lang]
@@ -418,7 +433,7 @@ def block(lang):
     groups_html = ''
     for key, name, desc in GN.SETTINGS[lang]:
         gs = [allg[g] for g, s in GN.SETTING_OF.items() if s == key]
-        groups_html += (f'<div class="gset" id="s-{key}"><div class="gseth"><h3>{name}</h3><p>{desc}</p></div><div class="guides-c">' + ''.join(card(g) for g in gs) + '</div></div>')
+        groups_html += (f'<div class="gset" id="s-{key}">{setph(key, lang)}<div class="gseth"><h3>{name}</h3><p>{desc}</p></div><div class="guides-c">' + ''.join(card(g) for g in gs) + '</div></div>')
     out.append(f'<section class="sec" id="together" aria-labelledby="tg-h">\n  <div class="wrap">\n'
                f'    <div class="sec-head"><div><span class="kicker">{C["k"]}</span><h2 id="tg-h">{C["h"]}</h2></div><p>{C["p"]}</p></div>\n'
                f'    <nav class="gchoose" aria-label="{U["settings"]}"><span>{U["settings"]}</span>' + ''.join(f'<a href="{pre}conversations.html#s-{k}">{n}</a>' for k, n, _ in GN.SETTINGS[lang]) + '</nav>\n'
