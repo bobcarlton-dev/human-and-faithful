@@ -31,13 +31,13 @@ T = {
 }
 COM = {
  'en': dict(h='The future belongs to all of us', p='Help your community become a place where people meet face to face.', photo='Photo', items=[
-   ('Families', 'Create rituals where children experience the full attention of adults and contribute meaningfully to family life.', 'images/community-families.jpg', 'Kampus Production', 'https://www.pexels.com/photo/8507673/'),
-   ('Schools', 'Protect opportunities for curiosity, disagreement, collaboration and the satisfaction of figuring something out.', 'images/community-schools.jpg', 'Yan Krukau', 'https://www.pexels.com/photo/8617984/'),
-   ('Neighborhoods', 'Create more opportunities for people to know one another, share skills and become people their neighbors can count on.', 'images/community-neighborhoods.jpg', '', 'https://www.pexels.com/photo/5029923/')]),
+   ('Families', 'Create rituals where children experience the full attention of adults and contribute meaningfully to family life.', 'images/community-families.jpg?v=20270101', 'Anna Pou', 'https://www.pexels.com/photo/9345661/'),
+   ('Schools', 'Protect opportunities for curiosity, disagreement, collaboration and the satisfaction of figuring something out.', 'images/community-schools.jpg?v=20270101', 'Şeyhmus Kino', 'https://www.pexels.com/photo/28593051/'),
+   ('Neighborhoods', 'Create more opportunities for people to know one another, share skills and become people their neighbors can count on.', 'images/community-neighborhoods.jpg?v=20270101', 'Justyn Abacajan', 'https://www.pexels.com/photo/33352121/')]),
  'es': dict(h='El futuro nos pertenece a todos', p='Ayuda a que tu comunidad sea un lugar donde las personas se encuentran cara a cara.', photo='Foto', items=[
-   ('Familias', 'Crea rituales en los que los niños reciban toda la atención de los adultos y aporten algo real a la vida familiar.', 'images/community-families.jpg', 'Kampus Production', 'https://www.pexels.com/photo/8507673/'),
-   ('Escuelas', 'Protege los espacios para la curiosidad, el desacuerdo, la colaboración y la satisfacción de descubrir algo por uno mismo.', 'images/community-schools.jpg', 'Yan Krukau', 'https://www.pexels.com/photo/8617984/'),
-   ('Barrios', 'Crea más oportunidades para que las personas se conozcan, compartan habilidades y se vuelvan alguien con quien sus vecinos pueden contar.', 'images/community-neighborhoods.jpg', '', 'https://www.pexels.com/photo/5029923/')]),
+   ('Familias', 'Crea rituales en los que los niños reciban toda la atención de los adultos y aporten algo real a la vida familiar.', 'images/community-families.jpg?v=20270101', 'Anna Pou', 'https://www.pexels.com/photo/9345661/'),
+   ('Escuelas', 'Protege los espacios para la curiosidad, el desacuerdo, la colaboración y la satisfacción de descubrir algo por uno mismo.', 'images/community-schools.jpg?v=20270101', 'Şeyhmus Kino', 'https://www.pexels.com/photo/28593051/'),
+   ('Barrios', 'Crea más oportunidades para que las personas se conozcan, compartan habilidades y se vuelvan alguien con quien sus vecinos pueden contar.', 'images/community-neighborhoods.jpg?v=20270101', 'Justyn Abacajan', 'https://www.pexels.com/photo/33352121/')]),
 }
 def comrow(lang):
     c = COM[lang]; X = ' target="_blank" rel="noopener"'
