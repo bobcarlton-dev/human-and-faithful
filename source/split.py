@@ -16,7 +16,7 @@ MOVED = [  # page, section id
 L = {
  'en': dict(src=D+'index.src.html', pre='', home='index.html', other_pre='es-', other_home='es.html', other_lang_href='es.html',
    names={'checklist':'Checklist','questions':'Common questions','traditions':'Faith traditions','glossary':'Glossary','library':'Resources','take-a-step':'Start here','everyday-life':'Everyday life','what-would-you-do':'What would you do?','practices':'Practices','conversations':'Conversation guides','when-you-didnt-choose':'When you didn’t choose it'},
-   desc={'checklist':'Nineteen everyday habits for staying human and faithful with AI. Tick them off as you go.',
+   desc={'checklist':'Twenty everyday habits for staying human and faithful with AI. Tick them off as you go.',
          'take-a-step':'Three small steps to begin, plus safe ways to try AI for yourself.',
          'questions':'Straight answers to the questions people ask most about AI and faith.',
          'traditions':'Guidance on AI from Christian, Jewish, Muslim, Buddhist and interfaith groups, side by side.',
@@ -31,10 +31,10 @@ L = {
    home_card=('Home','Human and Faithful','Back to the start, with the paths, guides and checklist.'),
    more=('Go deeper','More to explore','Each has its own page to save or send to a friend.'),
    keep=('Keep exploring','Where to next'), open='Open',
-   prev=('Checklist','Our habits shape who we become. Nineteen everyday habits put this site’s convictions into practice. Open the full checklist to tick them off and keep track as you go.','Open the full checklist','habits')),
+   prev=('Checklist','Our habits shape who we become. Twenty everyday habits put this site’s convictions into practice. Open the full checklist to tick them off and keep track as you go.','Open the full checklist','habits')),
  'es': dict(src='/home/claude/es.full.html', pre='es-', home='es.html', other_pre='', other_home='index.html', other_lang_href='index.html',
    names={'checklist':'Lista','questions':'Preguntas frecuentes','traditions':'Tradiciones de fe','glossary':'Glosario','library':'Recursos','take-a-step':'Empieza aquí','everyday-life':'Vida diaria','what-would-you-do':'¿Qué harías tú?','practices':'Prácticas','conversations':'Guías para conversar','when-you-didnt-choose':'Cuando no lo elegiste'},
-   desc={'checklist':'Diecinueve hábitos cotidianos para seguir siendo humanos y fieles con la IA. Márcalos a medida que avanzas.',
+   desc={'checklist':'Veinte hábitos cotidianos para seguir siendo humanos y fieles con la IA. Márcalos a medida que avanzas.',
          'take-a-step':'Tres pasos pequeños para empezar, y formas seguras de probar la IA por tu cuenta.',
          'questions':'Respuestas directas a lo que más pregunta la gente sobre la IA y la fe.',
          'traditions':'Orientaciones sobre la IA de grupos cristianos, judíos, musulmanes, budistas e interreligiosos, lado a lado.',
@@ -49,7 +49,7 @@ L = {
    home_card=('Inicio','Humanos y fieles','Vuelve al principio, con los caminos, las guías y la lista.'),
    more=('Para profundizar','Más para explorar','Cada una tiene su propia página para guardarla o mandársela a alguien.'),
    keep=('Sigue explorando','¿A dónde vas ahora?'), open='Abrir',
-   prev=('Lista','Nuestros hábitos forman a la persona en que nos convertimos. Diecinueve hábitos cotidianos llevan a la práctica las convicciones de este sitio. Abre la lista completa para marcarlos y llevar la cuenta.','Abrir la lista completa','hábitos')),
+   prev=('Lista','Nuestros hábitos forman a la persona en que nos convertimos. Veinte hábitos cotidianos llevan a la práctica las convicciones de este sitio. Abre la lista completa para marcarlos y llevar la cuenta.','Abrir la lista completa','hábitos')),
 }
 ID2PAGE = {sid: pg for pg, sid in MOVED}
 EXTRA = {'try': 'take-a-step', 'pray': 'library'}  # sections folded into another moved page
