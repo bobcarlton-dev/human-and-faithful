@@ -6,9 +6,9 @@ T = {
   intro='However fast the news about AI changes, these help us stay steady. AI grows through choices people make about money, land and laws, so we can still shape it.',
   items=[
    ('People are to be known and loved','A chatbot can keep someone company. Knowing and loving them is still our work.'),
-   ('Wisdom is embodied','Wisdom grows in us through practice, struggle and time with people. AI can describe it. Living it stays with us.'),
+   ('Wisdom is embodied','Wisdom grows in us through practice, struggle and time with people. AI can describe it, and living it is still up to us.'),
    ('Your worth isn’t measured by what you produce','You matter when you’re working and when you’re resting, when you’re learning and when you need help. No tool can measure the value of your life.'),
-   ('Prayer is ours to offer','AI can help us get ready to pray. The praying itself stays with us and God.'),
+   ('Prayer is ours to offer','AI can help us get ready to pray. The praying itself is between us and God.'),
    ('AI can be a real gift','It can read a page aloud for someone who can’t see well and help scientists search for new medicines. Use gifts like these with care.'),
    ('People answer for what AI does','AI can sound caring and act on its own. The people who build and use it still answer for what it does.'),
    ('Confidences stay with people','When someone trusts us with their grief or a family worry, their story stays with us.'),
@@ -25,7 +25,7 @@ T = {
   intro='Por más rápido que cambien las noticias sobre la IA, estas nos ayudan a mantenernos firmes. La IA crece por decisiones que toman personas sobre dinero, tierra y leyes, así que todavía podemos darle forma.',
   items=[
    ('Las personas han de ser conocidas y amadas','Un chatbot puede acompañar a alguien. Conocerlo y amarlo sigue siendo tarea nuestra.'),
-   ('La sabiduría se vive','La sabiduría crece en nosotros con la práctica, el esfuerzo y el tiempo con otras personas. La IA puede describirla. Vivirla sigue siendo tarea nuestra.'),
+   ('La sabiduría se vive','La sabiduría crece en nosotros con la práctica, el esfuerzo y el tiempo con otras personas. La IA puede describirla, y vivirla sigue dependiendo de nosotros.'),
    ('Tu valor no se mide por lo que produces','Importas cuando trabajas y cuando descansas, cuando aprendes y cuando necesitas ayuda. Ninguna herramienta puede medir el valor de tu vida.'),
    ('La oración nos corresponde a nosotros','La IA puede ayudarnos a prepararnos para orar. La oración misma queda entre nosotros y Dios.'),
    ('La IA puede ser un verdadero regalo','Puede leer en voz alta para alguien que no ve bien y ayudar a los científicos a buscar nuevos medicamentos. Usemos estos regalos con cuidado.'),

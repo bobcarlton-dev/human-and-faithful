@@ -58,8 +58,8 @@ ITEMS = {
  'orthodox': [
   ["The Church Faced with the Ecological Crisis Today: Science, Ethics, Common Action", "Ecumenical Patriarch Bartholomew", "September 2025", "address",
    "https://ec-patr.org/en/13/09/16/44/public-lecture-of-his-all-holiness-ecumenical-patriarch-bartholomew-the-church-faced-with-the-ecological-crisis-today-science-ethics-common-action-university-of-latvia-riga-september-12-2025-2/", 0,
-   "A lecture in Riga that calls for rules on AI grounded in ethics, not only economics, because of its energy and mineral costs.",
-   "Una conferencia en Riga que pide reglas para la IA basadas en la ética y no solo en la economía, por su costo en energía y minerales."],
+   "A lecture in Riga that calls for ethical rules on AI because of its energy and mineral costs.",
+   "Una conferencia en Riga que pide reglas éticas para la IA por su costo en energía y minerales."],
  ],
  'ecumenical': [
   ["Humanity in the Digital Age: Ethical Guidelines for the Responsible Use of Artificial Intelligence", "Christian churches and church bodies of Switzerland", "October 2026", "joint",

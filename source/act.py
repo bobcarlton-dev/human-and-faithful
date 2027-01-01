@@ -31,7 +31,7 @@ T = {
 }
 COM = {
  'en': dict(h='The future belongs to all of us', p='Help your community become a place where people meet face to face.', photo='Photo', items=[
-   ('Families', 'Create rituals where children experience the full attention of adults and contribute meaningfully to family life.', 'images/community-families.jpg?v=20270101', 'Anna Pou', 'https://www.pexels.com/photo/9345661/'),
+   ('Families', 'Create rituals where children experience the full attention of adults and help in ways the family needs.', 'images/community-families.jpg?v=20270101', 'Anna Pou', 'https://www.pexels.com/photo/9345661/'),
    ('Schools', 'Protect opportunities for curiosity, disagreement, collaboration and the satisfaction of figuring something out.', 'images/community-schools.jpg?v=20270101', 'Şeyhmus Kino', 'https://www.pexels.com/photo/28593051/'),
    ('Neighborhoods', 'Create more opportunities for people to know one another, share skills and become people their neighbors can count on.', 'images/community-neighborhoods.jpg?v=20270101', 'Justyn Abacajan', 'https://www.pexels.com/photo/33352121/')]),
  'es': dict(h='El futuro nos pertenece a todos', p='Ayuda a que tu comunidad sea un lugar donde las personas se encuentran cara a cara.', photo='Foto', items=[
