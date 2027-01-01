@@ -362,11 +362,11 @@ def ul(xs): return '<ul>' + ''.join(f'<li>{x}</li>' for x in xs) + '</ul>'
 
 # Pexels photos for the conversation guide groups (Jan 2027)
 SETPH = {
- 'home': ('conv-home.jpg', 'khezez', 'https://www.pexels.com/photo/family-dinner-discussion-around-a-table-36799061/', '50% 30%'),
+ 'home': ('conv-home.jpg', 'Annushka Ahuja', 'https://www.pexels.com/photo/family-laughing-during-breakfast-8054788/', '50% 26%'),
  'friends': ('conv-friends.jpg', 'Ron Lach', 'https://www.pexels.com/photo/people-sitting-on-the-living-room-talking-8275699/', '50% 55%'),
  'young': ('conv-young.jpg', 'mickael ange konan', 'https://www.pexels.com/photo/teen-students-socializing-on-school-lawn-34526426/', '50% 55%'),
  'transitions': ('conv-transitions.jpg', 'Gaspar Zaldo', 'https://www.pexels.com/photo/elderly-men-talking-to-each-other-8420415/', '50% 30%'),
- 'work': ('conv-work.jpg', 'Ninthgrid', 'https://www.pexels.com/photo/diverse-team-in-business-meeting-at-lagos-office-30677714/', '50% 40%'),
+ 'work': ('conv-work.jpg', 'Tima Miroshnichenko', 'https://www.pexels.com/photo/people-laughing-while-in-a-meeting-6914348/', '50% 45%'),
  'community': ('conv-community.jpg', 'Gustavo Fring', 'https://www.pexels.com/photo/close-up-photo-of-group-of-volunteers-7156161/', '50% 35%'),
 }
 def setph(key, lang):
