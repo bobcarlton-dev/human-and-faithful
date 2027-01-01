@@ -1040,6 +1040,13 @@ footer .fine,footer .fine span{max-width:none}
 .bring .btn{flex:none;background:var(--coral);border-color:var(--coral);color:#fff;min-height:46px}
 .bring .btn:hover{background:#16243b;border-color:#16243b}
 @media (max-width:760px){.bring-in{flex-direction:column;align-items:flex-start}}
+
+.bring-ph{flex:none;width:180px;margin:0}
+.bring-ph img{display:block;width:180px;height:108px;object-fit:cover;border-radius:12px}
+.bring-ph figcaption{font-size:11px;line-height:1.3;color:#6b5a52;margin-top:4px}
+.bring-ph figcaption a{color:inherit}
+.bring p{flex:1}
+@media (max-width:760px){.bring-ph,.bring-ph img{width:100%}.bring-ph img{height:150px}}
 /* Sacred Algorithm */
 .sa-strip{display:block;background:#f2a48c;color:#16243b;text-decoration:none;font-size:14px}
 .sa-sw{display:flex;align-items:center;gap:12px;min-height:40px;padding-block:8px}
