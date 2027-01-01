@@ -530,3 +530,66 @@ G['g-differ'] = {'practice': 'welcome',
 ORDER.append('g-differ')
 _so = list(SETTING_OF.items()); _k = [k for k, _ in _so].index('g-sayno') + 1
 SETTING_OF = dict(_so[:_k] + [('g-differ', 'friends')] + _so[_k:])
+
+# Jan 2027: Making Room for Mystery moves to At work, rewritten for colleagues of any faith or none;
+# new work guide on handing decisions over to AI.
+G['g-mystery']['en'].update(
+  intro='For colleagues of any faith or none. A talk about quiet, doubt and the questions at work that a machine can’t settle for us.',
+  when='45 minutes · A team or small group · Begin with two minutes of quiet',
+  story=['The answer that didn’t help', 'A manager asks an AI tool whether to let go of an employee who is struggling. It gives her a tidy list of pros and cons. She can’t sleep that night, and the next morning she calls a mentor.'],
+  qs=['What question at work has no quick answer?',
+      'When has stepping away, a quiet walk or time to think helped you more than more information?',
+      'How does your team handle not knowing?',
+      'What decisions here should never be settled by looking something up?',
+      'Who do you go to with the hardest questions at work?'],
+  tryit='Start your next team meeting with two minutes of quiet, with phones face down. Afterward, ask what came up.',
+  deeper='Many faith traditions honor mystery and the limits of what we can know, and so do many people with no faith at all. What have you learned about not knowing?',
+  res=[('Practices for being human', 'practices.html'), ('What Are We Saving Time For?', 'conversations.html#g-savingtime'), ('Work and calling', 'everyday-life.html#l-work')])
+G['g-mystery']['es'].update(
+  intro='Para colegas de cualquier fe o de ninguna. Una conversación sobre el silencio, la duda y las preguntas del trabajo que una máquina no puede resolver por nosotros.',
+  when='45 minutos · Un equipo o grupo pequeño · Empiecen con dos minutos de silencio',
+  story=['La respuesta que no ayudó', 'Una gerente le pregunta a una herramienta de IA si debe despedir a un empleado que pasa por un mal momento. Le da una lista ordenada de pros y contras. Esa noche no puede dormir, y a la mañana siguiente llama a una mentora.'],
+  qs=['¿Qué pregunta en tu trabajo no tiene una respuesta rápida?',
+      '¿Cuándo te ha ayudado más alejarte, caminar en silencio o tomarte tiempo para pensar que tener más información?',
+      '¿Cómo maneja tu equipo el no saber?',
+      '¿Qué decisiones aquí nunca deberían resolverse buscando algo en internet?',
+      '¿A quién acudes con las preguntas más difíciles del trabajo?'],
+  tryit='Empieza la próxima reunión de equipo con dos minutos de silencio, con los teléfonos boca abajo. Después, pregunten qué surgió.',
+  deeper='Muchas tradiciones de fe honran el misterio y los límites de lo que podemos saber, y también muchas personas sin fe. ¿Qué has aprendido tú sobre no saber?',
+  res=[('Prácticas para ser humanos', 'practices.html'), ('¿Para qué estamos ahorrando tiempo?', 'conversations.html#g-savingtime'), ('Trabajo y vocación', 'everyday-life.html#l-work')])
+
+G['g-handover'] = {'practice': 'review',
+  'en': dict(title='What Are We Handing Over?',
+    intro='For teams, managers and leaders. A talk about the decisions that move to AI a little at a time, and the ones that should stay with people.',
+    when='40 minutes · A team · Send it out ahead of time',
+    story=['One task at a time', 'Some people in the AI world now talk about handoverism, the idea that people should give more and more control to AI systems. Most of us won’t face that question all at once. On one team, AI first drafts the weekly report, then picks which customers get a call back, then sets the schedule. Nobody ever decided to hand those choices over.'],
+    qs=['What decisions on your team moved to AI this past year, even partly?',
+        'Which of those felt like a relief, and which felt like a loss?',
+        'If one of them went wrong, who would answer for it?',
+        'What part of your work do you never want to hand over, and why?',
+        'How would you notice if the team had handed over more than it meant to?'],
+    tryit='List three decisions your team makes again and again. Mark each one “AI decides,” “AI suggests and a person decides” or “people only.” Look at the list again in three months.',
+    deeper='Several traditions describe people as stewards, responsible for what is placed in their care. What does that suggest about the work you hand off?',
+    safe=None,
+    res=[('What Are We Saving Time For?', 'conversations.html#g-savingtime'), ('Leading Humans in an Age of AI', 'conversations.html#g-leading'), ('A checklist for staying human', 'checklist.html')]),
+  'es': dict(title='¿Qué estamos entregando?',
+    intro='Para equipos, gerentes y líderes. Una conversación sobre las decisiones que pasan poco a poco a la IA y las que deben quedarse en manos de personas.',
+    when='40 minutos · Un equipo · Envíala con anticipación',
+    story=['Una tarea a la vez', 'Algunas personas del mundo de la IA hablan ahora de handoverism, la idea de que la gente debería cederles cada vez más control a los sistemas de IA. La mayoría no enfrentaremos esa pregunta de golpe. En un equipo, la IA primero redacta el informe semanal, luego elige a qué clientes devolverles la llamada y después arma el horario. Nadie decidió nunca entregar esas decisiones.'],
+    qs=['¿Qué decisiones de tu equipo pasaron a la IA este último año, aunque sea en parte?',
+        '¿Cuáles de ellas se sintieron como un alivio y cuáles como una pérdida?',
+        'Si una de ellas saliera mal, ¿quién tendría que responder?',
+        '¿Qué parte de tu trabajo nunca quieres entregar, y por qué?',
+        '¿Cómo se darían cuenta si el equipo hubiera entregado más de lo que quería?'],
+    tryit='Anoten tres decisiones que su equipo toma una y otra vez. Marquen cada una con «la IA decide», «la IA sugiere y una persona decide» o «solo personas». Vuelvan a mirar la lista en tres meses.',
+    deeper='Varias tradiciones describen a las personas como administradoras, responsables de lo que se les confía. ¿Qué sugiere eso sobre el trabajo que delegan?',
+    safe=None,
+    res=[('¿Para qué estamos ahorrando tiempo?', 'conversations.html#g-savingtime'), ('Liderar personas en la era de la IA', 'conversations.html#g-leading'), ('La lista para seguir siendo humanos', 'checklist.html')])}
+ORDER.append('g-handover')
+_so = [(k, v) for k, v in SETTING_OF.items() if k != 'g-mystery']
+_k = [k for k, _ in _so].index('g-savingtime') + 1
+SETTING_OF = dict(_so[:_k] + [('g-handover', 'work'), ('g-mystery', 'work')] + _so[_k:])
+# Jan 2027: the church leaders guide and Faithfulness in the Small Things go last in In community
+_so = [(k, v) for k, v in SETTING_OF.items() if k not in ('g-leaders', 'g-smallthings')]
+_k = max(i for i, (k, v) in enumerate(_so) if v == 'community') + 1
+SETTING_OF = dict(_so[:_k] + [('g-leaders', 'community'), ('g-smallthings', 'community')] + _so[_k:])
