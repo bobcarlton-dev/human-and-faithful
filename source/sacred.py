@@ -11,14 +11,14 @@ X = ' target="_blank" rel="noopener"'
 def e(s): return html.escape(s, quote=True)
 
 UI = {
- 'en': dict(name='Sacred Algorithm', no='No.', read='Read →', feed='sacred-algorithm.html', pre='', home='index.html',
+ 'en': dict(name='Sacred Algorithm', no='Release', read='Read →', feed='sacred-algorithm.html', pre='', home='index.html',
    feed_k='Sacred Algorithm', feed_h='The AI news, with the traditions in the room',
    feed_p='Each story comes with voices from faith traditions and thoughtful writers who speak to it. They don’t all agree, and that’s the point.',
    all='All', voices='{n} voices from {p} perspectives', more='▸ {n} more voices',more1='▸ 1 more voice', fewer='▾ Show fewer', src='Sources', issue='Read the full issue →',
    ticker='The ticker', who='Who’s in the conversation', whonote='Counts of voices across these stories. I aim to keep every tradition, and people of no faith, in the room.',
    foot='Sacred Algorithm is a regular feature of Human and Faithful. The voices come from statements, articles and interviews linked beside each voice. Most were not written about the story itself, and including a voice doesn’t mean the site agrees with all of it. Starting with the next issue, each one will include at least one voice from people often left out of conversations about AI, like people with disabilities, Indigenous communities or people who refuse AI. Send a story idea to <a href="mailto:bob@humanandfaithful.ai">bob@humanandfaithful.ai</a>.',
    photo='Photo', source='Source', past='All issues', srcnote=''),
- 'es': dict(name='Algoritmo sagrado', no='N.º', read='Leer →', feed='es-sacred-algorithm.html', pre='es-', home='es.html',
+ 'es': dict(name='Algoritmo sagrado', no='Versión', read='Leer →', feed='es-sacred-algorithm.html', pre='es-', home='es.html',
    feed_k='Algoritmo sagrado', feed_h='Las noticias de la IA, con las tradiciones presentes',
    feed_p='Cada noticia viene con voces de tradiciones de fe y de escritores que piensan con cuidado sobre el tema. No todos están de acuerdo, y de eso se trata.',
    all='Todas', voices='{n} voces desde {p} perspectivas', more='▸ {n} voces más',more1='▸ 1 voz más', fewer='▾ Ver menos', src='Fuentes', issue='Leer el número completo →',
