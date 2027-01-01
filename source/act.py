@@ -51,11 +51,11 @@ def block(lang):
     orgs = ''.join(f'<a href="{u}" target="_blank" rel="noopener"><b>{n}</b><span>{o[i]}</span></a>' for o in ORGS for n, u in [(o[0], o[1])])
     return (f'<section class="sec" id="act" aria-labelledby="act-h">\n  <div class="wrap">\n'
             f'    <div class="sec-head"><div><span class="kicker">{t["kicker"]}</span><h2 id="act-h">{t["h2"]}</h2></div><div><p>{t["lede"]}</p></div></div>\n'
-            f'    <div class="act-harris act-harris-q">{hq.block(lang)}</div>\n'
+            f'    <div class="act-harris act-harris-q act-light">{hq.block(lang)}</div>\n'
             f'    {comrow(lang)}\n'
-            f'    <div class="actgrid">{col(t["c1"],t["c1n"],t["l1"])}{col(t["c2"],t["c2n"],t["l2"])}{col(t["c3"],t["c3n"],t["l3"])}</div>\n'
-            f'    <div class="roadmap"><div><h3>{t["rm_h"]}</h3><p>{t["rm_p"]}</p></div><a class="btn" href="{ROAD}" target="_blank" rel="noopener">{t["rm_b"]}</a></div>\n'
-            f'    <h3 class="orgs-h">{t["orgs"]}</h3><div class="orgs">{orgs}</div>\n'
+            f'    <div class="actpanel"><div class="actgrid">{col(t["c1"],t["c1n"],t["l1"])}{col(t["c2"],t["c2n"],t["l2"])}{col(t["c3"],t["c3n"],t["l3"])}</div></div>\n'
+            f'    <div class="actmore"><div class="actrm"><h3>{t["rm_h"]}</h3><p>{t["rm_p"]}</p><a class="btn" href="{ROAD}" target="_blank" rel="noopener">{t["rm_b"]}</a></div>'
+            f'<div class="actorgs"><h3 class="orgs-h">{t["orgs"]}</h3><div class="orgs">{orgs}</div></div></div>\n'
             '  </div>\n</section>\n\n')
 CSS = """
 .comrow{margin:28px 0 30px}

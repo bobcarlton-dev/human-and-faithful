@@ -1056,6 +1056,25 @@ footer .fine,footer .fine span{max-width:none}
 @media (max-width:760px){.gsetph img{height:180px}}
 .awhere{grid-area:where;margin-top:clamp(28px,4vw,48px)}.awhere .amade{font:700 13px/1.3 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);margin:0 0 8px}.awhere p{max-width:none}
 @media(max-width:860px){.awhere{margin-top:0}}
+/* What we can do together, v2 layout */
+#act .act-light{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--coral-fill);border-radius:var(--r);padding:24px 28px;margin:0 0 clamp(36px,4vw,52px)}
+#act .act-light .hero-quote blockquote{color:var(--ink)}
+#act .act-light .hero-quote .hq-k{color:var(--coral)}
+#act .act-light .hero-quote .hq-c{color:var(--soft)}
+#act .act-light .hero-quote .hq-c a{color:inherit}
+#act .comrow{margin:0 0 clamp(36px,4vw,52px)}
+#act .actpanel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:8px 0}
+#act .actpanel .actgrid{gap:0}
+#act .actpanel .actcol{background:none;border:0;border-radius:0;padding:18px 28px 10px}
+#act .actpanel .actcol+.actcol{border-left:1px solid var(--line)}
+#act .actpanel .actcol li:first-child{border-top:0}
+#act .actmore{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);margin-top:clamp(36px,4vw,52px);padding-top:clamp(28px,3vw,40px);border-top:1px solid var(--line)}
+#act .actrm h3,#act .actorgs .orgs-h{font:400 clamp(24px,2.4vw,30px)/1.15 var(--serif);margin:0 0 10px}
+#act .actrm p{margin:0 0 16px;color:var(--soft)}
+#act .actorgs .orgs{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+#act .actorgs .orgs a{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:12px 0}
+#act .actorgs .orgs a:hover b{text-decoration:underline}
+@media(max-width:860px){#act .actpanel .actcol+.actcol{border-left:0;border-top:1px solid var(--line)}#act .actmore{grid-template-columns:minmax(0,1fr)}#act .actorgs .orgs{grid-template-columns:minmax(0,1fr)}}
 /* Sacred Algorithm */
 .sa-strip{display:block;background:#f2a48c;color:#16243b;text-decoration:none;font-size:14px}
 .sa-sw{display:flex;align-items:center;gap:12px;min-height:40px;padding-block:8px}
