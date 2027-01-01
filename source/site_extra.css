@@ -182,3 +182,12 @@ footer .fine,footer .fine span{max-width:none}
 .rtrad .btn{white-space:nowrap;background:#f2a48c;color:#16243b;border-color:#f2a48c}
 .rtrad .btn:hover{background:#fff;border-color:#fff}
 @media (max-width:760px){.rtrad{grid-template-columns:1fr}.rtrad .btn{justify-self:start}}
+
+/* Bring someone with you band, just below the hero */
+.bring{background:#fbe3d9;border-bottom:1px solid #f2c6b5}
+.bring-in{display:flex;align-items:center;justify-content:space-between;gap:16px 32px;padding-top:22px;padding-bottom:22px}
+.bring p{margin:0;max-width:74ch;color:#2a1a14;font-size:17px;line-height:1.5}
+.bring b{color:#16243b}
+.bring .btn{flex:none;background:var(--coral);border-color:var(--coral);color:#fff;min-height:46px}
+.bring .btn:hover{background:#16243b;border-color:#16243b}
+@media (max-width:760px){.bring-in{flex-direction:column;align-items:flex-start}}

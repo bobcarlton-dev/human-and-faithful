@@ -151,7 +151,7 @@ for lang, c in L.items():
     v = by.pop('voices-h'); vin = re.search(r'<div class="voices">.*?\n    </div>', v, flags=re.S).group(0)
     sh = by['shape']; hd = sh.index('</div>', sh.index('<div class="sec-head">')); hd = sh.index('</div>', hd + 6) + 6
     by['shape'] = sh[:hd] + '\n    ' + vin.replace('class="voices"', 'class="voices shvoices"') + sh[hd:]
-    order = ['h1', 'worries', 'helps', 'start', 'weekly', 'hold-h', 'guides', 'ckpreview', 'shape', 'act', 'x-h', 'about', 'involved']
+    order = ['h1', 'bring', 'worries', 'helps', 'start', 'weekly', 'hold-h', 'guides', 'ckpreview', 'shape', 'act', 'x-h', 'about', 'involved']
     assert set(order) == set(by), (set(by) ^ set(order))
     out2 = []
     for i, k2 in enumerate(order):
