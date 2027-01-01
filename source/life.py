@@ -367,7 +367,7 @@ SETPH = {
  'young': ('conv-young.jpg', 'mickael ange konan', 'https://www.pexels.com/photo/teen-students-socializing-on-school-lawn-34526426/', '50% 55%'),
  'transitions': ('conv-transitions.jpg', 'Gaspar Zaldo', 'https://www.pexels.com/photo/elderly-men-talking-to-each-other-8420415/', '50% 30%'),
  'work': ('conv-work.jpg', 'Tima Miroshnichenko', 'https://www.pexels.com/photo/people-laughing-while-in-a-meeting-6914348/', '50% 45%'),
- 'community': ('conv-community.jpg', 'Gustavo Fring', 'https://www.pexels.com/photo/close-up-photo-of-group-of-volunteers-7156161/', '50% 35%'),
+ 'community': ('conv-community.jpg', 'Kampus Production', 'https://www.pexels.com/photo/6838537/', '50% 18%'),
 }
 def setph(key, lang):
     f, who, url, pos = SETPH[key]
