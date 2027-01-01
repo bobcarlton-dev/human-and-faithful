@@ -1075,6 +1075,15 @@ footer .fine,footer .fine span{max-width:none}
 #act .actorgs .orgs a{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:12px 0}
 #act .actorgs .orgs a:hover b{text-decoration:underline}
 @media(max-width:860px){#act .actpanel .actcol+.actcol{border-left:0;border-top:1px solid var(--line)}#act .actmore{grid-template-columns:minmax(0,1fr)}#act .actorgs .orgs{grid-template-columns:minmax(0,1fr)}}
+/* About: photo card matches the height of the text beside it (desktop) */
+@media(min-width:861px){
+#about .about{grid-template-rows:1fr auto auto;align-items:stretch}
+#about .aphoto{aspect-ratio:auto;min-height:210px;height:100%}
+#about .aphoto img{object-position:50% 22%}
+#about .amain{align-self:start}
+#about .ameta{padding:18px 22px 20px}
+#about .ameta dl{gap:12px;margin-bottom:14px}
+}
 /* Sacred Algorithm */
 .sa-strip{display:block;background:#f2a48c;color:#16243b;text-decoration:none;font-size:14px}
 .sa-sw{display:flex;align-items:center;gap:12px;min-height:40px;padding-block:8px}
