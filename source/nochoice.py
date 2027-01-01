@@ -10,7 +10,7 @@ LAW = 'https://www.lawhelp.org/'
 
 T = {
 'en': dict(k='Your say', h='When you didn’t choose the AI',
-  p=f'More and more, AI shapes decisions about you, such as a job application, a loan or a bill. You may not get a say in whether it’s used. You can still ask questions, reach a person and act with others. About six in ten Americans say they want <a href="{PEW}">more control</a> over how AI is used in their lives.',
+  p=f'More and more, AI shapes decisions about you, such as a job application, a loan or a bill, and it picks much of what shows up in your feeds and search results. You may not get a say in whether it’s used. You can still ask questions, reach a person and act with others. About six in ten Americans say they want <a href="{PEW}">more control</a> over how AI is used in their lives.',
   items=[
    ('Ask if AI was part of it', 'If a decision surprised you, ask three things. Was AI or an automated system used? What information about me did it use? How can I check it or fix a mistake?'),
    ('Ask for a person', 'Ask to talk with a person, and ask in writing if you can. Write down names, dates and what you were told. Many companies have a way to appeal, but you often have to ask for it.'),
@@ -26,7 +26,7 @@ T = {
        (IC3,'FBI Internet Crime Complaint Center','Online fraud and cybercrime')],
   note=f'This page isn’t legal advice. If a decision affects your job, housing, money or health, a legal aid office can explain your rights where you live. <a href="{LAW}">LawHelp.org</a> lists free legal aid in every state.'),
 'es': dict(k='Tu voz', h='Cuando no elegiste la IA',
-  p=f'Cada vez más, la IA influye en decisiones sobre ti, como una solicitud de empleo, un préstamo o una factura. Puede que no te pregunten si quieres que se use. Pero puedes hacer preguntas, hablar con una persona y actuar junto con otros. Cerca de seis de cada diez estadounidenses dicen que quieren <a href="{PEW}">más control</a> sobre cómo se usa la IA en su vida (en inglés).',
+  p=f'Cada vez más, la IA influye en decisiones sobre ti, como una solicitud de empleo, un préstamo o una factura, y elige mucho de lo que aparece en tus redes y en tus búsquedas. Puede que no te pregunten si quieres que se use. Pero puedes hacer preguntas, hablar con una persona y actuar junto con otros. Cerca de seis de cada diez estadounidenses dicen que quieren <a href="{PEW}">más control</a> sobre cómo se usa la IA en su vida (en inglés).',
   items=[
    ('Pregunta si hubo IA', 'Si una decisión te sorprendió, pregunta tres cosas. ¿Se usó IA o un sistema automático? ¿Qué información mía usó? ¿Cómo puedo revisarla o corregir un error?'),
    ('Pide hablar con una persona', 'Pide hablar con una persona, y hazlo por escrito si puedes. Anota nombres, fechas y lo que te dijeron. Muchas empresas tienen una forma de apelar, pero a menudo hay que pedirla.'),
