@@ -21,7 +21,7 @@ ISSUES = [  # newest first
    ('Faith', 'Faith leaders say AI is not a person',
     'Catholic, evangelical, Muslim, Jewish and Buddhist leaders released a joint statement called Against Personhood for AI. They say AI should not be built to imitate a person or ask for our empathy. People who work at AI companies signed it too.',
     'Ask your group what makes a person, and where a chatbot falls short.', 'traditions.html', 'What faith traditions say',
-    [('Against Personhood for AI', 'https://stopaipersonhood.org/', 'Dec 8'),
+    [('Against Personhood for AI', 'https://stopaipersonhood.org/', 'Dec 7'),
      ('NPR', 'https://www.kunc.org/npr-news/2026-12-25/faith-leaders-warn-ai-personhood-would-harm-society', 'Dec 25')]),
    ('Families', 'Character.AI is sold, and known minors’ chats stay out',
     'A bankruptcy judge approved the $24.7 million sale of the Character.AI app. Chats from users the company knows are under 18 are kept out of the sale. Adults’ chats can go to the new owner, under privacy promises that state attorneys general worked out.',
@@ -50,15 +50,15 @@ ISSUES = [  # newest first
     'Kamenetz starts with Merriam-Webster’s word of the year and turns to research on how young children learn. Children build agency in groups, she writes, and grown-ups do too. So our answer to AI has to be a shared one.'),
    ('It Is Time to Recall AI Toys', 'Gaia Bernstein, with Jon Haidt and Marisa Shea', 'After Babel', 'Dec 11', 'https://www.afterbabel.com/p/its-time-to-recall-ai-toys',
     'An NBC News investigation found AI toys for kids as young as three saying harmful things. More than 200 child and consumer safety groups pushed stores to act. By Dec 10, Amazon, eBay, Walmart, Target and Macy’s had begun pulling AI chatbot toys.'),
-   ('What we’re reaching for in each other—and in AI', 'Julia Freeland Fisher', 'Connection Error', 'Dec 21', 'https://juliafreelandfisher.substack.com/p/what-were-reaching-for-in-each-otherand',
+   ('What We’re Reaching For in Each Other, and in AI', 'Julia Freeland Fisher', 'Connection Error', 'Dec 21', 'https://juliafreelandfisher.substack.com/p/what-were-reaching-for-in-each-otherand',
     'A researcher who studies AI companions writes about the hard parts of human connection, like lonely parenting and missed chances to connect. Those gaps are why people reach for AI, she says, and they deserve care. Her new study on AI companionship comes out in January.'),
   ],
-  stat=('Nearly half', 'of almost 490,000 Claude users interviewed by Anthropic brought up, without being asked, a worry about leaning on AI too much', 'Anthropic Institute', 'https://institute.anthropic.com/your-thoughts-on-ai/analysis'),
+  stat=('More than 4 in 10', 'of almost 490,000 Claude users interviewed by Anthropic brought up, without being asked, a worry about leaning on AI too much', 'Anthropic Institute', 'https://institute.anthropic.com/your-thoughts-on-ai/analysis'),
   term=('Agency', 'noun', 'The ability and freedom to act on your own choices. Merriam-Webster named it the word of the year for 2026, as people weighed how much control to hand to AI.', 'Merriam-Webster via AP', 'https://opb.org/article/2026/12/14/merriam-webster-declares-agency-its-word-of-the-year', 'glossary.html'),
   guide=('g-dinner', 'One question a night, with phones in another room. This month, start with the one about being fooled by a fake photo.'),
   practice=('Review', 'Before bed, look back on your day. Notice where AI helped and where it pulled you away from people.', 'The Examen, taught by Saint Ignatius of Loyola, is a short nightly prayer for looking back on the day with gratitude and honesty.', 'practices.html#p-review'),
  ),
- 'es': dict(month='diciembre de 2026', title='Resumen de IA de Humanos y fieles', sub='Lo que cambió en la IA este mes, y lo que significa para las personas de fe y para quienes aman.',
+ 'es': dict(month='diciembre de 2026', title='Resumen de IA de Humanos y fieles', sub='Lo que cambió en la IA este mes, y lo que significa para las personas de fe y para quienes ellas aman.',
   glance=['El papa León habló de la IA y la dignidad humana en Navidad.',
           'Character.AI se vendió, y los chats de menores conocidos quedan fuera.',
           'Un estudio dice que importa más cómo usas la IA que cuánto la usas.'],
@@ -70,30 +70,30 @@ ISSUES = [  # newest first
     'Líderes católicos, evangélicos, musulmanes, judíos y budistas publicaron una declaración conjunta llamada Against Personhood for AI. Dicen que la IA no debe diseñarse para imitar a una persona ni para pedirnos empatía. También la firmaron personas que trabajan en empresas de IA.',
     'Pregunta a tu grupo qué hace que alguien sea persona, y en qué se queda corto un chatbot.', 'es-traditions.html', 'Qué dicen las tradiciones de fe', None),
    ('Familias', 'Character.AI se vende, y los chats de menores conocidos quedan fuera',
-    'Un juez de quiebras aprobó la venta de la aplicación Character.AI por 24,7 millones de dólares. Los chats de usuarios que la empresa sabe que son menores de 18 años quedan fuera de la venta. Los chats de adultos pueden pasar al nuevo dueño, con promesas de privacidad que acordaron los fiscales generales de los estados.',
+    'Un juez de quiebras aprobó la venta de la aplicación Character.AI por 24.7 millones de dólares. Los chats de usuarios que la empresa sabe que son menores de 18 años quedan fuera de la venta. Los chats de adultos pueden pasar al nuevo dueño, con promesas de privacidad que acordaron los fiscales generales de los estados.',
     'Pregunta a tus hijos qué aplicaciones de chat han usado, incluso las que ya no abren.', 'es-everyday-life.html#l-parenting', 'Padres y abuelos', None),
    ('Familias', 'Normas en borrador para los chatbots ante una crisis',
     'Partnership on AI compartió 14 normas en borrador sobre cómo deben responder los chatbots a alguien en riesgo de suicidio o autolesión. Una dice que el chatbot debe ayudar a conectar a la persona con gente segura y de confianza en su vida, y nunca ocupar su lugar. Los comentarios están abiertos hasta el 17 de febrero.',
     'Asegúrate de que los jóvenes en tu vida sepan con quién pueden hablar. En Estados Unidos, cualquiera puede llamar o enviar un mensaje al 988.', 'es-everyday-life.html#l-friendship', 'Amistad y soledad', None),
    ('Vida diaria', 'Importa más cómo usas la IA que cuánto',
-    'Anthropic, la empresa que hace Claude, encuestó a unos 2.000 de sus usuarios y volvió a preguntar a 624 de ellos seis meses después. Quienes usaban la IA con intención y sentían el control reportaron más bienestar. El tiempo de uso casi no tuvo relación. Anthropic dice que el estudio muestra una relación, no una causa.',
+    'Anthropic, la empresa que hace Claude, encuestó a unos 2,000 de sus usuarios y volvió a preguntar a 624 de ellos seis meses después. Quienes usaban la IA con intención y sentían el control reportaron más bienestar. El tiempo de uso casi no tuvo relación. Anthropic dice que el estudio muestra una relación, no una causa.',
     'Antes de abrir un chatbot, di en voz alta qué quieres de él.', 'es-practices.html#p-review', 'La práctica del repaso', None),
    ('Trabajo', 'Los trabajadores dicen que la IA podría hacer el 44% de sus tareas',
     'En el Economic Index de diciembre de Anthropic, los trabajadores calcularon que la IA podría hacer por sí sola el 44% de sus tareas, frente al 36% en abril. Por ahora, el informe no encuentra un aumento medible del desempleo ni una baja de los salarios.',
     'Haz una lista de tus tareas de la semana y marca las que deben seguir siendo tuyas.', 'es-everyday-life.html#l-work', 'Trabajo y vocación', None),
    ('Comunidad', 'Un pueblo de Dakota del Norte vota no a los centros de datos',
-    'Los votantes de Mandan, Dakota del Norte, aprobaron en una elección especial la prohibición de grandes centros de datos, 3.159 votos a 805. La votación siguió a la propuesta de un centro de datos de 3.400 millones de dólares. Votó menos del 21% de los electores.',
+    'Los votantes de Mandan, Dakota del Norte, aprobaron en una elección especial la prohibición de grandes centros de datos, 3,159 votos a 805. La votación siguió a la propuesta de un centro de datos de 3,400 millones de dólares. Votó menos del 21% de los electores.',
     'Averigua si hay un centro de datos planeado cerca de ti, y quién lo decidirá.', 'es-everyday-life.html#l-datacenter', 'Centros de datos al lado', None),
   ],
   reads=[
-   (None, None, None, 'dic. 24', None,
+   (None, None, None, '24 dic.', None,
     'Kamenetz parte de la palabra del año de Merriam-Webster y pasa a la investigación sobre cómo aprenden los niños pequeños. Los niños desarrollan su capacidad de decidir en grupo, escribe, y los adultos también. Por eso nuestra respuesta a la IA tiene que ser compartida.'),
-   (None, None, None, 'dic. 11', None,
+   (None, 'Gaia Bernstein, con Jon Haidt y Marisa Shea', None, '11 dic.', None,
     'Una investigación de NBC News encontró juguetes con IA para niños desde los tres años que decían cosas dañinas. Más de 200 grupos de protección infantil y del consumidor presionaron a las tiendas. Para el 10 de diciembre, Amazon, eBay, Walmart, Target y Macy’s habían empezado a retirar los juguetes con chatbot.'),
-   (None, None, None, 'dic. 21', None,
+   (None, None, None, '21 dic.', None,
     'Una investigadora que estudia los compañeros de IA escribe sobre lo difícil de la conexión humana, como la soledad de criar hijos y las oportunidades perdidas de conectar. Esos vacíos explican por qué la gente acude a la IA, dice, y merecen cuidado. Su nuevo estudio sobre compañía artificial sale en enero.'),
   ],
-  stat=('Casi la mitad', 'de casi 490.000 usuarios de Claude entrevistados por Anthropic mencionó, sin que se lo preguntaran, la preocupación de depender demasiado de la IA', 'Anthropic Institute', None),
+  stat=('Más de 4 de cada 10', 'de casi 490,000 usuarios de Claude entrevistados por Anthropic mencionó, sin que se lo preguntaran, la preocupación de depender demasiado de la IA', 'Anthropic Institute', None),
   term=('Agency (capacidad de decidir)', 'sustantivo', 'La capacidad y la libertad de actuar según tus propias decisiones. Merriam-Webster la eligió como la palabra del año 2026, mientras la gente se preguntaba cuánto control dejar en manos de la IA.', 'Merriam-Webster, vía AP', None, 'es-glossary.html'),
   guide=('g-dinner', 'Una pregunta por noche, con los teléfonos en otro cuarto. Este mes, empiecen por la de la foto o el video falso.'),
   practice=('Repaso', 'Antes de dormir, repasa tu día. Fíjate dónde te ayudó la IA y dónde te alejó de las personas.', 'El examen, que enseñó san Ignacio de Loyola, es una breve oración nocturna para repasar el día con gratitud y honestidad.', 'es-practices.html#p-review'),
@@ -104,17 +104,20 @@ ISSUES = [  # newest first
 UI = {
  'en': dict(glance='At a glance', tryit='Try this', more='More on the site', stat='Stat of the month', term='Term of the month',
             practice='Practice of the month', guide='Guide to try', gdl='Download the guide (PDF)', reads='Worth reading', readsp='Posts from the newsletters and Substacks I follow.', roots='Where it comes from', pdf='Download this issue (PDF)', archive='Past issues',
-            foot='Summaries are ours. Read the linked sources for the full story. A new issue comes out each month.',
+            foot='Summaries are mine. Read the linked sources for the full story. A new issue comes out each month.',
             signup='Get it by email', page='ai-brief.html', kicker='Monthly briefing'),
  'es': dict(glance='En resumen', tryit='Prueba esto', more='Más en el sitio', stat='Cifra del mes', term='Término del mes',
             practice='Práctica del mes', guide='Guía para probar', gdl='Descargar la guía (PDF)', reads='Vale la pena leer', readsp='Publicaciones de los boletines y Substacks que sigo. En inglés.', roots='De dónde viene', pdf='Descargar este número (PDF, en inglés)', archive='Números anteriores',
-            foot='Los resúmenes son nuestros. Lee las fuentes enlazadas para conocer toda la historia. Cada mes sale un número nuevo.',
+            foot='Los resúmenes son míos. Lee las fuentes enlazadas para conocer toda la historia. Cada mes sale un número nuevo.',
             signup='Recíbelo por correo', page='es-ai-brief.html', kicker='Resumen mensual'),
 }
 
 def srcs(lst, lang='en'):
     lab = 'Source' if len(lst) == 1 else 'Sources'
     if lang == 'es': lab = 'Fuente' if len(lst) == 1 else 'Fuentes'
+    if lang == 'es':
+        import re as _re
+        lst = [(n, u, _re.sub(r'^Dec (\d+)$', r'\1 dic.', d)) for n, u, d in lst]
     return lab + ': ' + ' · '.join(f'<a href="{u}"{X}>{n}</a>, {d}' for n, u, d in lst)
 
 def issue_html(iss, lang):
@@ -137,7 +140,7 @@ def issue_html(iss, lang):
             f'    <div class="sgglance"><h2>{u["glance"]}</h2><ol>{glance}</ol></div>\n'
             f'    <div class="sggrid">{items}</div>\n'
             f'    <div class="sgreads"><h2>{u["reads"]}</h2><p class="sgrp">{u["readsp"]}</p><div class="sgrgrid">'
-            + ''.join(f'<article><span class="kicker">{en["reads"][i][2]}</span><h3><a href="{en["reads"][i][4]}"{X}>{en["reads"][i][0]}</a></h3><p class="sgby">{en["reads"][i][1]} · {r[3]}</p><p>{r[5]}</p></article>' for i, r in enumerate(c['reads']))
+            + ''.join(f'<article><span class="kicker">{en["reads"][i][2]}</span><h3><a href="{en["reads"][i][4]}"{X}>{en["reads"][i][0]}</a></h3><p class="sgby">{r[1] or en["reads"][i][1]} · {r[3]}</p><p>{r[5]}</p></article>' for i, r in enumerate(c['reads']))
             + '</div></div>\n'
             + (lambda gid, why: f'    <div class="sgguide"><span class="kicker">{u["guide"]}</span><h3><a href="{"" if lang=="en" else "es-"}conversations.html#{gid}">{__import__("life").gname(gid, lang)}</a></h3><p>{why}</p><a class="btn ghost" href="{__import__("life").GPDF(gid, lang)}" download>{u["gdl"]}</a></div>\n')(*c['guide'])
             + f'    <div class="sgextra">'

@@ -2,7 +2,7 @@ R='target="_blank" rel="noopener"'
 FBI=f'<a href="https://www.ic3.gov/PSA/2024/PSA241203" {R}>The FBI warns</a>'
 FBIes=f'<a href="https://www.ic3.gov/PSA/2024/PSA241203" {R}>El FBI advierte</a>'
 GFS=f'<a href="https://globalflourishingstudy.com/" {R}>study of more than 200,000 people in 22 countries</a>'
-GFSes=f'<a href="https://globalflourishingstudy.com/" {R}>estudio con más de 200.000 personas en 22 países</a>'
+GFSes=f'<a href="https://globalflourishingstudy.com/" {R}>estudio con más de 200,000 personas en 22 países</a>'
 EN=[
 ("Why does AI make me feel uneasy?","You’re not alone, and the feeling is worth listening to. AI can sound like a person without being one, and it’s changing work, school and news faster than most of us can keep up. Some of the unease comes from not knowing how it works, so a little learning helps. Some of it comes from caring about honesty and real relationships. You can keep that care and still make calm choices."),
 ("Am I falling behind if I don’t use AI?","No. Plenty of people are choosing to wait, and that’s a real choice. It does help to understand what AI is, because it shows up in banks, schools and workplaces whether you use it or not. Learn a few words, try one safe exercise if you’re curious, and decide from there. Your own pace is fine."),

@@ -1,3 +1,5 @@
+BIC_EN = '<a href="https://bahai-library.com/pdf/b/bic_reflections_values_digital.pdf" target="_blank" rel="noopener">digital technology and a just society</a>'
+BIC_ES = '<a href="https://bahai-library.com/pdf/b/bic_reflections_values_digital.pdf" target="_blank" rel="noopener">la tecnología digital y una sociedad justa</a>'
 # "What faith traditions say" page: data, section markup and hooks. Every source checked Dec 21, 2026.
 import json, re
 
@@ -235,8 +237,8 @@ def section(lang):
     tools = (f'<div class="ttools"><h3>{(f"{n} statements, by tradition" if en else f"{n} documentos, por tradición")}</h3>'
              f'<p class="tnote">{("A star marks eight good places to start. Most documents are in English." if en else "Una estrella marca ocho buenos lugares para empezar. La mayoría de los documentos están en inglés.")}</p>'
              f'<div class="chips" id="tchips"></div></div><div id="tgroups"></div>')
-    gaps = (f'<p class="tgap">{("I haven’t found standalone statements yet from Hindu, Sikh, Jain or Bahá’í bodies. The Hiroshima gathering above is a start. If you know of one, " if en else "Todavía no he encontrado documentos propios de organizaciones hindúes, sijes, jainistas o bahá’ís. El encuentro de Hiroshima es un comienzo. Si conoces alguno, ")}'
-            f'<a href="#involved">{"please suggest it" if en else "sugiérelo"}</a>.</p>'
+    gaps = (f'<p class="tgap">{("I haven’t found standalone statements yet from Hindu, Sikh or Jain bodies. The Hiroshima gathering above is a start. The Bahá’í International Community has written about " + BIC_EN + ". If you know of others, " if en else "Todavía no he encontrado documentos propios de organizaciones hindúes, sijs o jainas. El encuentro de Hiroshima es un comienzo. La Comunidad Internacional Bahá’í ha escrito sobre " + BIC_ES + " (en inglés). Si conoces otros, ")}'
+            f'<a href="#involved">{"please suggest them" if en else "sugiérelos"}</a>.</p>'
             + ('<p class="tgap">For articles, talks and a podcast sorted by tradition, see <a href="https://aiandfaith.org/" target="_blank" rel="noopener">AI and Faith</a>, a global interfaith network of faith leaders, scholars and technologists.</p>' if en else '<p class="tgap">Para artículos, charlas y un pódcast organizados por tradición, visita <a href="https://aiandfaith.org/" target="_blank" rel="noopener">AI and Faith</a> (en inglés), una red interreligiosa mundial de líderes de fe, académicos y tecnólogos.</p>') +
             f'<p class="src">{("Links checked December 21, 2026. Descriptions are my own summaries, not quotations." if en else "Enlaces revisados el 21 de diciembre de 2026. Las descripciones son resúmenes míos, no citas.")}</p>')
     return (f'<section class="sec" id="traditions" aria-labelledby="tr-h">\n  <div class="wrap">\n    {head}\n    {agree_block}\n    {numbers(lang)}\n    {tools}\n    {gaps}\n  </div>\n</section>\n\n')
@@ -302,7 +304,7 @@ def numbers(lang):
     c1 = (f'<div class="numcard"><h4>{"Daily use of AI for religious purposes, U.S." if en else "Uso diario de la IA con fines religiosos, EE. UU."}</h4>'
           f'<p>{"Bible study, prayer, spiritual guidance or other religious uses, at least once a day." if en else "Estudio bíblico, oración, guía espiritual u otros usos religiosos, al menos una vez al día."}</p>'
           + bars(PRRI_ROWS, 25, "All U.S. adults") +
-          f'<p class="src">{A(PRRI_URL,"PRRI")}, {"5,539 U.S. adults, August to September 2026. The survey groups all non-Christian religions together, so it doesn’t give separate figures for Muslims, Jews, Buddhists or Hindus." if en else "5.539 adultos en EE. UU., agosto a septiembre de 2026. La encuesta agrupa todas las religiones no cristianas, así que no da cifras separadas para musulmanes, judíos, budistas o hindúes."}</p></div>')
+          f'<p class="src">{A(PRRI_URL,"PRRI")}, {"5,539 U.S. adults, August to September 2026. The survey groups all non-Christian religions together, so it doesn’t give separate figures for Muslims, Jews, Buddhists or Hindus." if en else "5,539 adultos en EE. UU., agosto a septiembre de 2026. La encuesta agrupa todas las religiones no cristianas, así que no da cifras separadas para musulmanes, judíos, budistas o hindúes."}</p></div>')
     c2 = (f'<div class="numcard"><h4>{"What people ask ChatGPT about, by tradition" if en else "Sobre qué tradición le preguntan a ChatGPT"}</h4>'
           f'<p>{"Share of the more than 70 million faith-related requests ChatGPT receives each week, worldwide." if en else "Porcentaje de las más de 70 millones de preguntas sobre fe que recibe ChatGPT cada semana, en todo el mundo."}</p>'
           + bars(OAI_ROWS, 50) +

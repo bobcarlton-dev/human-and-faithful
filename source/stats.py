@@ -29,7 +29,7 @@ E = [
  ('<p class="src">Barna Group, 1,514 U.S. adults, November 2025. Washington Post-Ipsos, December 4 to 8, 2026.</p>',
   f'<p class="src">Sources: {a(PRRI,"PRRI")}, 5,539 U.S. adults, August to September 2026. {a(RJ,"OpenAI analysis of ChatGPT requests")}, September 2025 to September 2026, as reported by Religion Journalism. {a(NPR,"NPR/Ipsos")}, 1,011 U.S. adults, August 2026. {a(LW,"Lifeway Research")}, 1,003 Protestant pastors, September 2025.</p>',
   '<p class="src">Barna Group, 1.514 adultos en EE. UU., noviembre de 2025. Washington Post-Ipsos, 4 a 8 de diciembre de 2026.</p>',
-  f'<p class="src">Fuentes: {a(PRRI,"PRRI")}, 5.539 adultos en EE. UU., agosto a septiembre de 2026. {a(RJ,"Análisis de OpenAI sobre las preguntas a ChatGPT")}, septiembre de 2025 a septiembre de 2026, según Religion Journalism. {a(NPR,"NPR/Ipsos")}, 1.011 adultos en EE. UU., agosto de 2026. {a(LW,"Lifeway Research")}, 1.003 pastores protestantes, septiembre de 2025.</p>'),
+  f'<p class="src">Fuentes: {a(PRRI,"PRRI")}, 5,539 adultos en EE. UU., agosto a septiembre de 2026. {a(RJ,"Análisis de OpenAI sobre las preguntas a ChatGPT")}, septiembre de 2025 a septiembre de 2026, según Religion Journalism. {a(NPR,"NPR/Ipsos")}, 1.011 adultos en EE. UU., agosto de 2026. {a(LW,"Lifeway Research")}, 1.003 pastores protestantes, septiembre de 2025.</p>'),
  # Convictions
  ('“must not be delegated to AI systems.”</p></li>',
   '“must not be delegated to AI systems.” In the report’s survey, 85% of Episcopal clergy and 87% of laity said using AI for personal spiritual guidance or confession is off-limits.</p></li>',
@@ -56,7 +56,7 @@ E = [
  ('It also means it can state something false with total confidence. Check anything that matters.</p>',
   f'It also means it can state something false with total confidence. Check anything that matters. Pastors agree: {a(LW,"84% of Protestant pastors")} say AI-written content should be edited on the assumption that it has errors.</p>',
   'También por eso puede decir algo falso con total seguridad. Verifica todo lo que sea importante.</p>',
-  f'También por eso puede decir algo falso con total seguridad. Verifica todo lo que sea importante. Los pastores coinciden: {a(LW,"el 84% de los pastores protestantes")} dice que el contenido escrito por IA debe revisarse dando por hecho que tiene errores.</p>'),
+  f'También por eso puede decir algo falso con total seguridad. Verifica todo lo que sea importante. Los pastores coinciden. {a(LW,"El 84% de los pastores protestantes")} dice que el contenido escrito por IA debe revisarse dando por hecho que tiene errores.</p>'),
  ('Many people do, and some find it helps them put feelings into words. It can’t know you the way people do.',
   f'Many people do, and some find it helps them put feelings into words. In an {a(NPR,"NPR/Ipsos poll")}, AI users who chose it over a person for a hard topic often said it was always available, and 23% said they didn’t want to be judged. Still, 75% of AI users trust advice from people they know more than advice from AI. It can’t know you the way people do.',
   'Mucha gente lo hace, y a algunos les ayuda a poner sus sentimientos en palabras. Pero no puede conocerte como te conocen las personas.',

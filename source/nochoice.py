@@ -33,7 +33,7 @@ T = {
    ('En el trabajo', 'Si tu trabajo empieza a usar herramientas de IA, pregunta qué hacen, qué registran y quién ve los resultados. Pregunta junto con tus compañeros cuando puedas. Es más difícil ignorar una pregunta de un grupo.'),
    ('Protege tu información', 'Comparte menos con los chatbots y las aplicaciones. Revisa la configuración de privacidad y apaga lo que no necesites. No pongas datos de salud, dinero o familia en una herramienta en la que no confías.'),
    ('Cuando te vigilan', 'Las cámaras, los rastreadores y los programas de monitoreo se extienden en el trabajo, en la escuela y en las tiendas. Puedes preguntar qué se recoge, cuánto tiempo se guarda y quién lo puede ver.'),
-   ('Actúa junto con otros', f'El cambio suele empezar con los vecinos. En 2026 los votantes aprobaron casi todas las <a href="{BAL}">medidas locales</a> para limitar los centros de datos. Más de 36.000 padres, maestros y defensores le pidieron a Google que las escuelas pudieran usar el buscador sin IA. En diciembre, <a href="{GOO}">Google aceptó</a>.'),
+   ('Actúa junto con otros', f'El cambio suele empezar con los vecinos. En 2026 los votantes aprobaron casi todas las <a href="{BAL}">medidas locales</a> para limitar los centros de datos. Más de 36,000 padres, maestros y defensores le pidieron a Google que las escuelas pudieran usar el buscador sin IA. En diciembre, <a href="{GOO}">Google aceptó</a>.'),
   ],
   rh='Dónde reportar un problema',
   rep=[(FTC_ES,'Comisión Federal de Comercio','Estafas y prácticas comerciales injustas'),

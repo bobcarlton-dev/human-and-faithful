@@ -26,7 +26,7 @@ DESC={
  'es-questions':"Respuestas sencillas a preguntas comunes que las personas de fe se hacen sobre la IA, desde la oración y la privacidad hasta los sermones y los compañeros de IA.",
  'es-traditions':"Qué dicen las tradiciones de fe sobre la IA: 29 documentos de grupos católicos, protestantes, ortodoxos, Santos de los Últimos Días, judíos, musulmanes, budistas e interreligiosos.",
  'es-glossary':"Un glosario sencillo de términos de IA para personas de fe, familias y congregaciones.",
- 'es-take-a-step':"Empieza aquí con tres pasos pequeños para personas de fe. Decide para qué es la IA, averigua tarea por tarea cuándo conviene usarla conversa con alguien de confianza y prueba la IA con seguridad.",
+ 'es-take-a-step':"Empieza aquí con tres pasos pequeños para personas de fe. Decide para qué es la IA, averigua tarea por tarea cuándo conviene usarla, conversa con alguien de confianza y prueba la IA con seguridad.",
  'es-library':"Videos, libros, sitios web, boletines, pódcasts y personas de confianza sobre la IA, la fe y lo que significa ser humanos.",
 }
 def url(n): return BASE if n=='index' else BASE+n
