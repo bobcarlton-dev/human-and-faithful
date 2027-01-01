@@ -205,3 +205,5 @@ footer .fine,footer .fine span{max-width:none}
 .gsetph figcaption{position:absolute;right:10px;bottom:10px;font-size:12px;line-height:1.3;color:#fff;background:#0b1220a8;padding:4px 9px;border-radius:999px}
 .gsetph figcaption a{color:#fff}
 @media (max-width:760px){.gsetph img{height:180px}}
+.awhere{grid-area:where;margin-top:clamp(28px,4vw,48px)}.awhere .amade{font:700 13px/1.3 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);margin:0 0 8px}.awhere p{max-width:none}
+@media(max-width:860px){.awhere{margin-top:0}}
